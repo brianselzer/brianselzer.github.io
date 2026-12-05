@@ -161,3 +161,4 @@
 
 /* Hero text column gets more room while the visual slot is empty; retune when the composition lands */
 @media(min-width:1024px){.v2-hero .c-hero__grid{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}}
+.v2-aboutmodel .c-about>div>p.label,.v2-bio p.label{font-size:12px;color:var(--signal-ink);max-width:none}
