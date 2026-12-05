@@ -24,3 +24,14 @@
   if(new URLSearchParams(location.search).get('lockup')!=='b')return;
   document.querySelectorAll('.brand__logo').forEach(function(i){i.src='logo-bluese7en-first.svg';});
 }catch(e){}})();
+
+/* Pass 4: menu closes on Escape and on outside click; focus returns to the toggle */
+(function(){
+ var t=document.querySelector('.nav__toggle'),m=document.getElementById('menu');if(!t||!m)return;
+ function close(f){if(!m.classList.contains('is-open'))return;m.classList.remove('is-open');t.setAttribute('aria-expanded','false');if(f)t.focus()}
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')close(true)});
+ document.addEventListener('click',function(e){if(!e.target.closest('.nav'))close(false)});
+ /* active state for in-page anchors on the homepage */
+ var path=location.pathname.split('/').pop()||'index.html';
+ m.querySelectorAll('a').forEach(function(a){var h=a.getAttribute('href');if(h===path||h==='work.html'&&path==='work')a.setAttribute('aria-current','page')});
+})();
