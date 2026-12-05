@@ -158,3 +158,6 @@
 .v2-bio .v2-kick{margin-bottom:12px}
 .v2-aboutmodel .c-about picture{position:sticky;top:96px}
 @media(max-width:1023px){.v2-aboutmodel .c-about picture{position:static}}
+
+/* Hero text column gets more room while the visual slot is empty; retune when the composition lands */
+@media(min-width:1024px){.v2-hero .c-hero__grid{grid-template-columns:minmax(0,8fr) minmax(0,4fr)}}
