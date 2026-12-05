@@ -18,3 +18,9 @@
   b.addEventListener('click',function(){set(f.dataset.active===b.dataset.layer?'':b.dataset.layer)});});
  document.querySelector('.c-dia__list').addEventListener('mouseleave',function(){if(!document.activeElement||!document.activeElement.closest('.c-dia__list'))set('')});
 })();
+
+/* Header lockup exploration (preview only). Add ?lockup=b to any URL to see the BlueSe7en-first lockup. The approved lockup stays the default. */
+(function(){try{
+  if(new URLSearchParams(location.search).get('lockup')!=='b')return;
+  document.querySelectorAll('.brand__logo').forEach(function(i){i.src='logo-bluese7en-first.svg';});
+}catch(e){}})();

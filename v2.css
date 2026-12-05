@@ -79,7 +79,6 @@
   .v2-eng,.v2-eng+.v2-eng{padding:24px 18px 24px 0;border-left:0;border-bottom:1px solid var(--bone-line)}
 }
 @media(max-width:1023px){
-  .v2-hero .c-hero__fig{width:min(70%,340px)}
   .v2-caps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .v2-cap{min-height:0}
   .v2-model,.v2-method__in{grid-template-columns:1fr;gap:28px}
@@ -110,7 +109,7 @@
 
 /* Pass 2: crops, alignment, rhythm */
 .v2-hero{min-height:min(820px,100vh)}
-.v2-case__media{aspect-ratio:2/1}
+.v2-case__media{aspect-ratio:16/9}
 .v2-case__media img{object-position:50% 50%}
 .v2-case--lead{grid-column:1/-1}
 .v2-case--lead .v2-case__link{display:grid;grid-template-columns:7fr 5fr;gap:var(--s5);align-items:center}
@@ -133,3 +132,29 @@
   .v2-case--lead .v2-case__meta{padding-top:20px}
 }
 @media(max-width:767px){.v2-case__media--fit picture{height:80%}}
+
+/* Pass 3: studio-led hero slot, reordered sections, merged operating model + About */
+.v2-hero__stage{min-height:1px}
+@media(max-width:1023px){.v2-hero__stage{display:none}}
+.v2-hero{min-height:min(760px,100vh)}
+
+/* Industries on dark */
+.v2-industries{border-top:1px solid var(--ink-line)}
+.v2-industries .v2-sectors{margin-top:0}
+.v2-industries .v2-sectors li{border-top-color:var(--ink-line)}
+.v2-industries .v2-sectors li+li{border-left-color:var(--ink-line)}
+.v2-industries .v2-sectors b{color:var(--bone)}
+.v2-industries .v2-sectors span{color:var(--txt-dim)}
+
+/* Engage and About are both bone: keep a visible seam */
+.v2-aboutmodel{border-top:1px solid var(--bone-line)}
+.v2-aboutmodel .c-about{align-items:start}
+.v2-aboutmodel h2{font-size:clamp(30px,3.6vw,50px);line-height:1;margin-bottom:22px;text-wrap:balance;max-width:16em}
+.v2-aboutmodel .c-about>div>p{font-size:18px;color:var(--txt-dark);max-width:36em}
+.v2-aboutmodel .v2-model__note{margin-top:4px;color:var(--txt-mid)!important;font-size:16px!important}
+.v2-bio{margin-top:44px;padding-top:32px;border-top:1px solid var(--bone-line)}
+.v2-bio h3{font-family:var(--f-sub,var(--f-display));font-weight:var(--f-display-w);letter-spacing:-.03em;font-size:clamp(24px,2.6vw,34px);line-height:1.06;margin:0 0 16px;max-width:18em;text-wrap:balance}
+.v2-bio p{color:var(--txt-mid);font-size:17px;max-width:34em;margin-bottom:12px}
+.v2-bio .v2-kick{margin-bottom:12px}
+.v2-aboutmodel .c-about picture{position:sticky;top:96px}
+@media(max-width:1023px){.v2-aboutmodel .c-about picture{position:static}}

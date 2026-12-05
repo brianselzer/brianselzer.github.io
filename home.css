@@ -426,3 +426,10 @@ html.review .c-cases--pair[data-held]{display:grid}
 .c-hero--portrait h1 .acc{color:var(--bone)}
 .c-hero__tag{color:var(--signal)}
 .c-hero__tag::before{background:var(--signal)}
+
+/* Pass 3: work-page case media at 16:9 so Olympics and Louvre art is not cropped; Halo art contained on a blurred backdrop */
+.c-case--compact{--ar-d:16/9;--ar-m:16/9}
+.c-case__media--fit{display:flex;align-items:center;justify-content:center;isolation:isolate}
+.c-case__media--fit::before{content:"";position:absolute;inset:-20px;background:var(--bg) center/cover;filter:blur(26px) brightness(.45) saturate(1.2);z-index:-1}
+.c-case__media--fit picture{display:block;height:84%}
+.c-case__media--fit img{position:static;width:auto;height:100%;max-width:100%;object-fit:contain;box-shadow:0 10px 40px rgba(0,0,0,.45)}
