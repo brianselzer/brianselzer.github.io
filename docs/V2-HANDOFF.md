@@ -1,4 +1,4 @@
-# BlueSe7en V2 handoff (Pass 4)
+# BlueSe7en V2 handoff (Pass 5: creative integration)
 
 This is the single handoff file. It replaces any earlier notes. The repo is public, so it holds no strategy, opportunities or credentials.
 
@@ -24,6 +24,19 @@ This is the single handoff file. It replaces any earlier notes. The repo is publ
 - Work page: case cards in the paired rows now stretch to equal height and the "Read the case" rows line up at 768, 1024 and 1280.
 - Added `robots.txt` and `sitemap.xml` for production (canonical host brianselzer.com). `lockup-preview.html` and 404 stay noindex and are not in the sitemap.
 
+## Pass 5: creative integration
+
+- Source assets came straight from the Drive folder Marshall shared: Living System hero sphere (PNG, 1536x1024), approved hero design comp, original master logo SVG.
+- Hero: the reserved stage now holds the Living System sphere. The black PNG background was converted to true transparency (luminance to alpha, colour preserved) and cropped square, so it sits on the ink background with no box. Files: `img/living-system-sphere-1000.webp` (300 KB) and `-640.webp` (152 KB), served with srcset. The container keeps its `hidden` switch.
+- Motion: a slow 18 second drift (under 1 degree of rotation, about 7px of lift) and a 9 second glow breath behind it. On a fine pointer the sphere also shifts up to 7px sideways with the cursor. Everything stops under `prefers-reduced-motion`, and touch devices get the CSS drift only. No JS animation loop, no canvas, no new dependencies.
+- Logo: `logo.svg` is byte-identical to the Drive master (same SHA-256). Geometry and type are untouched. The lockup in the comp was not used.
+- Comp as reference only: used for the sphere scale and placement, the thin cyan line work and the ink atmosphere. Not carried over from the comp: its headline, its nav labels, its Living System four-up strip and its Lab banner. Copy, section order, navigation and capabilities are exactly as approved in Pass 4.
+- Layout: desktop sphere is about 480px, bleeding slightly into the gutter so the headline column keeps its three lines. Tablet 380px, phone 300px under the CTAs.
+- Checked at 390, 768, 1024, 1280, 1440 and 1920: no horizontal overflow, headline wrap unchanged, reduced-motion animation confirmed off.
+- Production untouched. Nothing pushed to main or v4-production.
+
+Open from Pass 5: the sphere PNG is 1536 wide, so it is crisp to about 600px on 1x screens and slightly soft on very large retina displays. If Marshall has a vector or a 3000px source, drop it in and I will regenerate the WebP files. The existing Marshall prompt above is superseded: hero art question is answered.
+
 ## QA run
 
 Tested with headless Chrome against the built files at 390, 430, 768, 1024, 1280 and 1440.
@@ -42,7 +55,6 @@ Tested with headless Chrome against the built files at 390, 430, 768, 1024, 1280
 - Claire's is on the homepage showcase because the brief said to include it where approved. I have no confirmation of that approval.
 - The legacy "Trusted by" logos (Apple, Google, Nike, Pepsi, PlayStation, Red Bull, Universal) are not used. Those relationships were not direct client work.
 - Mono is still used for the credit lines under the work showcase and on Work page case tags. Those are metadata.
-- The hero stage is an empty panel until art arrives.
 
 ## Open decisions and blockers
 
@@ -50,7 +62,7 @@ Tested with headless Chrome against the built files at 390, 430, 768, 1024, 1280
 2. Brian confirms Claire's belongs on the homepage.
 3. Halo: the artwork reads Halo 4 and the copy now says "Halo: King of the Hill" only. Brian confirms the title and credit.
 4. Role wording on every card (partner role through EverGame Media, Co-producer, Executive producer, Co-founder and President, Designer and developer) needs Brian's sign-off.
-5. Hero art from Marshall. Size the file for roughly 4:5 on desktop and 16:10 on mobile.
+5. Hero art: delivered and integrated in Pass 5. Only a higher-resolution source is optional.
 6. Production indexing. Staging is noindex through `_headers`, which only Cloudflare Pages reads. GitHub Pages ignores that file, so merging this branch to main publishes an indexable site with no extra step. If Brian wants to hold indexing back at launch, add a `noindex` meta tag instead.
 7. Analytics: nothing is loaded. Events are pushed to `dataLayer` only. No provider ID has been invented. This does not block launch.
 8. Domain: decided. brianselzer.com is the canonical production host and bluese7en.com redirects to it. No migration or second site for launch. Checked in a browser on Dec 4: `https://bluese7en.com/`, `http://bluese7en.com/` and `https://www.bluese7en.com/` all land on `https://brianselzer.com/`, and `https://www.brianselzer.com/` lands on the bare host. Two gaps remain. I could not read the status code from here, so 301 versus 302 is unconfirmed (check with `curl -sI https://bluese7en.com/` and look for `301`). And the redirect only covers the root: `http://bluese7en.com/work.html` returns a 404 on bluese7en.com instead of forwarding to `brianselzer.com/work.html`. If anyone shares a bluese7en.com deep link, it breaks. The fix is a path-preserving 301 rule at wherever that redirect lives (registrar forwarding or Cloudflare). Canonicals, `robots.txt` and `sitemap.xml` already point only at brianselzer.com.

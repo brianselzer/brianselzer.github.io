@@ -264,3 +264,15 @@ section[id]{scroll-margin-top:16px}
 .v2-aboutbrian .v2-about__links a{font-size:16px;color:var(--signal-ink)}
 @media(max-width:1023px){.v2-aboutbrian .c-about picture{position:static}}
 @media(max-width:1023px){.v2-hero{min-height:0;padding-bottom:48px}}
+
+/* Pass 5: Living System sphere */
+.v2-hero__stage{border:0;background:none;min-height:0;display:flex;align-items:center;justify-content:center;align-self:center}
+.v2-sphere{position:relative;width:100%;max-width:560px;aspect-ratio:1/1;margin:0 auto}
+.v2-sphere__glow{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle,rgba(0,201,222,.16),rgba(0,201,222,.04) 55%,transparent 70%);filter:blur(24px);animation:v2-breathe 9s ease-in-out infinite}
+.v2-sphere__img{position:relative;display:block;width:100%;height:100%;object-fit:contain;animation:v2-drift 18s ease-in-out infinite;will-change:transform;transform:translate3d(var(--px,0),var(--py,0),0)}
+@keyframes v2-drift{0%,100%{transform:translate3d(var(--px,0px),0,0) rotate(-.6deg) scale(1)}33%{transform:translate3d(var(--px,0px),-7px,0) rotate(.5deg) scale(1.012)}66%{transform:translate3d(var(--px,0px),4px,0) rotate(-.2deg) scale(1.005)}}
+@keyframes v2-breathe{0%,100%{opacity:.55;transform:scale(.96)}50%{opacity:1;transform:scale(1.04)}}
+@media(max-width:1023px){.v2-hero__stage{display:flex;aspect-ratio:auto;margin-top:4px}.v2-sphere{max-width:380px}}
+@media(max-width:560px){.v2-hero__stage{aspect-ratio:auto}.v2-sphere{max-width:300px}}
+@media(prefers-reduced-motion:reduce){.v2-sphere__img,.v2-sphere__glow{animation:none}}
+@media(min-width:1024px){.v2-sphere{width:128%;max-width:600px;margin:0 -4% 0 -24%}}

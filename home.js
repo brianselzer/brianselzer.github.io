@@ -35,3 +35,12 @@
  var path=location.pathname.split('/').pop()||'index.html';
  m.querySelectorAll('a').forEach(function(a){var h=a.getAttribute('href');if(h===path||h==='work.html'&&path==='work')a.setAttribute('aria-current','page')});
 })();
+
+/* Pass 5: gentle pointer drift on the hero sphere (fine pointers only, skipped for reduced motion) */
+(function(){
+ var s=document.querySelector('[data-sphere]');if(!s)return;
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(pointer:fine)').matches)return;
+ var h=s.closest('.v2-hero');if(!h)return;
+ h.addEventListener('pointermove',function(e){var r=h.getBoundingClientRect();s.style.setProperty('--px',(((e.clientX-r.left)/r.width-.5)*14).toFixed(1)+'px')});
+ h.addEventListener('pointerleave',function(){s.style.setProperty('--px','0px')});
+})();

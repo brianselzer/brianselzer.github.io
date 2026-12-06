@@ -37,8 +37,12 @@
   <div class="c-hero__ctas"><a class="btn btn--sig" href="contact.html" data-event="hero_primary_click">Discuss a Project</a><a class="btn btn--line" href="work.html" data-event="hero_secondary_click">View Portfolio</a></div>
   <p class="c-hero__role v2-hero__role">An independent practice led by Brian Selzer. Los Angeles, working globally.</p>
  </div>
- <!-- Hero visual container: reserved for the Living System artwork Marshall is developing. Intentionally empty. Hide with the hidden attribute if launch happens before the art is ready. -->
- <div class="v2-hero__stage" data-slot="hero-visual" aria-hidden="true"></div>
+ <!-- Hero visual: Living System sphere (approved art from Marshall). Hide the container with the hidden attribute to remove it. -->
+ <div class="v2-hero__stage" data-slot="hero-visual" role="img" aria-label="Living System: a luminous wireframe sphere with an axis line and a ring of dots">
+  <div class="v2-sphere" data-sphere><span class="v2-sphere__glow" aria-hidden="true"></span>
+   <picture><source type="image/webp" srcset="img/living-system-sphere-640.webp 640w, img/living-system-sphere-1000.webp 1000w" sizes="(min-width:1024px) 520px, 80vw"/>
+   <img class="v2-sphere__img" src="img/living-system-sphere-1000.webp" width="1000" height="1000" alt="" fetchpriority="high" decoding="async"/></picture></div>
+ </div>
  </div></section>
 
 <section class="v2-cred" aria-labelledby="cred-h"><div class="wrap">
