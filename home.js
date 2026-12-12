@@ -19,12 +19,6 @@
  document.querySelector('.c-dia__list').addEventListener('mouseleave',function(){if(!document.activeElement||!document.activeElement.closest('.c-dia__list'))set('')});
 })();
 
-/* Header lockup exploration (preview only). Add ?lockup=b to any URL to see the BlueSe7en-first lockup. The approved lockup stays the default. */
-(function(){try{
-  if(new URLSearchParams(location.search).get('lockup')!=='b')return;
-  document.querySelectorAll('.brand__logo').forEach(function(i){i.src='logo-bluese7en-first.svg';});
-}catch(e){}})();
-
 /* Pass 4: menu closes on Escape and on outside click; focus returns to the toggle */
 (function(){
  var t=document.querySelector('.nav__toggle'),m=document.getElementById('menu');if(!t||!m)return;
