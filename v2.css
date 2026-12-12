@@ -360,3 +360,6 @@ section[id],.v2-lead,.v2-as{scroll-margin-top:84px}
 p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .c-case__role b,.c-case__qual b,.c-story__grid dt{font-size:12px}
 .v2-lead__act{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.v2-lead__act .v2-addr{margin-left:6px}
+
+/* Final gate: readable editorial disclaimer */
+.v2-legal{margin-top:40px;max-width:46em;font:400 14px/1.6 var(--f-body,'Inter Tight',sans-serif);color:var(--txt-light)}
