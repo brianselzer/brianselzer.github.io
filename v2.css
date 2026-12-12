@@ -267,7 +267,7 @@ section[id]{scroll-margin-top:16px}
 @keyframes v2-drift{0%,100%{transform:translate3d(var(--px,0px),0,0) rotate(-.6deg) scale(1)}33%{transform:translate3d(var(--px,0px),-7px,0) rotate(.5deg) scale(1.012)}66%{transform:translate3d(var(--px,0px),4px,0) rotate(-.2deg) scale(1.005)}}
 @keyframes v2-breathe{0%,100%{opacity:.55;transform:scale(.96)}50%{opacity:1;transform:scale(1.04)}}
 @media(max-width:1023px){.v2-hero__stage{display:flex;aspect-ratio:auto;margin-top:4px}.v2-sphere{max-width:380px}}
-@media(max-width:560px){.v2-hero__stage{aspect-ratio:auto}.v2-sphere{max-width:300px}}
+@media(max-width:560px){.v2-hero__stage{aspect-ratio:auto}.v2-sphere{max-width:246px}}
 @media(prefers-reduced-motion:reduce){.v2-sphere__img,.v2-sphere__glow{animation:none}}
 @media(min-width:1024px){.v2-sphere{width:128%;max-width:600px;margin:0 -4% 0 -24%}}
 
@@ -367,3 +367,8 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 /* Editorial refinement: project eyebrow on featured cards */
 .v2-wk__proj{margin:14px 0 6px;font:500 12px/1.4 var(--f-label);letter-spacing:.06em;text-transform:uppercase;color:var(--signal)}
 .v2-wk__item h3{text-wrap:balance}
+
+/* Final refinements */
+.v2-wk__award{margin:10px 0 0;font-size:14px;line-height:1.45;color:var(--txt-light)}
+.c-case__award{margin:10px 0 0;font-size:14px;line-height:1.45;color:var(--txt-mid)}.c-case__award b{color:var(--txt-dark);margin-right:6px}
+@media(min-width:768px){.c-proof--4{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
