@@ -368,3 +368,10 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .v2-wk__award{margin:10px 0 0;font-size:14px;line-height:1.45;color:var(--txt-light)}
 .c-case__award{margin:10px 0 0;font-size:14px;line-height:1.45;color:var(--txt-mid)}.c-case__award b{color:var(--txt-dark);margin-right:6px}
 @media(min-width:768px){.c-proof--4{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
+
+/* Playable sphere (globe.js). The original image shows until the canvas is ready. */
+.v2-sphere{cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.v2-sphere__glow{pointer-events:none}
+.v2-sphere:active{cursor:grabbing}
+.v2-sphere__canvas{position:absolute;inset:0;width:100%;height:100%}
+.v2-sphere.is-live picture{visibility:hidden}
