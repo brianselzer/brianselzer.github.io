@@ -43,7 +43,7 @@
    "ctas": [
     {
      "label": "Explore licensing or collaboration",
-     "href": "EMAIL?subject=Ultrobots%20licensing%20or%20collaboration&body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A",
+     "href": "mailto:EMAIL?subject=Ultrobots%20licensing%20or%20collaboration&body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A",
      "event": "lab_inquiry_ultrobots",
      "kind": "primary"
     },
@@ -89,7 +89,7 @@
    "ctas": [
     {
      "label": "Explore publishing or licensing",
-     "href": "EMAIL?subject=Astro%20Squid%20publishing%20or%20licensing&body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A",
+     "href": "mailto:EMAIL?subject=Astro%20Squid%20publishing%20or%20licensing&body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A",
      "event": "lab_inquiry_astrosquid",
      "kind": "primary"
     },
@@ -135,7 +135,7 @@
    "ctas": [
     {
      "label": "Discuss a character project",
-     "href": "EMAIL?subject=Character%20intelligence%20project&body=Name%20and%20organization%3A%0AThe%20character%20or%20product%3A%0ATimeline%3A",
+     "href": "mailto:EMAIL?subject=Character%20intelligence%20project&body=Name%20and%20organization%3A%0AThe%20character%20or%20product%3A%0ATimeline%3A",
      "event": "lab_inquiry_character",
      "kind": "primary"
     },
