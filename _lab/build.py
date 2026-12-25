@@ -28,7 +28,8 @@ def plate(p, cls=""):
     """Typographic plate, or the approved image when data.json gives the project an 'image'."""
     img = p.get("image")
     if img:
-        return (f'<figure class="lab-plate lab-plate--img {cls}" style="{theme(p)}"><img src="{img["src"]}" width="{img["w"]}" height="{img["h"]}" '
+        fit = " lab-plate--contain" if img.get("fit") == "contain" else ""
+        return (f'<figure class="lab-plate lab-plate--img{fit} {cls}" style="{theme(p)}"><img src="{img["src"]}" width="{img["w"]}" height="{img["h"]}" '
                 f'alt="{html.escape(img["alt"])}" loading="lazy" decoding="async"/></figure>')
     return f'<div class="lab-plate {cls}" style="{theme(p)}" aria-hidden="true"><span class="lab-plate__word">{p["name"]}</span></div>'
 

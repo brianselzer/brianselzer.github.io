@@ -133,3 +133,4 @@
 .lab-teaser__tiles span.lab-t small{display:block;font:500 12px var(--f-label);letter-spacing:.06em;text-transform:uppercase;color:var(--txt-mid);margin-top:2px}
 @media(max-width:1023px){.lab-teaser__tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:520px){.lab-teaser__tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lab-plate--contain{background:#fff}.lab-plate--contain img{object-fit:contain!important;padding:8%}
