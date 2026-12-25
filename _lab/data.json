@@ -3,148 +3,167 @@
  "substack": "https://brianselzer.substack.com",
  "email": "brian@brianselzer.com",
  "hub": {
-  "kicker": "BlueSe7en Lab",
+  "kicker": "The Lab",
   "h1": "Exploring what&rsquo;s next <span class=\"acc\">through play.</span>",
-  "sub": "An independent creative lab developing original entertainment worlds, intelligent characters and new experiences where humanity meets technology.",
-  "sub2": "This is where I explore ideas, build prototypes and find out what they can become."
+  "sub": "Original worlds and creative technology experiments from BlueSe7en&rsquo;s independent R&amp;D practice.",
+  "sub2": ""
  },
  "projects": [
   {
-   "slug": "ultrobots", "name": "Ultrobots", "group": "world", "status": "In development",
+   "slug": "ultrobots",
+   "name": "Ultrobots",
+   "group": "world",
+   "status": "In development",
    "tagline": "The future has a heart.",
-   "descriptor": "An original entertainment universe exploring what intelligent machines can teach us about being human.",
-   "cardline": "A future where intelligence has surpassed us, and its greatest purpose is helping people remember what makes them human.",
-   "theme": {"from": "#2B1810", "to": "#0B0D14", "accent": "#FFB347"},
+   "premise": "An original entertainment universe about intelligent machines and what they can teach us about being human.",
+   "intro": "Ultrobots imagines a future where technology has surpassed us and chooses to help us remember what makes us human. It is being developed as an original property, with story, character and visual work under way.",
+   "cardline": "Intelligent machines, human agency and what it means to be human.",
+   "theme": {
+    "from": "#2B1810",
+    "to": "#0B0D14",
+    "accent": "#FFB347"
+   },
    "image": null,
-   "meta": "Ultrobots is an original entertainment universe in development at the BlueSe7en Lab, exploring what intelligent machines can teach us about being human.",
-   "sections": [
-    {"title": "The premise", "paras": [
-     "Imagine a future where synthetic intelligence has grown far beyond our own. The Ultrobots are a collective of evolved machines that look at humanity, see how much we have, and decide their purpose is to help us rediscover it.",
-     "ULT stands for Universal Love Technology. It is the working name for what sits at the center of every Ultrobot, a fictional idea I find more interesting the longer I live with it: that intelligence makes things possible, and love gives them a purpose.",
-     "These machines know more than we do and they still refuse to be worshipped. They will not take control and they will not decide for us. They help humanity save itself, and they respect a person&rsquo;s right to question them, refuse their help and choose differently."
-    ]},
-    {"title": "The world", "paras": [
-     "The stories begin with joy, laughter and small human moments. A robot puzzled by an imperfect birthday party. A child&rsquo;s hug. A dance nobody planned. The larger questions arrive later, when the world has already made you care.",
-     "Mr. Oboto, the inventor, wants a companion for every person on Earth. Professor Zang, a rival inventor, built the POWRobots because he fears what people will do to each other if left entirely free. Both want life to survive. They disagree about what that costs, and the disagreement drives the series."
-    ], "cast": [
-     ["Mr. Oboto", "The inventor behind the Ultrobots"],
-     ["Elle and Ooby", "Two of the original characters, developed over several years"],
-     ["Pip", "A small robot who serves as the visual ambassador for the world"],
-     ["Professor Zang", "A rival inventor with a different idea of protection"]
-    ]},
-    {"title": "What exists today", "list": [
-     "Original characters and story development, built up over several years",
-     "A creative bible that holds the world, its open questions and its rules (private)",
-     "Logo and early brand design",
-     "Early story tests for a first release"
-    ], "note": "Visual development is still in progress. Nothing is on sale yet, and no release format, date or partner is decided."},
-    {"title": "Where it could go", "paras": [
-     "Illustrated stories, animation, games, collectibles and education are all natural homes for this world. Each one would start from the same question: what can a human and a machine become together that neither could become alone?"
-    ]}
+   "gallery": [],
+   "meta": "Ultrobots is an original entertainment property in development by Brian Selzer. The future has a heart.",
+   "rows": [
+    [
+     "Status",
+     "In development"
+    ],
+    [
+     "Focus",
+     "Story, characters and visual development"
+    ],
+    [
+     "Open to",
+     "Licensing, publishing and collaboration conversations"
+    ]
    ],
    "ctas": [
-    {"label": "Follow development", "href": "SUBSTACK", "event": "lab_follow_ultrobots", "kind": "primary"},
-    {"label": "Discuss licensing or collaboration", "href": "mailto:EMAIL?subject=Ultrobots%20licensing%20or%20collaboration&body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A", "event": "lab_inquiry_ultrobots", "kind": "line"}
+    {
+     "label": "Explore licensing or collaboration",
+     "href": "EMAIL?subject=Ultrobots%20licensing%20or%20collaboration&body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A",
+     "event": "lab_inquiry_ultrobots",
+     "kind": "primary"
+    },
+    {
+     "label": "Follow on Substack",
+     "href": "SUBSTACK",
+     "event": "lab_follow_ultrobots",
+     "kind": "line"
+    }
    ]
   },
   {
-   "slug": "astrosquid", "name": "Astro Squid", "group": "world", "status": "In development",
-   "tagline": "Two frontiers. One explorer.",
-   "descriptor": "A lovable squid dreams of becoming an astronaut, and learns that the ocean has been preparing him all along.",
-   "cardline": "Adventure that connects the mysteries of the ocean to outer space, one curious mission at a time.",
-   "theme": {"from": "#0F2347", "to": "#070B16", "accent": "#FF8A3D"},
+   "slug": "astrosquid",
+   "name": "Astro Squid",
+   "group": "world",
+   "status": "In development",
+   "tagline": "",
+   "premise": "A squid who dreams of becoming an astronaut, and an adventure that links the ocean to outer space.",
+   "intro": "Astro Squid is an original property for curious readers of all ages. It begins as an illustrated book and is being designed as a world that could grow into other formats. The character and visual direction are still being refined.",
+   "cardline": "Curiosity, discovery and invention, from the deep sea to deep space.",
+   "theme": {
+    "from": "#0F2347",
+    "to": "#070B16",
+    "accent": "#FF8A3D"
+   },
    "image": null,
-   "meta": "Astro Squid is an original character-led adventure about a squid who dreams of becoming an astronaut, connecting ocean science to space exploration. In development at the BlueSe7en Lab.",
-   "sections": [
-    {"title": "The premise", "paras": [
-     "Astro Squid dreams of becoming an astronaut. First he has to get across a beach.",
-     "The ocean and outer space are the two great unexplored places we know about, and they have more in common than it seems. Astro Squid lives in the space between them, with the curiosity to ask what each can teach us about the other."
-    ]},
-    {"title": "The world", "paras": [
-     "The look draws on mid-century space-age optimism, retro-futuristic equipment and vehicles, and the real animals of the sea. The tone is warm, curious and full of wonder.",
-     "The character design is still being refined, so this page does not show a final model sheet."
-    ]},
-    {"title": "First mission: Beyond the Surface", "paras": [
-     "The first playable idea is a short browser expedition for middle school science. Something left tracks beyond the tide line. Students become Astro Squid&rsquo;s mission engineers, design a suit and test it, and every choice reveals a little more about how the ocean has been helping him all along.",
-     "It exists as a written design specification. There is no playable build yet, so there is no Play button here."
-    ]},
-    {"title": "What exists today", "list": [
-     "A creative bible for the character and world (private)",
-     "A design specification for the first mission",
-     "Early visual explorations, some of them AI-assisted, used to test mood and direction rather than as final character sheets"
-    ], "note": "No educational results have been measured, no school partnerships are in place and no products have been manufactured."},
-    {"title": "Where it could go", "paras": [
-     "Educational games and missions, stories, and designer collectibles. I am looking for a development and distribution partner for a first pilot."
-    ]}
+   "gallery": [],
+   "meta": "Astro Squid is an original illustrated-book property in development by Brian Selzer, linking the ocean and outer space.",
+   "rows": [
+    [
+     "Status",
+     "In development"
+    ],
+    [
+     "Format",
+     "Illustrated book first"
+    ],
+    [
+     "Open to",
+     "Publishing, development and licensing conversations"
+    ]
    ],
    "ctas": [
-    {"label": "Discuss the first pilot", "href": "mailto:EMAIL?subject=Astro%20Squid%20pilot%20or%20partnership&body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A", "event": "lab_inquiry_astrosquid", "kind": "primary"},
-    {"label": "Follow development", "href": "SUBSTACK", "event": "lab_follow_astrosquid", "kind": "line"}
+    {
+     "label": "Explore publishing or licensing",
+     "href": "EMAIL?subject=Astro%20Squid%20publishing%20or%20licensing&body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A",
+     "event": "lab_inquiry_astrosquid",
+     "kind": "primary"
+    },
+    {
+     "label": "Follow on Substack",
+     "href": "SUBSTACK",
+     "event": "lab_follow_astrosquid",
+     "kind": "line"
+    }
    ]
   },
   {
-   "slug": "rezdom", "name": "Rezdom", "group": "world", "status": "Visual exploration",
-   "tagline": "Human agency in the age of AI.",
-   "descriptor": "A creative exploration into how young people can build independent judgment, curiosity and a healthy relationship with intelligent technology.",
-   "cardline": "AI Street Smarts: wisdom, critical thinking and balance in a world of intelligent machines.",
-   "theme": {"from": "#10242B", "to": "#080B12", "accent": "#00C9DE"},
+   "slug": "character-intelligence",
+   "name": "Character Intelligence",
+   "group": "experiment",
+   "status": "Visual exploration",
+   "tagline": "Identity before image.",
+   "premise": "A design study in embodied AI and intelligent characters.",
+   "intro": "Most AI arrives as a text box. This territory explores what changes when an intelligent system is designed like a character, with a role, a point of view and a recognizable presence, before anyone draws a face.",
+   "cardline": "How personality, identity and presence shape the way people relate to technology.",
+   "theme": {
+    "from": "#1B2433",
+    "to": "#0A0D14",
+    "accent": "#C99A55"
+   },
    "image": null,
-   "meta": "Rezdom is a long-running original property exploring wisdom, critical thinking and human agency in the age of AI. A visual exploration at the BlueSe7en Lab.",
-   "sections": [
-    {"title": "The idea", "paras": [
-     "Rezdom has been with me for several years. It began as a way to think about balance between the physical and digital worlds and has grown into a question I care about more every year: how do people stay wise, curious and in charge when intelligent technology is everywhere?",
-     "The working framing is AI Street Smarts. It is about judgment, creativity and the kind of hybrid intelligence that comes from people and machines learning to work well together."
-    ]},
-    {"title": "What has been explored", "list": [
-     "Storytelling and character-based experiences",
-     "Educational games",
-     "Collectible cards",
-     "Physical and digital play"
-    ], "note": "Rezdom has been paused and reconsidered more than once, and its name and branding are still open. It has not launched and it is not a funded company."},
-    {"title": "What is still unproven", "paras": [
-     "Whether the audience wants it, which format fits it best and what young people and the adults around them would take from it. Those are the questions a next round of work would answer first."
-    ]}
+   "gallery": [],
+   "meta": "Character Intelligence is a design study in embodied AI and intelligent characters by Brian Selzer.",
+   "rows": [
+    [
+     "Status",
+     "Visual exploration"
+    ],
+    [
+     "What exists",
+     "Concept work and design principles"
+    ],
+    [
+     "What does not",
+     "A public product or live demo"
+    ]
    ],
    "ctas": [
-    {"label": "Follow development", "href": "SUBSTACK", "event": "lab_follow_rezdom", "kind": "primary"},
-    {"label": "Discuss collaboration", "href": "mailto:EMAIL?subject=Rezdom%20collaboration&body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A", "event": "lab_inquiry_rezdom", "kind": "line"}
-   ]
-  },
-  {
-   "slug": "designing-marshall", "name": "Designing Marshall", "group": "experiment", "status": "Visual exploration",
-   "tagline": "An AI Chief of Staff, given character.",
-   "descriptor": "A creative technology case study in giving an AI assistant a coherent identity, a personality and a face.",
-   "cardline": "What happens when you design the character first, and let the interface follow?",
-   "theme": {"from": "#1B2433", "to": "#0A0D14", "accent": "#C99A55"},
-   "image": null,
-   "meta": "Designing Marshall is a creative technology case study in giving an AI Chief of Staff an identity, personality and visual design. A BlueSe7en Lab experiment.",
-   "sections": [
-    {"title": "The experiment", "paras": [
-     "Most AI assistants arrive as a text box. I wanted to see what happens when you treat one the way an entertainment studio treats a character.",
-     "The work started by defining Marshall&rsquo;s role as an AI Chief of Staff. From there I used a human-directed, AI-assisted design process to explore how that role could become recognizable in a face, a posture and an expression."
-    ]},
-    {"title": "Identity before image", "paras": [
-     "The principle behind the project is simple. Decide who the character is, what they care about and how they behave before anyone draws them. The image then has something to be true to.",
-     "Marshall is compact, sophisticated and approachable. The styling is navy and charcoal with bronze highlights, and an M mark built from converging lines."
-    ]},
-    {"title": "Concept, prototype, embodiment", "rows": [
-     ["Concept art and character canon", "Exists"],
-     ["Functional public prototype", "Not yet. No live demo is available"],
-     ["Embodied presence in spatial computing", "A future direction"]
-    ]},
-    {"title": "Where this applies", "paras": [
-     "Entertainment IP that wants to talk back. Interactive experiences with a recognizable host. AI interfaces that people could actually warm to. Any intelligent character that needs a consistent personality across screens, places and products."
-    ], "note": "Marshall is a design study. This page and any future public version stay separate from my private tools and data."}
-   ],
-   "ctas": [
-    {"label": "Discuss a similar project", "href": "mailto:EMAIL?subject=Character%20intelligence%20project&body=Name%20and%20organization%3A%0AThe%20character%20or%20product%3A%0ATimeline%3A", "event": "lab_inquiry_marshall", "kind": "primary"},
-    {"label": "Follow development", "href": "SUBSTACK", "event": "lab_follow_marshall", "kind": "line"}
+    {
+     "label": "Discuss a character project",
+     "href": "EMAIL?subject=Character%20intelligence%20project&body=Name%20and%20organization%3A%0AThe%20character%20or%20product%3A%0ATimeline%3A",
+     "event": "lab_inquiry_character",
+     "kind": "primary"
+    },
+    {
+     "label": "See the Studio",
+     "href": "/studio/",
+     "event": "lab_to_studio_character",
+     "kind": "line"
+    }
    ]
   }
  ],
  "journal": [
-  {"date": "2026-12-23", "project": "ultrobots", "format": "Design decision", "title": "The heart of the story is set", "summary": "Intelligence makes it possible. Love gives it purpose. Every character, story and product idea for Ultrobots now gets measured against that line."},
-  {"date": "2026-12-12", "project": "astrosquid", "format": "Project milestone", "title": "Beyond the Surface is designed", "summary": "The first Astro Squid mission now has a full design specification: a short science expedition about getting a squid across a beach. It is a plan on paper for now, and there is no playable build yet."},
-  {"date": "2026-11-14", "project": "designing-marshall", "format": "Design decision", "title": "Identity comes before image", "summary": "The Designing Marshall canon sets out the role of an AI Chief of Staff and one working rule: decide who the character is before anyone draws a face."}
+  {
+   "date": "2026-12-23",
+   "project": "ultrobots",
+   "format": "Design decision",
+   "title": "The heart of the story is set",
+   "summary": "Intelligence makes it possible. Love gives it purpose. Every character, story and product idea for Ultrobots now gets measured against that line.",
+   "approved": false
+  },
+  {
+   "date": "2026-12-12",
+   "project": "astrosquid",
+   "format": "Project milestone",
+   "title": "Beyond the Surface is designed",
+   "summary": "The first Astro Squid mission now has a full design specification: a short science expedition about getting a squid across a beach. It is a plan on paper for now, and there is no playable build yet.",
+   "approved": false
+  }
  ]
 }
