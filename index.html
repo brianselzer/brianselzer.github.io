@@ -19,13 +19,14 @@
 <link rel="stylesheet" href="tokens.css"/>
 <link rel="stylesheet" href="home.css"/>
 <link rel="stylesheet" href="v2.css"/>
+<link rel="stylesheet" href="lab.css"/>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap nav__in">
  <a class="brand" href="/" aria-label="Brian Selzer, BlueSe7en, home"><img class="brand__logo" src="logo.svg" width="179" height="44" alt="Brian Selzer, BlueSe7en"/></a>
  <nav class="nav__links" id="menu" aria-label="Primary">
-  <a href="work.html">Work</a><a href="index.html#capabilities">Capabilities</a><a href="index.html#about">About</a><a href="insights.html">Insights</a>
+  <a href="/strategy/">Strategy</a><a href="/studio/">Studio</a><a href="/work.html">Work</a><a href="/lab/">The Lab</a><a href="/insights.html">Insights</a><a href="/index.html#about">About</a>
  </nav>
  <a class="nav__cta" href="contact.html" data-event="nav_lets_talk_click">Let&rsquo;s Talk</a>
  <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu">&#9776;</button>
@@ -33,18 +34,18 @@
 <main id="main">
 
 <section class="c-hero--portrait v2-hero"><div class="wrap c-hero__grid"><div class="v2-hero__text">
-  <p class="v2-hero__brand">BlueSe7en <span aria-hidden="true">&middot;</span> Independent strategy &amp; production practice</p>
+  <p class="v2-hero__brand">Independent strategy &amp; production practice</p>
   <h1>Where entertainment, technology and business <span class="acc">converge.</span></h1>
-  <p class="c-hero__sub">Helping studios, brands and technology companies develop new products, expand entertainment IP and bring innovative experiences to market.</p>
-  <p class="c-hero__role v2-hero__role">Led by Brian Selzer, Executive Producer, Creative Technology Executive and Strategic Advisor.</p>
-  <div class="c-hero__ctas"><a class="btn btn--sig" href="contact.html" data-event="hero_primary_click">Discuss a Project</a><a class="btn btn--line" href="work.html" data-event="hero_secondary_click">View Portfolio</a></div>
-  <p class="v2-hero__where">Los Angeles, working globally. <a class="v2-hero__path" href="index.html#leadership" data-event="hero_leadership_click">Executive &amp; Fractional Leadership &rarr;</a></p>
+  <p class="c-hero__sub">I help studios, brands and technology companies develop new products, grow entertainment IP and bring new experiences to market.</p>
+  <p class="c-hero__role v2-hero__role">Brian Selzer, Executive Producer and Strategic Advisor.</p>
+  <div class="c-hero__ctas"><a class="btn btn--sig" href="contact.html" data-event="hero_primary_click">Discuss a Project</a><a class="btn btn--line" href="/work.html" data-event="hero_secondary_click">View Portfolio</a></div>
+  <p class="v2-hero__where">Los Angeles, working globally. <a class="v2-hero__path" href="/strategy/" data-event="hero_strategy_click">Strategy</a> <a class="v2-hero__path" href="/studio/" data-event="hero_studio_click">Studio</a> <a class="v2-hero__path" href="/strategy/#leadership" data-event="hero_leadership_click">Executive &amp; Fractional Leadership</a></p>
  </div>
  <!-- Hero visual: Living System sphere (approved art from Marshall). Hide the container with the hidden attribute to remove it. -->
- <div class="v2-hero__stage" data-slot="hero-visual" role="img" aria-label="Living System: a luminous wireframe sphere with an axis line and a ring of dots">
+ <div class="v2-hero__stage" data-slot="hero-visual" role="img" aria-label="Living System: a see-through sphere of interlocking circles inside a ring of dots. Drag to spin">
   <div class="v2-sphere" data-sphere><span class="v2-sphere__glow" aria-hidden="true"></span>
-   <picture><source type="image/webp" srcset="img/living-system-sphere-640.webp 640w, img/living-system-sphere-1000.webp 1000w" sizes="(min-width:1024px) 520px, 80vw"/>
-   <img class="v2-sphere__img" src="img/living-system-sphere-1000.webp" width="1000" height="1000" alt="" fetchpriority="high" decoding="async"/></picture></div>
+   <picture><source type="image/webp" srcset="img/sphere-geo-640.webp 640w, img/sphere-geo-1000.webp 1000w" sizes="(min-width:1024px) 520px, 80vw"/>
+   <img class="v2-sphere__img" src="img/sphere-geo-1000.webp" width="1000" height="1000" alt="" fetchpriority="high" decoding="async"/></picture></div>
  </div>
  </div></section>
 
@@ -61,98 +62,71 @@
 </div></section>
 
 
+<section class="surf-light c-sec hp-sec" id="capabilities" aria-labelledby="paths-h"><span id="engage"></span><div class="wrap">
+ <div class="c-sec__head"><div><p class="v2-kick">Work with BlueSe7en</p><h2 id="paths-h">Two ways to hire me.</h2></div></div>
+ <div class="hp-paths">
+  <a class="hp-path" href="/strategy/" data-event="home_path_strategy"><h3>Strategy</h3><p>For companies deciding what to build, where to place a bet and who to build it with.</p><ul><li>Product and commercial strategy</li><li>Business development and partnerships</li><li>Fractional and executive leadership</li></ul><span class="hp-path__go">Explore Strategy &rarr;</span></a>
+  <a class="hp-path" href="/studio/" data-event="home_path_studio"><h3>Studio</h3><p>For entertainment IP, games and experiences that need creative leadership and production.</p><ul><li>Executive production</li><li>IP development and worldbuilding</li><li>Applied Storytelling</li></ul><span class="hp-path__go">Explore Studio &rarr;</span></a>
+ </div>
+ <p class="hp-avail">Available for consulting, contract work, executive production, fractional leadership, strategic advisory, creative partnerships and select executive roles.</p>
+</div></section>
+
 <section class="surf-dark c-sec" id="work"><div class="wrap">
  <div class="c-sec__head"><div><p class="v2-kick v2-kick--dark">Experience</p><h2>Selected work.</h2></div></div>
  <div class="v2-wk v2-wk--3">
-  <article class="v2-wk__item"><a href="work.html#marvel" data-event="work_marvel_click"><div class="v2-wk__media"><picture><source type="image/webp" srcset="img/work-marvel.webp"/><img src="img/work-marvel.jpg" width="808" height="576" alt="Marvel logo on a phone over a spread of Marvel comic pages" loading="lazy" decoding="async"/></picture></div>
-   <p class="v2-wk__proj">Marvel Mobile &middot; Licensed IP</p><h3>Putting superheroes in everyone&rsquo;s pocket.</h3><p>Before smartphones transformed entertainment, I helped build Marvel&rsquo;s mobile games business, bringing some of the world&rsquo;s most beloved characters to an entirely new generation of players.</p><p class="v2-wk__role"><b>My role</b> Senior Director, Marvel Mobile | MFORMA / Hands-On Mobile</p></a></article>
-  <article class="v2-wk__item"><a href="work.html#ogmento" data-event="work_ogmento_click"><div class="v2-wk__media"><picture><source type="image/webp" srcset="img/work-nba.webp"/><img src="img/work-nba.jpg" width="1024" height="500" alt="NBA King of the Court location-based AR game on a phone over a city street" loading="lazy" decoding="async"/></picture></div>
-   <p class="v2-wk__proj">Ogmento &middot; Location-based AR</p><h3>Turning the world into a game board.</h3><p>Years before location-based AR gaming became a global phenomenon, we were exploring how streets, buildings and everyday places could become part of the game itself.</p><p class="v2-wk__role"><b>My role</b> Co-founder and President</p></a></article>
-  <article class="v2-wk__item"><a href="work.html#louvre" data-event="work_louvre_click"><div class="v2-wk__media"><picture><source type="image/webp" srcset="img/work-louvre.webp"/><img src="img/work-louvre.jpg" width="800" height="450" alt="Visa Live at Le Louvre, a mixed-reality concert streamed into Roblox" loading="lazy" decoding="async"/></picture></div>
-   <p class="v2-wk__proj">Visa Live at Le Louvre</p><h3>A museum without walls.</h3><p>A live musical performance at one of the world&rsquo;s most iconic cultural institutions became a shared experience in a virtual world, connecting music, culture and interactive entertainment.</p><p class="v2-wk__role"><b>My role</b> Co-producer, EverGame Media</p><p class="v2-wk__award">2024 w3 Awards | Best in Show. EverGame Media project award.</p></a></article>
+  <article class="v2-wk__item"><a href="/work.html#marvel" data-event="work_marvel_click"><div class="v2-wk__media"><picture><source type="image/webp" srcset="img/work-marvel.webp"/><img src="img/work-marvel.jpg" width="808" height="576" alt="Marvel logo on a phone over a spread of Marvel comic pages" loading="lazy" decoding="async"/></picture></div>
+   <p class="v2-wk__proj">Marvel Mobile &middot; Licensed IP</p><h3>Putting superheroes in everyone&rsquo;s pocket.</h3><p>I helped build Marvel&rsquo;s mobile games business before smartphones changed entertainment, bringing its characters to a new generation of players.</p><p class="v2-wk__role"><b>My role</b> Senior Director, Marvel Mobile | MFORMA / Hands-On Mobile</p></a></article>
+  <article class="v2-wk__item"><a href="/work.html#ogmento" data-event="work_ogmento_click"><div class="v2-wk__media"><picture><source type="image/webp" srcset="img/work-nba.webp"/><img src="img/work-nba.jpg" width="1024" height="500" alt="NBA King of the Court location-based AR game on a phone over a city street" loading="lazy" decoding="async"/></picture></div>
+   <p class="v2-wk__proj">Ogmento &middot; Location-based AR</p><h3>Turning the world into a game board.</h3><p>Years before location-based AR went global, we explored how streets and buildings could become part of the game.</p><p class="v2-wk__role"><b>My role</b> Co-founder and President</p></a></article>
+  <article class="v2-wk__item"><a href="/work.html#louvre" data-event="work_louvre_click"><div class="v2-wk__media"><picture><source type="image/webp" srcset="img/work-louvre.webp"/><img src="img/work-louvre.jpg" width="800" height="450" alt="Visa Live at Le Louvre, a mixed-reality concert streamed into Roblox" loading="lazy" decoding="async"/></picture></div>
+   <p class="v2-wk__proj">Visa Live at Le Louvre</p><h3>A museum without walls.</h3><p>A live performance at one of the world&rsquo;s great museums became a shared experience in a virtual world.</p><p class="v2-wk__role"><b>My role</b> Co-producer, EverGame Media</p><p class="v2-wk__award">2024 w3 Awards | Best in Show. EverGame Media project award.</p></a></article>
  </div>
- <p class="v2-wk__foot"><a class="btn btn--line" href="work.html" data-event="work_portfolio_btn">View the full portfolio</a></p>
+ <p class="v2-wk__foot"><a class="btn btn--line" href="/work.html" data-event="work_portfolio_btn">View the full portfolio</a></p>
  <p class="v2-legal">Selected work from Brian Selzer&rsquo;s career, including projects developed with employers and production partners. Project credits identify Brian&rsquo;s individual role. Third-party intellectual property belongs to its respective owners.</p>
 </div></section>
 
 
-<section class="surf-light c-sec" id="capabilities"><div class="wrap">
- <div class="c-sec__head"><div><p class="v2-kick">Capabilities</p><h2>What BlueSe7en does.</h2></div></div>
- <div class="v2-caps">
-  <article class="v2-cap"><span class="label v2-cap__n">01</span><h3>Executive Production</h3><p>Project leadership from concept to delivery: development oversight, team assembly, creative direction and shipping across games and interactive experiences.</p></article>
-  <article class="v2-cap"><span class="label v2-cap__n">02</span><h3>IP, Worldbuilding &amp; Gaming</h3><p>Original IP development, character creation, worldbuilding, franchise expansion, licensing and interactive entertainment across digital and physical worlds.</p></article>
-  <article class="v2-cap"><span class="label v2-cap__n">03</span><h3>Business Development &amp; Strategic Partnerships</h3><p>Commercial opportunities, alliances and ecosystem development, with the right partners in the room.</p></article>
-  <article class="v2-cap"><span class="label v2-cap__n">04</span><h3>XR, AI &amp; Emerging Platforms</h3><p>Spatial computing, intelligent experiences, location-based entertainment and the new platforms growing around them.</p></article>
-  <article class="v2-cap"><span class="label v2-cap__n">05</span><h3>Product &amp; Commercial Strategy</h3><p>Product innovation, market positioning, monetization, go-to-market planning and the roadmap that ties them together.</p></article>
-  <article class="v2-cap v2-cap--net"><span class="label v2-cap__n">Supporting strength</span><h3>Industry relationships</h3><p>A working network across entertainment, gaming, technology, creators, brands and production partners. It helps shape who gets brought into a project and how quickly it moves.</p></article>
- </div>
-
- <div class="v2-as" id="applied-storytelling">
-  <div class="v2-as__lead"><p class="v2-kick v2-kick--dark">Specialist capability</p><h3>Applied Storytelling</h3><p class="v2-as__tag">Entertainment intelligence for human performance.</p></div>
-  <div class="v2-as__body"><p>I bring the principles of gaming, interactive storytelling and emerging technology into industries where human engagement drives measurable outcomes. My focus is designing experiences that help people learn, develop skills, change behaviors and build lasting relationships with products, organizations and ideas.</p>
-   <p><a class="v2-more" href="mailto:brian@brianselzer.com?subject=Applied%20Storytelling%20inquiry&body=Company%3A%0AWhat%20you%20want%20people%20to%20learn%20or%20do%3A%0ATimeline%3A" data-event="applied_storytelling_click">Discuss Applied Storytelling &rarr;</a> <span class="v2-addr">brian@brianselzer.com</span></p></div>
- </div>
-
- <div class="v2-ind2"><p class="v2-ind2__h">Where the work lands</p>
-  <ul class="v2-ind2__list"><li>Entertainment IP</li><li>Games</li><li>Consumer products and licensing</li><li>Experiential entertainment</li><li>Emerging technology</li><li>Education and training</li></ul></div>
-</div></section>
-
-<section class="surf-dark c-sec v2-how" id="engage"><div class="wrap v2-how__in">
- <div class="v2-how__intro"><p class="v2-kick v2-kick--dark">Engagement</p><h2>Ways to work together.</h2>
-  <p>BlueSe7en is an independent strategy and production practice led by Brian Selzer. Clients work directly with Brian, drawing on more than 25 years across gaming, entertainment IP, emerging technology and interactive experiences.</p>
-  <p>For larger scopes, Brian assembles the right collaborators around the project and remains accountable for the work.</p>
-  <p class="v2-how__note">Engagements take the shape of scoped projects, advisory assignments, monthly retainers or fractional roles. Scope, terms and responsibilities are agreed case by case.</p>
-  <p><a class="v2-more" href="advisory.html" data-event="engage_advisory_click">How companies work with BlueSe7en &rarr;</a></p></div>
- <ol class="v2-how__list">
-  <li><span class="v2-how__n">A</span><h3>Executive Production</h3><p>Senior project leadership from concept and development through production and delivery.</p></li>
-  <li><span class="v2-how__n">B</span><h3>Executive &amp; Fractional Leadership</h3><p>Experienced leadership embedded in a business, initiative or product team.</p></li>
-  <li><span class="v2-how__n">C</span><h3>Strategic Advisory</h3><p>Focused expertise for product innovation, IP development and consequential business decisions.</p></li>
-  <li><span class="v2-how__n">D</span><h3>Business Development &amp; Partnerships</h3><p>Commercial opportunities, licensing, strategic relationships and new-market expansion.</p></li>
- </ol>
+<section class="lab-teaser" id="lab" aria-labelledby="lab-h"><div class="wrap lab-teaser__in">
+ <div><p class="v2-kick">The Lab</p><h2 id="lab-h">What I am building for myself.</h2><p>Original worlds and creative technology experiments, developed alongside my client work.</p><a class="lab-more lab-more--dark" href="/lab/" data-event="home_lab_enter">Enter the Lab &rarr;</a></div>
+ <div class="lab-teaser__tiles"><a href="/lab/ultrobots/" data-event="home_lab_ultrobots"><div class="lab-plate" style="--lab-from:#2B1810;--lab-to:#0B0D14;--lab-accent:#FFB347" aria-hidden="true"><span class="lab-plate__word">Ultrobots</span></div><span class="lab-t">Ultrobots<small>In development</small></span></a><a href="/lab/astrosquid/" data-event="home_lab_astrosquid"><div class="lab-plate" style="--lab-from:#0F2347;--lab-to:#070B16;--lab-accent:#FF8A3D" aria-hidden="true"><span class="lab-plate__word">Astro Squid</span></div><span class="lab-t">Astro Squid<small>In development</small></span></a><a href="/lab/character-intelligence/" data-event="home_lab_character_intelligence"><div class="lab-plate" style="--lab-from:#1B2433;--lab-to:#0A0D14;--lab-accent:#C99A55" aria-hidden="true"><span class="lab-plate__word">Character Intelligence</span></div><span class="lab-t">Character Intelligence<small>Visual exploration</small></span></a></div>
 </div></section>
 
 <section class="surf-light c-sec v2-aboutbrian" id="about"><div class="wrap c-about">
  <picture><source type="image/webp" srcset="img/brian-about-640.webp 640w, img/brian-about-816.webp 816w" sizes="(max-width:1023px) 100vw, 460px"/><img src="img/brian-about-816.jpg" srcset="img/brian-about-640.jpg 640w, img/brian-about-816.jpg 816w" sizes="(max-width:1023px) 100vw, 460px" width="816" height="1020" alt="Brian Selzer seated in a leather chair" loading="lazy"/></picture>
  <div><h2>About Brian</h2>
  <p class="v2-about__lead">I&rsquo;ve always been drawn to what&rsquo;s possible when worlds collide.</p>
- <p>I started in entertainment, creating characters and stories at a time when the internet was opening up entirely new possibilities for creative expression.</p>
- <p>That curiosity took me from original IP and comics into licensed mobile games for Marvel, then into augmented reality, where the physical world itself became a canvas for play.</p>
- <p>I&rsquo;ve spent much of my career exploring emerging technologies before their possibilities were fully understood. What fascinates me is what we can do with them, how they change the way people experience the world and the kinds of businesses we can build around those experiences.</p>
- <p>Today, through BlueSe7en, I work with people and companies who share that curiosity and have the ambition to turn it into something real.</p>
- <p>There&rsquo;s still a great deal of unexplored territory ahead. That&rsquo;s where I love to work.</p>
+ <p>I started in entertainment, creating characters and stories as the internet opened new ways to share them. That curiosity took me from original IP and comics to licensed mobile games for Marvel, then to augmented reality, where the physical world became a canvas for play.</p>
+ <p>I like arriving before a technology&rsquo;s possibilities are fully understood, and working out what people can do with it and what businesses can grow around it.</p>
+ <p>Through BlueSe7en, I lead AI-enabled teams and build working prototypes so clients can test an idea before committing to production. I also design automated workflows that give creative teams more time to experiment. Some of what I am inventing for myself lives in <a href="/lab/" data-event="about_lab_click">the Lab</a>.</p>
 
  <div class="v2-lead" id="leadership">
   <p class="v2-kick">Executive &amp; Fractional Leadership</p>
   <h3>Building what&rsquo;s next, together.</h3>
-  <p>I enjoy working with ambitious founders, creative teams and established companies at moments when new possibilities are opening up.</p>
-  <p>Sometimes that means developing an original property or bringing a new product to market. Other times, it means stepping into a leadership role, shaping a vision and helping a team find its way forward.</p>
-  <p>I bring the perspective of a founder, the instincts of a producer and decades of experience navigating emerging markets.</p>
-  <p>If you&rsquo;re building something interesting, I&rsquo;d love to hear about it.</p>
+  <p>I work with founders, creative teams and established companies at moments of change, as a fractional leader, contract producer or, for the right opportunity, a full-time executive.</p>
   <p class="v2-lead__act"><a class="btn btn--ink" href="mailto:brian@brianselzer.com?subject=Executive%20or%20fractional%20leadership%20inquiry&body=Company%3A%0ARole%20or%20scope%3A%0ATimeline%3A" data-event="leadership_email_click">Email about a role</a><a class="btn btn--line-dark" href="https://www.linkedin.com/in/brianselzer/" data-event="leadership_linkedin_click">LinkedIn</a> <span class="v2-addr">brian@brianselzer.com</span></p>
   <!-- Executive CV: when a PDF is approved and uploaded, add an "Executive CV" link in the line above. Do not publish a placeholder. -->
  </div>
- <p class="v2-about__links"><a href="insights.html#speaking">Speaking &amp; Workshops</a></p>
+ 
  </div>
 </div></section>
 
 <section class="surf-dark c-sec v2-method" id="insights"><div class="wrap">
  <div class="v2-method__in">
-  <div><p class="v2-kick v2-kick--dark">Insights and methodology</p><h2>Making the world <span class="acc">playable.</span></h2></div>
-  <div><p class="v2-method__p">My perspective comes from more than 25 years of designing where human behavior, interactive entertainment and emerging technology meet. Playable Systems Design is the method that grew out of it, for building connected experiences and lasting relationships with the people who take part.</p>
-  <p class="c-pov__links v2-links"><a href="playablesystems.html" data-event="pov_ps_click">Playable Systems Design &rarr;</a><a href="insights.html" data-event="pov_insights_click">Insights &rarr;</a><a href="lab.html" data-event="pov_lab_click">The Lab &rarr;</a></p>
-  <form class="c-hero__sub-form v2-sub" action="https://brianselzer.substack.com/subscribe" method="get" target="_blank" rel="noopener" data-event="insights_submit"><label for="sig-email">Get my new writing by email.</label><div><input id="sig-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" required/><button type="submit">Subscribe</button></div><p class="v2-note">Your email goes to Substack, which sends the newsletter.</p></form></div>
+  <div><p class="v2-kick v2-kick--dark">Insights</p><h2>The world is becoming <span class="acc">playable.</span></h2></div>
+  <div><p class="v2-method__p">Essays on games, AI and the places where digital and physical life meet, drawn from more than 25 years of building in them. I also speak and run workshops.</p>
+  <p class="c-pov__links v2-links"><a href="/insights.html" data-event="pov_insights_click">Read Insights &rarr;</a><a href="/insights.html#speaking" data-event="home_speaking_click">Speaking &amp; Workshops &rarr;</a><a href="/playablesystems.html" data-event="pov_ps_click">Playable Systems Design &rarr;</a></p>
+  <form class="c-hero__sub-form v2-sub" action="https://brianselzer.substack.com/subscribe" method="get" target="_blank" rel="noopener" data-event="insights_submit"><label for="sig-email">Get new writing by email.</label><div><input id="sig-email" type="email" name="email" placeholder="you@company.com" autocomplete="email" required/><button type="submit">Subscribe</button></div></form></div>
  </div>
 </div></section>
 
 <section class="c-cta" id="contact"><div class="wrap c-cta__in">
- <div><h2>Have a project, a product opportunity or a strategic challenge?</h2><p class="v2-cta__sub">Let&rsquo;s talk about what you&rsquo;re building and where BlueSe7en can help.</p></div>
+ <div><h2>What are you building?</h2><p class="v2-cta__sub">Tell me about the project, the product or the role.</p></div>
  <div class="c-cta__act">
-  <a class="btn btn--ink" href="mailto:brian@brianselzer.com?subject=Project%20or%20partnership%20inquiry&body=Name%20and%20company%3A%0AProject%20or%20need%3A%0ATimeline%3A%0ABudget%20(optional)%3A" data-event="contact_project_click">Start a Conversation</a>
-  <a class="btn btn--oink" href="mailto:brian@brianselzer.com?subject=Executive%20or%20fractional%20leadership%20inquiry&body=Company%3A%0ARole%20or%20scope%3A%0ATimeline%3A" data-event="contact_hire_click">Fractional or executive role</a>
-  <a class="btn btn--oink" href="mailto:brian@brianselzer.com?subject=RFP%20or%20partnership%20inquiry&body=Company%3A%0ARFP%20or%20partnership%20details%3A%0ATimeline%3A" data-event="contact_rfp_click">RFP or partnership</a>
+  <a class="btn btn--ink" href="/contact.html" data-event="home_close_lets_talk">Let&rsquo;s Talk</a>
   <p class="c-cta__alt">Or email <a href="mailto:brian@brianselzer.com" data-event="contact_email_click">brian@brianselzer.com</a> &middot; <a href="https://calendly.com/brian-selzer/30min" target="_blank" rel="noopener" data-event="contact_book_click">book a call</a> &middot; <a href="https://www.linkedin.com/in/brianselzer/" data-event="contact_linkedin_click">LinkedIn</a></p>
  </div></div></section>
 </main>
-<footer><div class="wrap"><span>&copy; 2026 Brian Selzer &middot; BlueSe7en &middot; Los Angeles</span><span><a href="index.html#capabilities">Capabilities</a><a href="work.html">Work</a><a href="index.html#leadership">Executive &amp; Fractional Leadership</a><a href="advisory.html">Advisory</a><a href="playablesystems.html">Playable Systems</a><a href="insights.html">Insights</a><a href="lab.html">Lab</a><a href="contact.html">Let&rsquo;s Talk</a></span></div></footer>
+<footer><div class="wrap"><span>&copy; 2026 Brian Selzer &middot; BlueSe7en &middot; Los Angeles</span><span><a href="/strategy/">Strategy</a><a href="/studio/">Studio</a><a href="/work.html">Work</a><a href="/lab/">The Lab</a><a href="/insights.html">Insights</a><a href="/index.html#about">About</a><a href="/strategy/#leadership">Executive &amp; Fractional Leadership</a><a href="/playablesystems.html">Playable Systems</a><a href="/contact.html">Let&rsquo;s Talk</a></span></div></footer>
 <script src="home.js" defer></script>
+<script src="globe.js" defer></script>
 </body></html>

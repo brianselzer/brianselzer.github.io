@@ -1,0 +1,169 @@
+{
+ "site": "https://brianselzer.com",
+ "substack": "https://brianselzer.substack.com",
+ "email": "brian@brianselzer.com",
+ "hub": {
+  "kicker": "The Lab",
+  "h1": "Exploring what&rsquo;s next <span class=\"acc\">through play.</span>",
+  "sub": "Original worlds and creative technology experiments from BlueSe7en&rsquo;s independent R&amp;D practice.",
+  "sub2": ""
+ },
+ "projects": [
+  {
+   "slug": "ultrobots",
+   "name": "Ultrobots",
+   "group": "world",
+   "status": "In development",
+   "tagline": "The future has a heart.",
+   "premise": "An original entertainment universe about intelligent machines and what they can teach us about being human.",
+   "intro": "Ultrobots imagines a future where technology has surpassed us and chooses to help us remember what makes us human. It is being developed as an original property, with story, character and visual work under way.",
+   "cardline": "Intelligent machines, human agency and what it means to be human.",
+   "theme": {
+    "from": "#2B1810",
+    "to": "#0B0D14",
+    "accent": "#FFB347"
+   },
+   "image": null,
+   "gallery": [],
+   "meta": "Ultrobots is an original entertainment property in development by Brian Selzer. The future has a heart.",
+   "rows": [
+    [
+     "Status",
+     "In development"
+    ],
+    [
+     "Focus",
+     "Story, characters and visual development"
+    ],
+    [
+     "Open to",
+     "Licensing, publishing and collaboration conversations"
+    ]
+   ],
+   "ctas": [
+    {
+     "label": "Explore licensing or collaboration",
+     "href": "mailto:EMAIL?subject=Ultrobots%20licensing%20or%20collaboration&body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A",
+     "event": "lab_inquiry_ultrobots",
+     "kind": "primary"
+    },
+    {
+     "label": "Follow on Substack",
+     "href": "SUBSTACK",
+     "event": "lab_follow_ultrobots",
+     "kind": "line"
+    }
+   ]
+  },
+  {
+   "slug": "astrosquid",
+   "name": "Astro Squid",
+   "group": "world",
+   "status": "In development",
+   "tagline": "",
+   "premise": "A squid who dreams of becoming an astronaut, and an adventure that links the ocean to outer space.",
+   "intro": "Astro Squid is an original property for curious readers of all ages. It begins as an illustrated book and is being designed as a world that could grow into other formats. The character and visual direction are still being refined.",
+   "cardline": "Curiosity, discovery and invention, from the deep sea to deep space.",
+   "theme": {
+    "from": "#0F2347",
+    "to": "#070B16",
+    "accent": "#FF8A3D"
+   },
+   "image": null,
+   "gallery": [],
+   "meta": "Astro Squid is an original illustrated-book property in development by Brian Selzer, linking the ocean and outer space.",
+   "rows": [
+    [
+     "Status",
+     "In development"
+    ],
+    [
+     "Format",
+     "Illustrated book first"
+    ],
+    [
+     "Open to",
+     "Publishing, development and licensing conversations"
+    ]
+   ],
+   "ctas": [
+    {
+     "label": "Explore publishing or licensing",
+     "href": "mailto:EMAIL?subject=Astro%20Squid%20publishing%20or%20licensing&body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A",
+     "event": "lab_inquiry_astrosquid",
+     "kind": "primary"
+    },
+    {
+     "label": "Follow on Substack",
+     "href": "SUBSTACK",
+     "event": "lab_follow_astrosquid",
+     "kind": "line"
+    }
+   ]
+  },
+  {
+   "slug": "character-intelligence",
+   "name": "Character Intelligence",
+   "group": "experiment",
+   "status": "Visual exploration",
+   "tagline": "Identity before image.",
+   "premise": "A design study in embodied AI and intelligent characters.",
+   "intro": "Most AI arrives as a text box. This territory explores what changes when an intelligent system is designed like a character, with a role, a point of view and a recognizable presence, before anyone draws a face.",
+   "cardline": "How personality, identity and presence shape the way people relate to technology.",
+   "theme": {
+    "from": "#1B2433",
+    "to": "#0A0D14",
+    "accent": "#C99A55"
+   },
+   "image": null,
+   "gallery": [],
+   "meta": "Character Intelligence is a design study in embodied AI and intelligent characters by Brian Selzer.",
+   "rows": [
+    [
+     "Status",
+     "Visual exploration"
+    ],
+    [
+     "What exists",
+     "Concept work and design principles"
+    ],
+    [
+     "What does not",
+     "A public product or live demo"
+    ]
+   ],
+   "ctas": [
+    {
+     "label": "Discuss a character project",
+     "href": "mailto:EMAIL?subject=Character%20intelligence%20project&body=Name%20and%20organization%3A%0AThe%20character%20or%20product%3A%0ATimeline%3A",
+     "event": "lab_inquiry_character",
+     "kind": "primary"
+    },
+    {
+     "label": "See the Studio",
+     "href": "/studio/",
+     "event": "lab_to_studio_character",
+     "kind": "line"
+    }
+   ]
+  }
+ ],
+ "journal": [
+  {
+   "date": "2026-12-23",
+   "project": "ultrobots",
+   "format": "Design decision",
+   "title": "The heart of the story is set",
+   "summary": "Intelligence makes it possible. Love gives it purpose. Every character, story and product idea for Ultrobots now gets measured against that line.",
+   "approved": false
+  },
+  {
+   "date": "2026-12-12",
+   "project": "astrosquid",
+   "format": "Project milestone",
+   "title": "Beyond the Surface is designed",
+   "summary": "The first Astro Squid mission now has a full design specification: a short science expedition about getting a squid across a beach. It is a plan on paper for now, and there is no playable build yet.",
+   "approved": false
+  }
+ ]
+}
