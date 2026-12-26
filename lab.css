@@ -134,3 +134,12 @@
 @media(max-width:1023px){.lab-teaser__tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:520px){.lab-teaser__tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .lab-plate--contain{background:#fff}.lab-plate--contain img{object-fit:contain!important;padding:8%}
+
+/* V2.1: Inside the Lab on the dark canvas */
+.lab-teaser{background:var(--ink-2);border-top:1px solid var(--ink-line)}
+.lab-teaser h2{color:var(--bone)}
+.lab-teaser p{color:var(--txt-light)}
+.lab-teaser .v2-kick{color:var(--signal)}
+.lab-teaser__tiles span.lab-t{color:var(--txt-light)}
+.lab-teaser__tiles span.lab-t small{color:var(--txt-dim)}
+.lab-teaser .lab-more{color:var(--signal)}
