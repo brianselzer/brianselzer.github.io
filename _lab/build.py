@@ -8,6 +8,7 @@ from shared import head as _head, nav, FOOT, TAIL, SITE, EMAIL
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = json.load(open(os.path.join(ROOT, "_lab", "data.json"), encoding="utf-8"))
 SUB = D["substack"]
+D["projects"] = [p for p in D["projects"] if not p.get("hidden")]
 P = {p["slug"]: p for p in D["projects"]}
 MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 
@@ -46,14 +47,12 @@ def notes(entries, h="h3"):
     return f'<ol class="lab-j">{out}</ol>'
 
 def build_hub():
-    h = D["hub"]; w = [P["ultrobots"], P["astrosquid"]]; ci = P["character-intelligence"]
+    h = D["hub"]; w = [P["ultrobots"], P["astrosquid"]]
     s = head("The Lab | BlueSe7en", "Original entertainment worlds and creative technology experiments from BlueSe7en, the independent practice of Brian Selzer.", "/lab/")
     s += nav("lab") + '\n<main id="main">\n'
     s += f'''<section class="lab-hero"><div class="wrap"><p class="label lab-hero__k">{h["kicker"]}</p><h1>{h["h1"]}</h1><p class="lab-hero__sub">{h["sub"]}</p></div></section>
 <section class="lab-sec surf-dark" id="worlds"><div class="wrap"><div class="lab-head"><p class="v2-kick v2-kick--dark">Original worlds</p><h2>Properties in development.</h2></div>
 <div class="lab-grid lab-grid--stack">{card(w[0], "lab-card lab-card--lead")}{card(w[1], "lab-card lab-card--lead")}</div></div></section>
-<section class="lab-sec lab-sec--rd" id="experiments"><div class="wrap"><div class="lab-head"><p class="v2-kick v2-kick--dark">Experiments</p><h2>Intelligence and play.</h2></div>
-{card(ci, "lab-card lab-card--rd")}</div></section>
 '''
     ents = approved()[:3]
     if ents:
@@ -104,9 +103,9 @@ if __name__ == "__main__":
     build_stub("lab.html", "/lab/", "The Lab | BlueSe7en")
     # Retired from the public build (held privately): remove generated output if present
     import shutil
-    for old in ("lab/rezdom", "lab/designing-marshall", "lab/journal"):
+    for old in ("lab/rezdom", "lab/designing-marshall", "lab/journal", "lab/character-intelligence"):
         shutil.rmtree(os.path.join(ROOT, old), ignore_errors=True)
-    for old in ("img/og-lab-rezdom.jpg", "img/og-lab-designing-marshall.jpg"):
+    for old in ("img/og-lab-rezdom.jpg", "img/og-lab-designing-marshall.jpg", "img/og-lab-character-intelligence.jpg"):
         try: os.remove(os.path.join(ROOT, old))
         except FileNotFoundError: pass
     print("built")

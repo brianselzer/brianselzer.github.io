@@ -145,7 +145,8 @@
      "event": "lab_to_studio_character",
      "kind": "line"
     }
-   ]
+   ],
+   "hidden": true
   }
  ],
  "journal": [

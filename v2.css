@@ -489,3 +489,56 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .st-band .c-rows a,.st-band .st-note a,.st-band .st-ways a{text-decoration:underline;text-underline-offset:3px}
 .ct-row h2{font-family:var(--f-sub,var(--f-display));font-weight:var(--f-display-w);letter-spacing:-.025em;font-size:clamp(22px,2.4vw,32px);line-height:1.08;margin-bottom:4px}
 .v2-about-panel p a{text-decoration:underline;text-underline-offset:3px}
+
+/* ---- Art direction pass 3: perspective, framework graphic, light cred strip, Lab features ---- */
+.v2-cred{background:var(--bone);border-top:0;border-bottom:1px solid var(--bone-line);padding:20px 0}
+.v2-cred__h{color:var(--txt-mid)}
+.v2-cred__txt{color:var(--txt-dark);opacity:1}
+.v2-hero__stage{background-image:linear-gradient(rgba(0,201,222,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(0,201,222,.07) 1px,transparent 1px),radial-gradient(ellipse at 70% 20%,rgba(0,201,222,.12),transparent 60%);background-size:26px 26px,26px 26px,auto;border-color:rgba(0,201,222,.35)}
+.hp-persp{background:var(--ink);color:var(--bone);padding:clamp(56px,7vw,96px) 0 clamp(32px,4vw,56px)}
+.hp-persp__top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center;margin-bottom:clamp(28px,4vw,56px)}
+.hp-persp h2{font-family:var(--f-display);font-weight:var(--f-display-w);letter-spacing:var(--f-display-ls);font-size:clamp(38px,5vw,68px);line-height:1;color:var(--bone)}
+.hp-persp__lead{margin-top:20px;font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:var(--txt-light);max-width:30em}
+.hp-persp__fig{margin:0}.hp-persp__fig img{display:block;width:100%;height:auto}
+.hp-persp .hp-what__grid{margin-top:0}
+.hp-work .v2-wk__item a{color:inherit}
+.v2-aboutbrian.surf-light .v2-about-panel{background:transparent;padding:0;box-shadow:none}
+.lab-teaser__head{max-width:40em;margin-bottom:clamp(24px,3vw,40px)}
+.lab-teaser__head p{color:var(--txt-light)}
+.lab-teaser__feat{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,28px)}
+.lab-teaser__feat a{display:block;color:var(--bone)}
+.lab-teaser__feat .lab-plate{aspect-ratio:16/10;padding:clamp(16px,2vw,28px)}
+.lab-teaser__feat .lab-plate__word{font-size:clamp(28px,4vw,56px)}
+.lab-teaser__feat .lab-t{display:block;margin-top:14px;font:500 14px var(--f-label);letter-spacing:.08em;text-transform:uppercase}
+.lab-teaser__feat .lab-t small{display:block;margin-top:4px;color:var(--signal);letter-spacing:.06em}
+.lab-teaser__feat .lab-d{display:block;margin-top:8px;color:var(--txt-light);font-size:16px;line-height:1.5;max-width:28em}
+.lab-teaser__feat a:hover .lab-plate,.lab-teaser__feat a:focus-visible .lab-plate{transform:translateY(-3px)}
+.lab-teaser__more{margin-top:clamp(20px,2.4vw,32px)}
+.st-hero__grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center}
+.st-hero__art{margin:0}.st-hero__art img{display:block;width:100%;height:auto}
+.st-hero__photo img{border:1px solid rgba(0,201,222,.35)}
+.st-hero__photo figcaption{margin-top:10px;font:500 12px var(--f-label);letter-spacing:.08em;text-transform:uppercase;color:var(--txt-dim)}
+.st-eng{padding-top:clamp(56px,6vw,88px);padding-bottom:clamp(56px,6vw,88px)}
+.st-eng .st-ways{color:var(--txt-dark)}
+.st-eng .st-note{color:var(--txt-mid)}
+.st-eng a:not(.btn){text-decoration:underline}
+.st-eng .btn{margin-top:8px}
+@media(max-width:1023px){
+ .hp-persp__top,.st-hero__grid{grid-template-columns:1fr}
+ .hp-persp__fig{max-width:460px}
+ .st-hero__art{max-width:480px}
+}
+@media(max-width:700px){
+ .lab-teaser__feat{grid-template-columns:1fr}
+ .lab-teaser__feat .lab-plate{aspect-ratio:16/9}
+}
+.hp-work .v2-wk p{color:var(--txt-mid)}
+.hp-work .v2-wk .v2-wk__role,.hp-work .v2-wk__award{color:var(--txt-mid)}
+.hp-work .v2-wk__role b{color:var(--txt-dark)}
+.hp-work .v2-wk__proj{color:var(--signal-ink)}
+.hp-work .v2-wk h3{color:var(--txt-dark)}
+.hp-work .v2-wk__media{box-shadow:none}
+.hp-work .v2-legal{color:var(--txt-mid)}
+.hp-work .btn--line{color:var(--txt-dark);border-color:var(--txt-dark)}
+.v2-aboutbrian.surf-light{background:var(--bone);border-top:0}
+.v2-aboutbrian.surf-light .v2-about-panel h2{color:var(--ink)}

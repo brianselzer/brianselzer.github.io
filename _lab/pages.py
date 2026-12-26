@@ -31,57 +31,55 @@ def offer(kicker, name, who, problem, deliv, nxt, cta_label, cta_href, ev):
 # ---------- STRATEGY ----------
 S_MAIL = mailto("Strategic challenge", ["Company:", "The decision or challenge:", "Timeline:"])
 S_SPRINT = mailto("Product & Experience Innovation Sprint", ["Company:", "The product, platform or experience:", "Timeline:"])
-S_ROLE = mailto("Executive or fractional leadership inquiry", ["Company:", "Role or scope:", "Timeline:"])
-strategy = head("Strategy | Brian Selzer, BlueSe7en", "Product, platform and partnership strategy from Brian Selzer. Consulting, fractional leadership and advisory for companies in games, entertainment and emerging technology.", "/strategy/", "/img/og-strategy.jpg") + nav("strategy") + f'''
+S_RETAIN = mailto("Advisory or fractional leadership", ["Company:", "What you need help with:", "Timeline:"])
+strategy = head("Strategy | Brian Selzer, BlueSe7en", "Product, platform and partnership strategy from Brian Selzer. Consulting, advisory and fractional strategic leadership for companies in games, entertainment and emerging technology.", "/strategy/", "/img/og-strategy.jpg") + nav("strategy") + f'''
 <main id="main" class="pg-strategy">
-<section class="c-hero--type" data-parallax>{PLANES}<div class="wrap">
- <p class="label c-hero__eyebrow"><span>&#9679;</span> Strategy</p>
- <h1>Navigate <span class="acc">what&rsquo;s next.</span></h1>
- <p class="c-hero__sub">Senior counsel for companies deciding what to build, where to place a bet and who to build it with.</p>
- <div class="c-hero__ctas"><a class="btn btn--sig" href="{S_MAIL}" data-event="strategy_hero_inquiry">Discuss a strategic challenge</a><a class="btn btn--line" href="/work.html" data-event="strategy_hero_work">See the work</a></div>
+<section class="c-hero--type st-hero" data-parallax>{PLANES}<div class="wrap st-hero__grid">
+ <div><p class="label c-hero__eyebrow"><span>&#9679;</span> Strategy</p>
+ <h1>Find the opportunity in <span class="acc">what&rsquo;s next.</span></h1>
+ <p class="c-hero__sub">I help companies in entertainment and technology see where the next commercial opportunity is, then decide what to build, who to build it with and how to take it to market.</p>
+ <div class="c-hero__ctas"><a class="btn btn--sig" href="{S_MAIL}" data-event="strategy_hero_inquiry">Discuss a strategic challenge</a><a class="btn btn--line" href="/work.html" data-event="strategy_hero_work">See the work</a></div></div>
+ <figure class="st-hero__art"><img src="/img/opportunity.svg" width="520" height="400" alt="Two overlapping circles, technology and audience, with the opportunity marked where they meet." decoding="async"/></figure>
 </div></section>
 
 <section class="surf-dark c-sec st-band"><div class="wrap c-split">
- <div class="c-split__title"><span class="label">Strategy</span><h2>Where I can help.</h2></div>
+ <div class="c-split__title"><span class="label">Where I help</span><h2>Make the next move count.</h2></div>
  {rows(dark=True, items=[
-  ("A new product, platform or experience", "I size the opportunity, shape the concept and say plainly what it would take to build."),
-  ("IP that should be working harder", "I map where a franchise, character or story can go next, and who should help take it there."),
-  ("Partners you do not have yet", "Licensing, alliances and business development, with introductions across games, entertainment and technology."),
-  ("Experiences that do not add up", "When digital, physical and community pieces exist but do not reinforce each other, I use <a href=\"/playablesystems.html\" data-event=\"strategy_psd_click\">Playable Systems Design</a> to connect them."),
+  ("You are weighing a new product, platform or experience", "I size the opportunity, shape the concept and say plainly what it would take to build."),
+  ("You own IP that should be working harder", "I map where a franchise, character or story can go next, and who should help take it there."),
+  ("You need partners you do not have yet", "Licensing, alliances and business development, with introductions across games, entertainment and technology."),
+  ("Your digital, physical and community pieces do not add up", "I use <a href=\"/playablesystems.html\" data-event=\"strategy_psd_click\">Playable Systems Design</a> to make them reinforce each other."),
  ])}
 </div></section>
 
-{offer("Scoped engagement", "Product &amp; Experience Innovation Sprint",
+{offer("Start here", "Product &amp; Experience Innovation Sprint",
  "Companies evaluating a new product, technology, platform or experience.",
  "A promising idea with an unclear market, technology path or business case.",
  ["Opportunity assessment", "Product or experience concept", "Platform and technology recommendations", "Commercial feasibility considerations", "A recommended development roadmap"],
  "A short conversation to shape the scope.", "Discuss a sprint", S_SPRINT, "strategy_sprint")}
 
-<section class="surf-dark c-sec st-band st-band--alt" id="engage"><div class="wrap c-split">
- <div class="c-split__title"><span class="label">Ways to engage</span><h2>How we work together.</h2></div>
+<section class="surf-light c-sec st-eng" id="engage"><span id="leadership"></span><div class="wrap c-split">
+ <div class="c-split__title"><span class="label">How we work together</span><h2>Engagements, scoped to the job.</h2></div>
  <div><ul class="st-ways">
-  <li><b>Project consulting.</b> A defined question, a defined deliverable.</li>
-  <li><b>Strategic advisory.</b> A regular senior sounding board for ongoing decisions.</li>
-  <li><b>Fractional leadership.</b> Hands-on leadership inside a team or initiative.</li>
-  <li><b>Contract executive production.</b> Senior project leadership, covered on the <a href="/studio/" data-event="strategy_studio_link">Studio</a> page.</li>
+  <li><b>Project consulting.</b> A defined question and a defined deliverable.</li>
+  <li><b>Retained advisory.</b> A regular senior sounding board for decisions as they come up.</li>
+  <li><b>Fractional strategic leadership.</b> Hands-on leadership inside a team or initiative for a set period.</li>
   <li><b>Partnerships.</b> Commercial and creative arrangements built around a shared goal.</li>
  </ul>
- <p class="st-note">I lead engagements personally and bring in trusted collaborators when a project needs them.</p></div>
+ <p class="st-note">I lead engagements personally and bring in trusted collaborators when a project needs them. Hands-on production work is on the <a href="/studio/" data-event="strategy_studio_link">Studio</a> page.</p>
+ <p><a class="btn btn--ink" href="{S_RETAIN}" data-event="strategy_engage_inquiry">Discuss an engagement</a></p></div>
 </div></section>
 
-<section class="surf-dark c-sec" id="leadership"><div class="wrap c-split">
- <div class="c-split__title"><span class="label" style="color:var(--signal)">Executive &amp; fractional leadership</span><h2 style="font-family:var(--f-display);font-weight:var(--f-display-w);letter-spacing:var(--f-display-ls);font-size:clamp(32px,4vw,56px);line-height:1">Stepping in to lead.</h2></div>
- <div><p class="v2-intro v2-intro--dark">I take on leadership roles for companies and initiatives at moments of change: fractional, contract and, for the right opportunity, full time.</p>
- <p class="st-lead-act"><a class="btn btn--sig" href="{S_ROLE}" data-event="leadership_email_click">Email about a role</a> <a class="btn btn--line" href="https://www.linkedin.com/in/brianselzer/" data-event="leadership_linkedin_click">LinkedIn</a></p></div>
+<section class="surf-dark c-sec st-rel"><div class="wrap">
+ <h2 class="st-h2">Experience behind it.</h2>
+ <ul class="st-rel__grid"><li><a href="/work.html#marvel" data-event="strategy_work_marvel"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-marvel.webp"/><img src="/img/work-marvel.jpg" width="808" height="576" alt="Marvel mobile games on a phone over comic pages" loading="lazy"/></picture></span><span class="st-rel__t">Marvel Mobile<small>Licensed IP at scale</small></span></a></li><li><a href="/work.html#ogmento" data-event="strategy_work_ogmento"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-nba.webp"/><img src="/img/work-nba.jpg" width="1024" height="500" alt="NBA King of the Court location-based AR game on a phone over a city street" loading="lazy"/></picture></span><span class="st-rel__t">Ogmento<small>Location-based AR</small></span></a></li><li><a href="/work.html#louvre" data-event="strategy_work_louvre"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-louvre.webp"/><img src="/img/work-louvre.jpg" width="800" height="450" alt="Visa Live at Le Louvre, a mixed-reality concert stream" loading="lazy"/></picture></span><span class="st-rel__t">Visa Live at Le Louvre<small>Mixed reality and Roblox</small></span></a></li></ul>
 </div></section>
 
-<section class="surf-dark st-proof"><div class="wrap">
- <span class="label">Experience behind it</span>
- <div class="c-proof">
-  <div><b>Marvel</b><p>Led licensed mobile operations with P&amp;L visibility across more than 25 mobile titles.</p></div>
-  <div><b>Ogmento</b><p>Co-founded an early venture-backed AR gaming company.</p></div>
-  <div><b>Olympics &times; Roblox</b><p>Creative strategy and participation design, as a partner through EverGame Media.</p></div>
- </div></div></section>
+<section class="surf-dark c-sec st-band st-band--alt" id="applied-storytelling"><div class="wrap"><div class="v2-as">
+  <div class="v2-as__lead"><p class="v2-kick v2-kick--dark">Specialist capability</p><h3>Applied Storytelling</h3><p class="v2-as__tag">Entertainment intelligence for human performance.</p></div>
+  <div class="v2-as__body"><p>I bring the principles of gaming, interactive storytelling and emerging technology into industries where human engagement drives measurable outcomes. My focus is designing experiences that help people learn, develop skills, change behaviors and build lasting relationships with products, organizations and ideas.</p>
+   <p><a class="v2-more" href="mailto:{EMAIL}?subject=Applied%20Storytelling%20inquiry&body=Company%3A%0AWhat%20you%20want%20people%20to%20learn%20or%20do%3A%0ATimeline%3A" data-event="applied_storytelling_click">Discuss Applied Storytelling &rarr;</a></p></div>
+</div></div></section>
 
 <section class="c-cta"><div class="wrap c-cta__in">
  <div><h2>What are you deciding?</h2><p class="v2-cta__sub">Tell me the challenge and the timeline.</p></div>
@@ -97,26 +95,31 @@ T_MAIL = mailto("Creative project", ["Company:", "The project or property:", "Ti
 T_SPRINT = mailto("IP & Worldbuilding Sprint", ["Company or creator:", "The property or idea:", "Timeline:"])
 studio = head("Studio | Brian Selzer, BlueSe7en", "Creative development and executive production for entertainment IP, games and experiences, led by Brian Selzer.", "/studio/", "/img/og-studio.jpg") + nav("studio") + f'''
 <main id="main" class="pg-studio">
-<section class="c-hero--type" data-parallax>{PLANES}<div class="wrap">
- <p class="label c-hero__eyebrow"><span>&#9679;</span> Studio</p>
- <h1>Worlds worth <span class="acc">building.</span></h1>
- <p class="c-hero__sub">Creative development and executive production for entertainment IP, games and experiences that move across emerging platforms and the real world.</p>
- <div class="c-hero__ctas"><a class="btn btn--sig" href="{T_MAIL}" data-event="studio_hero_inquiry">Discuss a creative project</a><a class="btn btn--line" href="/work.html" data-event="studio_hero_work">See the work</a></div>
+<section class="c-hero--type st-hero st-hero--img" data-parallax>{PLANES}<div class="wrap st-hero__grid">
+ <div><p class="label c-hero__eyebrow"><span>&#9679;</span> Studio</p>
+ <h1>Bring new worlds <span class="acc">to life.</span></h1>
+ <p class="c-hero__sub">Executive production and creative development for original worlds, licensed properties and interactive experiences that reach beyond the screen.</p>
+ <div class="c-hero__ctas"><a class="btn btn--sig" href="{T_MAIL}" data-event="studio_hero_inquiry">Discuss a creative project</a><a class="btn btn--line" href="/work.html" data-event="studio_hero_work">See the work</a></div></div>
+ <figure class="st-hero__art st-hero__photo"><picture><source type="image/webp" srcset="/img/work-louvre.webp"/><img src="/img/work-louvre.jpg" width="800" height="450" alt="Visa Live at Le Louvre, a mixed-reality concert streamed into Roblox" decoding="async"/></picture><figcaption>Visa Live at Le Louvre. Co-producer, EverGame Media.</figcaption></figure>
 </div></section>
 
 <section class="surf-dark c-sec st-band"><div class="wrap c-split">
- <div class="c-split__title"><span class="label">The Studio</span><h2>From concept to production.</h2></div>
- <div><p class="v2-intro">It joins IP strategy, narrative systems, characters, audience and experience design with the production work that gets something made. You can hire me directly as executive producer, creative consultant, development partner or project leader.</p>
- {rows(dark=True, items=[
-  ("Executive production and creative leadership", "From concept through delivery, with the team and the plan to match."),
-  ("IP development and worldbuilding", "Original properties and franchise expansion, including characters and narrative."),
-  ("Games and interactive experiences", "Concept, design direction and production oversight."),
-  ("Physical-digital experiences", "Entertainment that moves between screens, places and communities."),
- ])}
+ <div class="c-split__title"><span class="label">The Studio</span><h2>From idea to experience.</h2></div>
+ <div><ul class="st-ways">
+  <li><b>Executive production.</b> Senior leadership from concept through delivery.</li>
+  <li><b>IP development.</b> Original properties and franchise expansion, with characters and narrative.</li>
+  <li><b>Interactive experiences.</b> Concept, design direction and production oversight.</li>
+  <li><b>Physical-digital experiences.</b> Entertainment that moves between screens, places and communities.</li>
+ </ul>
  <p class="st-note">Original IP is something I create. Licensed IP is something I produce or adapt for its rights holder, and I credit each that way. My own properties are in <a href="/lab/" data-event="studio_lab_link">the Lab</a>.</p></div>
 </div></section>
 
-{offer("Scoped engagement", "IP &amp; Worldbuilding Sprint",
+<section class="surf-dark c-sec st-rel st-rel--early"><div class="wrap">
+ <h2 class="st-h2">Related work.</h2>
+ <ul class="st-rel__grid"><li><a href="/work.html#marvel" data-event="studio_work_marvel"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-marvel.webp"/><img src="/img/work-marvel.jpg" width="808" height="576" alt="Marvel mobile games on a phone over comic pages" loading="lazy"/></picture></span><span class="st-rel__t">Marvel Mobile<small>Licensed IP</small></span></a></li><li><a href="/work.html#louvre" data-event="studio_work_louvre"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-louvre.webp"/><img src="/img/work-louvre.jpg" width="800" height="450" alt="Visa Live at Le Louvre, a mixed-reality concert stream" loading="lazy"/></picture></span><span class="st-rel__t">Visa Live at Le Louvre<small>Co-producer, EverGame Media</small></span></a></li><li><a href="/work.html#claires" data-event="studio_work_claires"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-claires.webp"/><img src="/img/work-claires.jpg" width="1029" height="611" alt="Claire's experience in Roblox" loading="lazy"/></picture></span><span class="st-rel__t">Claire&rsquo;s<small>Interactive brand experience</small></span></a></li></ul>
+</div></section>
+
+{offer("Start here", "IP &amp; Worldbuilding Sprint",
  "Companies and creators with an IP idea, or an existing property that needs a clear creative direction.",
  "Strong raw material without a shared vision, audience plan or path to production.",
  ["Creative direction", "Narrative and character frameworks", "Audience strategy", "Potential format extensions", "A development plan"],
@@ -127,11 +130,6 @@ studio = head("Studio | Brian Selzer, BlueSe7en", "Creative development and exec
   <div class="v2-as__body"><p>I bring the principles of gaming, interactive storytelling and emerging technology into industries where human engagement drives measurable outcomes. My focus is designing experiences that help people learn, develop skills, change behaviors and build lasting relationships with products, organizations and ideas.</p>
    <p><a class="v2-more" href="mailto:{EMAIL}?subject=Applied%20Storytelling%20inquiry&body=Company%3A%0AWhat%20you%20want%20people%20to%20learn%20or%20do%3A%0ATimeline%3A" data-event="applied_storytelling_click">Discuss Applied Storytelling &rarr;</a></p></div>
 </div></div></section>
-
-<section class="surf-dark c-sec st-rel"><div class="wrap">
- <h2 class="st-h2">Related work.</h2>
- <ul class="st-rel__grid"><li><a href="/work.html#marvel" data-event="studio_work_marvel"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-marvel.webp"/><img src="/img/work-marvel.jpg" width="808" height="576" alt="Marvel mobile games on a phone over comic pages" loading="lazy"/></picture></span><span class="st-rel__t">Marvel Mobile<small>Licensed IP</small></span></a></li><li><a href="/work.html#louvre" data-event="studio_work_louvre"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-louvre.webp"/><img src="/img/work-louvre.jpg" width="800" height="450" alt="Visa Live at Le Louvre, a mixed-reality concert stream" loading="lazy"/></picture></span><span class="st-rel__t">Visa Live at Le Louvre<small>Mixed-reality live event</small></span></a></li><li><a href="/work.html#claires" data-event="studio_work_claires"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-claires.webp"/><img src="/img/work-claires.jpg" width="1029" height="611" alt="Claire&rsquo;s world in Roblox with a piercing party mini-game" loading="lazy"/></picture></span><span class="st-rel__t">Claire&rsquo;s in Roblox<small>Brand world</small></span></a></li></ul>
-</div></section>
 
 <section class="c-cta"><div class="wrap c-cta__in">
  <div><h2>Have something worth building?</h2><p class="v2-cta__sub">Tell me about the property or project and where it stands.</p></div>
