@@ -119,7 +119,8 @@ studio = head("Studio | Brian Selzer, BlueSe7en", "BlueSe7en is an independent c
 
 <section class="surf-dark c-sec st-band st-model"><div class="wrap c-split">
  <div class="c-split__title"><span class="label">The Studio</span><h2>From idea to experience.</h2>
-  <p class="st-model__intro">I lead the work personally and assemble the right creative and technical talent around each project. Our teams can scale internationally as the work evolves.</p>
+  <p class="st-model__intro">BlueSe7en is built around a flexible production model. Drawing on an international network of experienced artists, developers, designers and production partners, we bring the right expertise to each project.</p>
+  <p class="st-model__intro st-model__intro--2">With direct executive leadership from concept through delivery, we combine established production disciplines with modern tools and workflows to move efficiently, manage complexity and maintain creative quality.</p>
   <figure class="st-model__fig"><img src="/img/opmodel.svg" width="480" height="340" alt="Operating model: executive production leadership at the centre, connected to creative development, technical development, production partners and the client team." loading="lazy" decoding="async"/></figure></div>
  <div><ul class="st-ways">
   <li><b>Executive production.</b> Senior project leadership from concept through delivery, including team assembly, development oversight and production accountability.</li>
@@ -134,10 +135,11 @@ studio = head("Studio | Brian Selzer, BlueSe7en", "BlueSe7en is an independent c
 </div></section>
 
 <section class="surf-light c-sec st-people" id="human-led"><div class="wrap c-split">
- <div class="c-split__title"><span class="label">How we work</span><h2>It begins with people.</h2><p class="st-people__line">Human-led production. AI where it adds value.</p></div>
- <div class="st-people__body"><p>We begin by understanding the people we&rsquo;re creating for. Experienced creative and technical teams lead the work, using AI-assisted tools where they improve exploration, iteration or production. The experience ultimately has to work for real people.</p>
- <p>We use emerging tools where they make the creative process better. Human judgment guides the work from the first idea through final delivery, and our production approach respects the client&rsquo;s creative standards, intellectual property and requirements around AI.</p>
- <p class="st-people__principle">The principle is human intent, an intelligently enabled creative process, and a human experience as the outcome.</p></div>
+ <div class="c-split__title"><span class="label">How we work</span><h2>Start and end with humans.</h2><p class="st-people__line">Build intelligently in between.</p></div>
+ <div class="st-people__body"><p>AI is transforming the economics and possibilities of creative production. Navigating that transformation takes experience, creative judgment and a clear understanding of what needs to be protected.</p>
+ <p>At BlueSe7en, we design production workflows around the opportunity. We bring experienced creative and technical specialists together, integrating AI where it improves creative exploration, accelerates development or makes better use of production resources.</p>
+ <p>We work with our clients&rsquo; creative, technical and legal teams to establish the right approach to intellectual property, brand integrity, approved tools and production standards.</p>
+ <p class="st-people__principle">The goal is better work, smarter production and experiences that matter to people.</p></div>
 </div></section>
 
 <section class="surf-dark c-sec st-rel st-rel--early"><div class="wrap">
