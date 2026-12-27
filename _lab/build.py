@@ -48,11 +48,16 @@ def notes(entries, h="h3"):
 
 def build_hub():
     h = D["hub"]; w = [P["ultrobots"], P["astrosquid"]]
-    s = head("The Lab | BlueSe7en", "Original entertainment worlds and creative technology experiments from BlueSe7en, the independent practice of Brian Selzer.", "/lab/")
+    s = head("The Lab | BlueSe7en", "Research and original creative development from BlueSe7en: playable worlds and fandom, intelligent character systems, and spatial computing.", "/lab/")
     s += nav("lab") + '\n<main id="main">\n'
     s += f'''<section class="lab-hero"><div class="wrap"><p class="label lab-hero__k">{h["kicker"]}</p><h1>{h["h1"]}</h1><p class="lab-hero__sub">{h["sub"]}</p></div></section>
-<section class="lab-sec surf-dark" id="worlds"><div class="wrap"><div class="lab-head"><p class="v2-kick v2-kick--dark">Original worlds</p><h2>Properties in development.</h2></div>
+<section class="lab-sec surf-dark" id="worlds"><div class="wrap"><div class="lab-head"><p class="v2-kick v2-kick--dark">Research area</p><h2>Playable Worlds &amp; Fandom</h2>
+<p class="lab-area__d">Exploring how games, original IP and emerging technologies are changing the way stories are created, worlds are experienced and audiences become participants.</p>
+<p class="lab-area__d lab-area__d--dim">This area includes research and experimentation in original IP, worldbuilding, transmedia, AI-assisted creative development, game design, participatory storytelling and the future of fandom. Astro Squid, Ultrobots and future original properties serve as examples of this exploration.</p></div>
 <div class="lab-grid lab-grid--stack">{card(w[0], "lab-card lab-card--lead")}{card(w[1], "lab-card lab-card--lead")}</div></div></section>
+<section class="lab-sec lab-sec--rd" id="research"><div class="wrap"><div class="lab-head"><p class="v2-kick v2-kick--dark">More research areas</p></div>
+<div class="lab-areas"><article><h2>Intelligent Character Systems</h2><p>Exploring AI personalities, memory and contextual intelligence, and how they show up in intelligent toys, embodied AI and the ways people interact with them.</p></article>
+<article><h2>Spatial Computing &amp; Connected Experiences</h2><p>Exploring location-based gaming, augmented and mixed reality, mobile and wearable interfaces and experiential activations that put play back into physical places.</p></article></div></div></section>
 '''
     ents = approved()[:3]
     if ents:

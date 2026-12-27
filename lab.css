@@ -143,3 +143,12 @@
 .lab-teaser__tiles span.lab-t{color:var(--txt-light)}
 .lab-teaser__tiles span.lab-t small{color:var(--txt-dim)}
 .lab-teaser .lab-more{color:var(--signal)}
+
+.lab-area__d{margin-top:16px;max-width:42em;font-size:clamp(18px,1.5vw,20px);line-height:1.5;color:var(--txt-light)}
+.lab-area__d--dim{font-size:17px;color:var(--txt-dim)}
+.lab-sec--rd .lab-head{margin-bottom:var(--s3)}
+.lab-areas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px)}
+.lab-areas article{border-top:1px solid var(--ink-line);padding-top:20px}
+.lab-areas h2{font-family:var(--f-display);font-weight:var(--f-display-w);letter-spacing:-.025em;font-size:clamp(26px,3vw,40px);line-height:1.05;color:var(--bone);margin:0 0 12px}
+.lab-areas p{margin:0;color:var(--txt-light);font-size:17px;line-height:1.55;max-width:30em}
+@media(max-width:800px){.lab-areas{grid-template-columns:1fr}}
