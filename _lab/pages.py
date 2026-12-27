@@ -43,32 +43,43 @@ strategy = head("Strategy | Brian Selzer, BlueSe7en", "Product, platform and par
  <figure class="st-hero__art"><img src="/img/opportunity.svg" width="520" height="400" alt="Two overlapping circles, technology and audience, with the opportunity marked where they meet." decoding="async"/></figure>
 </div></section>
 
-<section class="surf-dark c-sec st-band"><div class="wrap c-split">
+<section class="surf-dark c-sec st-band st-band--tight"><div class="wrap c-split">
  <div class="c-split__title"><span class="label">Where I help</span><h2>Make the next move count.</h2></div>
- {rows(dark=True, items=[
-  ("You are weighing a new product, platform or experience", "I size the opportunity, shape the concept and say plainly what it would take to build."),
-  ("You own IP that should be working harder", "I map where a franchise, character or story can go next, and who should help take it there."),
-  ("You need partners you do not have yet", "Licensing, alliances and business development, with introductions across games, entertainment and technology."),
-  ("Your digital, physical and community pieces do not add up", "I use <a href=\"/playablesystems.html\" data-event=\"strategy_psd_click\">Playable Systems Design</a> to make them reinforce each other."),
-  ("You need to turn AI capability into human value", "Define where intelligent characters, simulations and interactive learning can improve how people learn, work and collaborate with AI. <a href=\"#human-ai-sprint\" data-event=\"strategy_needs_hai_link\">See the Human-AI Performance Design Sprint</a>."),
- ])}
+ <div><ul class="st-ways st-ways--needs">
+  <li><b>You are weighing a new product, platform or experience.</b> I size the opportunity and say plainly what it would take to build.</li>
+  <li><b>You own IP that should be working harder.</b> I map where it can go next, and who should help take it there.</li>
+  <li><b>You need partners you do not have yet.</b> Licensing, alliances and introductions across games, entertainment and technology.</li>
+  <li><b>Your digital, physical and community pieces do not add up.</b> I use <a href="/playablesystems.html" data-event="strategy_psd_click">Playable Systems Design</a> to make them reinforce each other.</li>
+  <li><b>You need to turn AI capability into human value.</b> Define where intelligent characters, simulations and interactive learning can improve how people learn, work and collaborate with AI. <a href="#human-ai-sprint" data-event="strategy_needs_hai_link">See the sprint</a>.</li>
+ </ul></div>
 </div></section>
 
-{offer("Start here", "Product &amp; Experience Innovation Sprint",
- "Companies evaluating a new product, technology, platform or experience.",
- "A promising idea with an unclear market, technology path or business case.",
- ["Opportunity assessment", "Product or experience concept", "Platform and technology recommendations", "Commercial feasibility considerations", "A recommended development roadmap"],
- "A short conversation to shape the scope.", "Discuss a sprint", S_SPRINT, "strategy_sprint")}
+<section class="surf-light c-sec st-eng" id="engage"><span id="leadership"></span><div class="wrap">
+ <div class="st-eng__head"><p class="v2-kick">How we work together</p><h2>Senior leadership, scoped to the job.</h2></div>
+ <div class="st-eng__lead">
+  <article><h3>Retained advisory</h3><p>A regular senior sounding board for the decisions that keep arriving: product direction, partnerships, platform bets and creative calls. You get a standing relationship and a fast answer.</p></article>
+  <article><h3>Fractional strategic leadership</h3><p>Hands-on leadership inside your team or initiative for a set period. I run the work, set the direction and bring in trusted collaborators when it needs them.</p></article>
+ </div>
+ <ul class="st-eng__more"><li><b>Project consulting.</b> A defined question and a defined deliverable.</li><li><b>Partnerships.</b> Commercial and creative arrangements built around a shared goal.</li></ul>
+ <p class="st-eng__act"><a class="btn btn--ink" href="{S_RETAIN}" data-event="strategy_engage_inquiry">Discuss an engagement</a> <span class="st-note">Scope and fees are agreed case by case. Hands-on production work is on the <a href="/studio/" data-event="strategy_studio_link">Studio</a> page.</span></p>
+</div></section>
 
-<section class="surf-dark c-sec st-hai" id="human-ai-sprint"><div class="wrap">
- <p class="v2-kick v2-kick--dark">Human-AI Performance</p><h2>Human-AI Performance Design Sprint</h2>
- <div class="st-hai__grid">
-  <div><h3>Who it is for</h3><p>Organizations exploring AI adoption, workforce learning, customer education or skill development.</p>
-   <h3>The problem</h3><p>The technology is available, but the target behavior, the experience and the evidence of value are not yet defined.</p></div>
-  <div><h3>What you could get</h3><ul class="st-list"><li>Target audience and the capability or behavior objective</li><li>One mentor or scenario-based experience, mapped</li><li>Concept and prototype scope</li><li>A practical measurement plan</li><li>A recommended implementation roadmap</li></ul></div>
-  <div><h3>Next step</h3><p>A short conversation to shape the scope.</p><p><a class="btn btn--sig" href="{S_HAI}" data-event="strategy_hai_sprint_click">Discuss a sprint</a></p>
-   <p class="st-fine">Scope and fees are agreed case by case.</p></div>
- </div></div></section>
+<section class="surf-dark c-sec st-sprints"><div class="wrap">
+ <p class="v2-kick v2-kick--dark">Start with a sprint</p><h2>Two ways to test an idea first.</h2>
+ <div class="st-sprints__grid">
+  <article id="strategy_sprint"><h3>Product &amp; Experience Innovation Sprint</h3>
+   <p><b>For</b> companies evaluating a new product, technology, platform or experience.</p>
+   <p><b>The problem</b> A promising idea with an unclear market, technology path or business case.</p>
+   <ul class="st-list"><li>Opportunity assessment</li><li>Product or experience concept</li><li>Platform and technology recommendations</li><li>Commercial feasibility considerations</li><li>A recommended development roadmap</li></ul>
+   <p><a class="btn btn--sig" href="{S_SPRINT}" data-event="strategy_sprint_click">Discuss a sprint</a></p></article>
+  <article id="human-ai-sprint"><span class="st-sprints__tag">Emerging service</span><h3>Human-AI Performance Design Sprint</h3>
+   <p><b>For</b> organizations exploring AI adoption, workforce learning, customer education or skill development.</p>
+   <p><b>The problem</b> The technology is available, but the target behavior, the experience and the evidence of value are not yet defined.</p>
+   <ul class="st-list"><li>Target audience and the capability or behavior objective</li><li>One mentor or scenario-based experience, mapped</li><li>Concept and prototype scope</li><li>A practical measurement plan</li><li>A recommended implementation roadmap</li></ul>
+   <p><a class="btn btn--sig" href="{S_HAI}" data-event="strategy_hai_sprint_click">Discuss a sprint</a></p></article>
+ </div>
+ <p class="st-fine">Scope and fees are agreed case by case.</p>
+</div></section>
 
 <section class="surf-dark c-sec st-band st-band--alt" id="applied-storytelling"><div class="wrap"><div class="v2-as">
   <div class="v2-as__lead"><p class="v2-kick v2-kick--dark">Specialist capability</p><h3>Applied Storytelling</h3><p class="v2-as__tag">Entertainment intelligence for human performance.</p></div>
@@ -77,19 +88,7 @@ strategy = head("Strategy | Brian Selzer, BlueSe7en", "Product, platform and par
    <p class="st-practice">In practice, that can mean a character who coaches a learner through a realistic scenario, or a game-like system that makes a new skill easy to practice.</p></div>
 </div></div></section>
 
-<section class="surf-light c-sec st-eng" id="engage"><span id="leadership"></span><div class="wrap c-split">
- <div class="c-split__title"><span class="label">How we work together</span><h2>Engagements, scoped to the job.</h2></div>
- <div><ul class="st-ways">
-  <li><b>Project consulting.</b> A defined question and a defined deliverable.</li>
-  <li><b>Retained advisory.</b> A regular senior sounding board for decisions as they come up.</li>
-  <li><b>Fractional strategic leadership.</b> Hands-on leadership inside a team or initiative for a set period.</li>
-  <li><b>Partnerships.</b> Commercial and creative arrangements built around a shared goal.</li>
- </ul>
- <p class="st-note">I lead engagements personally and bring in trusted collaborators when a project needs them. Hands-on production work is on the <a href="/studio/" data-event="strategy_studio_link">Studio</a> page.</p>
- <p><a class="btn btn--ink" href="{S_RETAIN}" data-event="strategy_engage_inquiry">Discuss an engagement</a></p></div>
-</div></section>
-
-<section class="surf-dark c-sec st-rel"><div class="wrap">
+<section class="surf-dark c-sec st-rel st-rel--slim"><div class="wrap">
  <h2 class="st-h2">Experience behind it.</h2>
  <ul class="st-rel__grid"><li><a href="/work.html#marvel" data-event="strategy_work_marvel"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-marvel.webp"/><img src="/img/work-marvel.jpg" width="808" height="576" alt="Marvel mobile games on a phone over comic pages" loading="lazy"/></picture></span><span class="st-rel__t">Marvel Mobile<small>Licensed IP at scale</small></span></a></li><li><a href="/work.html#ogmento" data-event="strategy_work_ogmento"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-nba.webp"/><img src="/img/work-nba.jpg" width="1024" height="500" alt="NBA King of the Court location-based AR game on a phone over a city street" loading="lazy"/></picture></span><span class="st-rel__t">Ogmento<small>Location-based AR</small></span></a></li><li><a href="/work.html#louvre" data-event="strategy_work_louvre"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-louvre.webp"/><img src="/img/work-louvre.jpg" width="800" height="450" alt="Visa Live at Le Louvre, a mixed-reality concert stream" loading="lazy"/></picture></span><span class="st-rel__t">Visa Live at Le Louvre<small>Mixed reality and Roblox</small></span></a></li></ul>
 </div></section>
@@ -130,7 +129,7 @@ studio = head("Studio | Brian Selzer, BlueSe7en", "Creative development and exec
 
 <section class="surf-dark c-sec st-rel st-rel--early"><div class="wrap">
  <h2 class="st-h2">Related work.</h2>
- <ul class="st-rel__grid"><li><a href="/work.html#marvel" data-event="studio_work_marvel"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-marvel.webp"/><img src="/img/work-marvel.jpg" width="808" height="576" alt="Marvel mobile games on a phone over comic pages" loading="lazy"/></picture></span><span class="st-rel__t">Marvel Mobile<small>Licensed IP</small></span></a></li><li><a href="/work.html#louvre" data-event="studio_work_louvre"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-louvre.webp"/><img src="/img/work-louvre.jpg" width="800" height="450" alt="Visa Live at Le Louvre, a mixed-reality concert stream" loading="lazy"/></picture></span><span class="st-rel__t">Visa Live at Le Louvre<small>Co-producer, EverGame Media</small></span></a></li><li><a href="/work.html#claires" data-event="studio_work_claires"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-claires.webp"/><img src="/img/work-claires.jpg" width="1029" height="611" alt="Claire's experience in Roblox" loading="lazy"/></picture></span><span class="st-rel__t">Claire&rsquo;s<small>Interactive brand experience</small></span></a></li></ul>
+ <ul class="st-rel__grid"><li><a href="/work.html#marvel" data-event="studio_work_marvel"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-marvel.webp"/><img src="/img/work-marvel.jpg" width="808" height="576" alt="Marvel mobile games on a phone over comic pages" loading="lazy"/></picture></span><span class="st-rel__t">Marvel Mobile<small>Licensed IP</small></span></a></li><li><a href="/work.html#claires" data-event="studio_work_claires"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-claires.webp"/><img src="/img/work-claires.jpg" width="1029" height="611" alt="Claire's experience in Roblox" loading="lazy"/></picture></span><span class="st-rel__t">Claire&rsquo;s<small>Interactive brand experience</small></span></a></li><li><a href="/work.html#ogmento" data-event="studio_work_ogmento"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-nba.webp"/><img src="/img/work-nba.jpg" width="1024" height="500" alt="NBA King of the Court location-based AR game on a phone over a city street" loading="lazy"/></picture></span><span class="st-rel__t">Ogmento<small>Location-based AR</small></span></a></li></ul>
 </div></section>
 
 {offer("Start here", "IP &amp; Worldbuilding Sprint",
