@@ -647,3 +647,4 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 @media(max-width:767px){.c-sec{padding:56px 0}.c-hero--type{padding:104px 0 36px}.pghead{padding-bottom:32px}}
 .st-model__intro--2{margin-top:14px}
 .st-people__line{font-style:italic;text-transform:none;letter-spacing:0;font:italic 500 19px/1.4 var(--f-body)}
+@media(max-width:1023px){.nav__cta{min-height:44px;display:inline-flex;align-items:center}}

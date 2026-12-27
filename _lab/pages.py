@@ -33,12 +33,12 @@ S_MAIL = mailto("Strategic challenge", ["Company:", "The decision or challenge:"
 S_SPRINT = mailto("Product & Experience Innovation Sprint", ["Company:", "The product, platform or experience:", "Timeline:"])
 S_HAI = mailto("Human-AI Performance Design Sprint", ["Company:", "The audience and capability you want to develop:", "Timeline:"])
 S_RETAIN = mailto("Advisory or fractional leadership", ["Company:", "What you need help with:", "Timeline:"])
-strategy = head("Strategy | Brian Selzer, BlueSe7en", "Product, platform and partnership strategy from Brian Selzer. Consulting, advisory and fractional strategic leadership for companies in games, entertainment, emerging technology and human-AI performance.", "/strategy/", "/img/og-strategy.jpg") + nav("strategy") + f'''
+strategy = head("Strategy | Brian Selzer, BlueSe7en", "Product and commercial strategy, business development and fractional leadership from Brian Selzer for entertainment, technology and brand teams.", "/strategy/", "/img/og-strategy.jpg") + nav("strategy") + f'''
 <main id="main" class="pg-strategy">
 <section class="c-hero--type st-hero" data-parallax>{PLANES}<div class="wrap st-hero__grid">
  <div><p class="label c-hero__eyebrow"><span>&#9679;</span> Strategy</p>
  <h1>Find the opportunity in <span class="acc">what&rsquo;s next.</span></h1>
- <p class="c-hero__sub">I help companies in entertainment and technology see where the next commercial opportunity is, then decide what to build, who to build it with and how to take it to market.</p>
+ <p class="c-hero__sub">I help entertainment companies, brands and technology businesses identify new commercial opportunities, navigate emerging technologies and bring the right products and experiences to market.</p>
  <div class="c-hero__ctas"><a class="btn btn--sig" href="{S_MAIL}" data-event="strategy_hero_inquiry">Discuss a strategic challenge</a><a class="btn btn--line" href="/work.html" data-event="strategy_hero_work">See the work</a></div></div>
  <figure class="st-hero__art"><img src="/img/opportunity.svg" width="520" height="400" alt="Two overlapping circles, technology and audience, with the opportunity marked where they meet." decoding="async"/></figure>
 </div></section>
@@ -47,10 +47,10 @@ strategy = head("Strategy | Brian Selzer, BlueSe7en", "Product, platform and par
  <div class="c-split__title"><span class="label">Where I help</span><h2>Make the next move count.</h2></div>
  <div><ul class="st-ways st-ways--needs">
   <li><b>You are weighing a new product, platform or experience.</b> I shape the product and commercial strategy, including monetization and go-to-market, and say plainly what it would take to build.</li>
-  <li><b>You own IP that should be working harder.</b> I map where it can go next, and structure the licensing and partnerships that take it there.</li>
+  <li><b>You own IP that should be working harder.</b> I map where it can go next, structure the licensing and partnerships that take it there, and set clear guardrails for AI, rights and brand integrity.</li>
   <li><b>You need partners you do not have yet.</b> Business development and strategic partnerships across games, entertainment and technology.</li>
   <li><b>Your digital, physical and community pieces do not add up.</b> I use <a href="/playablesystems.html" data-event="strategy_psd_click">Playable Systems Design</a> to make them reinforce each other.</li>
-  <li><b>You need to turn AI capability into human value.</b> Define where intelligent characters, simulations and interactive learning can improve how people learn, work and collaborate with AI. <a href="#human-ai-sprint" data-event="strategy_needs_hai_link">See the Human-AI Performance Design Sprint</a>.</li>
+  <li><b>You need to turn AI capability into human value.</b> I define where intelligent characters, simulations and interactive learning can improve how people learn, work and perform. <a href="#human-ai-sprint" data-event="strategy_needs_hai_link">See the Human-AI Performance Design Sprint</a>.</li>
  </ul>
  <p class="st-note">The work spans XR, AI and other emerging platforms, and my industry relationships across games, entertainment and technology are a supporting strength I use where they help.</p></div>
 </div></section>
@@ -107,7 +107,7 @@ write("strategy/index.html", strategy)
 # ---------- STUDIO ----------
 T_MAIL = mailto("Creative project", ["Company:", "The project or property:", "Timeline:"])
 T_SPRINT = mailto("IP & Worldbuilding Sprint", ["Company or creator:", "The property or idea:", "Timeline:"])
-studio = head("Studio | Brian Selzer, BlueSe7en", "BlueSe7en is an independent creative and production studio led by Brian Selzer: games, entertainment properties and interactive experiences for brands and emerging platforms.", "/studio/", "/img/og-studio.jpg") + nav("studio") + f'''
+studio = head("Studio | Brian Selzer, BlueSe7en", "BlueSe7en is an independent creative and production studio led by Brian Selzer, developing games, entertainment properties and interactive experiences.", "/studio/", "/img/og-studio.jpg") + nav("studio") + f'''
 <main id="main" class="pg-studio">
 <section class="c-hero--type st-hero st-hero--img" data-parallax>{PLANES}<div class="wrap st-hero__grid">
  <div><p class="label c-hero__eyebrow"><span>&#9679;</span> Studio</p>
@@ -126,8 +126,8 @@ studio = head("Studio | Brian Selzer, BlueSe7en", "BlueSe7en is an independent c
   <li><b>Executive production.</b> Senior project leadership from concept through delivery, including team assembly, development oversight and production accountability.</li>
   <li><b>IP development and worldbuilding.</b> Original properties, character development, franchise expansion and new interactive expressions of licensed IP.</li>
   <li><b>Games and interactive entertainment.</b> Creative development and executive production of commercial games for brands and entertainment properties, from web and mobile games to virtual worlds and connected play.</li>
-  <li><b>XR, spatial and experiential production.</b> AR, VR, mixed reality, wearable interfaces, location-based experiences and real-world brand activations.</li>
-  <li><b>Intelligent experiences.</b> Creative development of AI-enabled personalities, interactive characters, mentors and experiences designed around human objectives.</li>
+  <li><b>XR, spatial and experiential production.</b> Creative development and production across AR, VR, mixed reality, wearable interfaces, location-based experiences and interactive brand activations.</li>
+  <li><b>Intelligent experiences.</b> Design and development of AI-powered characters, contextual intelligence and interactive experiences that support entertainment, learning and human performance.</li>
  </ul>
  <p class="st-invite">Whether you&rsquo;re starting with an idea or already have a project in development, BlueSe7en can take on a defined production scope or work alongside your existing team. I lead the engagement personally, bringing in trusted creative and technical partners as the project requires.</p>
  <p><a class="btn btn--sig" href="{T_MAIL}" data-event="studio_invite_inquiry">Discuss a creative project</a></p>
@@ -136,10 +136,10 @@ studio = head("Studio | Brian Selzer, BlueSe7en", "BlueSe7en is an independent c
 
 <section class="surf-light c-sec st-people" id="human-led"><div class="wrap c-split">
  <div class="c-split__title"><span class="label">How we work</span><h2>Start and end with humans.</h2><p class="st-people__line">Build intelligently in between.</p></div>
- <div class="st-people__body"><p>AI is transforming the economics and possibilities of creative production. Navigating that transformation takes experience, creative judgment and a clear understanding of what needs to be protected.</p>
- <p>At BlueSe7en, we design production workflows around the opportunity. We bring experienced creative and technical specialists together, integrating AI where it improves creative exploration, accelerates development or makes better use of production resources.</p>
- <p>We work with our clients&rsquo; creative, technical and legal teams to establish the right approach to intellectual property, brand integrity, approved tools and production standards.</p>
- <p class="st-people__principle">The goal is better work, smarter production and experiences that matter to people.</p></div>
+ <div class="st-people__body"><p>Every project begins with an understanding of the people we&rsquo;re creating for. AI is expanding the possibilities of creative production, giving experienced teams new ways to explore ideas, accelerate development and deliver greater value.</p>
+ <p>At BlueSe7en, we design production workflows around the opportunity, integrating AI where it advances the work and maintaining human creative direction throughout.</p>
+ <p>We work alongside our clients&rsquo; creative, technical and legal teams to establish clear guidelines for intellectual property, brand integrity, approved tools and production standards.</p>
+ <p class="st-people__principle">Better experiences for people. Built with intelligence and purpose.</p></div>
 </div></section>
 
 <section class="surf-dark c-sec st-rel st-rel--early"><div class="wrap">

@@ -188,3 +188,5 @@
 .lab-a__go{margin:auto 0 0;padding-top:24px}
 .lab-a__go a{display:inline-flex;align-items:center;min-height:44px;color:var(--signal);font-weight:600;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:1023px){.lab-areas3__grid{grid-template-columns:minmax(0,1fr)}}
+.lab-body{padding-bottom:clamp(24px,3vw,40px)}
+.lab-sec--cta{padding:clamp(24px,3vw,48px) 0 clamp(48px,5vw,72px)}

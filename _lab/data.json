@@ -23,7 +23,13 @@
     "to": "#0B0D14",
     "accent": "#FFB347"
    },
-   "image": null,
+   "image": {
+    "src": "/img/lab/ultrobots-hero.webp",
+    "w": 1600,
+    "h": 685,
+    "alt": "Ultrobots logo: a small teal robot head above the wordmark.",
+    "fit": "contain"
+   },
    "gallery": [],
    "meta": "Ultrobots is an original entertainment property in development by Brian Selzer. The future has a heart.",
    "rows": [
@@ -69,8 +75,21 @@
     "to": "#070B16",
     "accent": "#FF8A3D"
    },
-   "image": null,
-   "gallery": [],
+   "image": {
+    "src": "/img/lab/astrosquid-hero.webp",
+    "w": 1600,
+    "h": 900,
+    "alt": "Astro Squid, an orange squid in a retro astronaut suit, standing on a rock beside a seashell-shaped spacecraft in a coral valley."
+   },
+   "gallery": [
+    {
+     "src": "/img/lab/astrosquid-g1.webp",
+     "w": 1600,
+     "h": 900,
+     "alt": "Astro Squid character model sheet showing the front, three-quarter, side and back views.",
+     "caption": "Character model sheet, version 2. Creative direction is still being refined."
+    }
+   ],
    "meta": "Astro Squid is an original illustrated-book property in development by Brian Selzer, linking the ocean and outer space.",
    "rows": [
     [
