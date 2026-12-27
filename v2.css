@@ -616,3 +616,12 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .st-sprints .st-fine{margin-top:16px;color:var(--txt-dim);font-size:14px}
 .st-rel--slim .st-rel__img{aspect-ratio:21/9}
 @media(max-width:900px){.st-eng__lead,.st-eng__more,.st-sprints__grid{grid-template-columns:1fr}.st-eng__act .st-note{display:block;margin:12px 0 0}}
+
+/* ---- Commercial breadth pass ---- */
+.hp-build__grid a{min-height:0}
+.st-sprints__intro{max-width:38em;color:var(--txt-light);font-size:18px;line-height:1.5;margin:0 0 clamp(20px,2.6vw,32px)}
+.st-invite{margin:20px 0 14px;max-width:34em;color:var(--bone);font-size:19px;line-height:1.5}
+.ct-h2{font-family:var(--f-display);font-weight:var(--f-display-w);letter-spacing:var(--f-display-ls);font-size:clamp(30px,3.6vw,48px);line-height:1.05;color:var(--ink);margin:0 0 10px}
+.ct-lead{color:var(--txt-mid);font-size:18px;line-height:1.5;max-width:36em;margin:0 0 clamp(18px,2.4vw,28px)}
+.ct-row h3{font-family:var(--f-sub,var(--f-display));font-weight:var(--f-display-w);letter-spacing:-.025em;font-size:clamp(22px,2.4vw,32px);line-height:1.08;margin-bottom:4px}
+.pghead .c-hero__ctas{margin-top:28px}

@@ -46,12 +46,13 @@ strategy = head("Strategy | Brian Selzer, BlueSe7en", "Product, platform and par
 <section class="surf-dark c-sec st-band st-band--tight"><div class="wrap c-split">
  <div class="c-split__title"><span class="label">Where I help</span><h2>Make the next move count.</h2></div>
  <div><ul class="st-ways st-ways--needs">
-  <li><b>You are weighing a new product, platform or experience.</b> I size the opportunity and say plainly what it would take to build.</li>
-  <li><b>You own IP that should be working harder.</b> I map where it can go next, and who should help take it there.</li>
-  <li><b>You need partners you do not have yet.</b> Licensing, alliances and introductions across games, entertainment and technology.</li>
+  <li><b>You are weighing a new product, platform or experience.</b> I shape the product and commercial strategy, including monetization and go-to-market, and say plainly what it would take to build.</li>
+  <li><b>You own IP that should be working harder.</b> I map where it can go next, and structure the licensing and partnerships that take it there.</li>
+  <li><b>You need partners you do not have yet.</b> Business development and strategic partnerships across games, entertainment and technology.</li>
   <li><b>Your digital, physical and community pieces do not add up.</b> I use <a href="/playablesystems.html" data-event="strategy_psd_click">Playable Systems Design</a> to make them reinforce each other.</li>
-  <li><b>You need to turn AI capability into human value.</b> Define where intelligent characters, simulations and interactive learning can improve how people learn, work and collaborate with AI. <a href="#human-ai-sprint" data-event="strategy_needs_hai_link">See the sprint</a>.</li>
- </ul></div>
+  <li><b>You need to turn AI capability into human value.</b> Define where intelligent characters, simulations and interactive learning can improve how people learn, work and collaborate with AI. <a href="#human-ai-sprint" data-event="strategy_needs_hai_link">See the Human-AI Performance Design Sprint</a>.</li>
+ </ul>
+ <p class="st-note">The work spans XR, AI and other emerging platforms, and my industry relationships across games, entertainment and technology are a supporting strength I use where they help.</p></div>
 </div></section>
 
 <section class="surf-light c-sec st-eng" id="engage"><span id="leadership"></span><div class="wrap">
@@ -65,20 +66,21 @@ strategy = head("Strategy | Brian Selzer, BlueSe7en", "Product, platform and par
 </div></section>
 
 <section class="surf-dark c-sec st-sprints"><div class="wrap">
- <p class="v2-kick v2-kick--dark">Start with a sprint</p><h2>Two ways to test an idea first.</h2>
+ <p class="v2-kick v2-kick--dark">Focused engagements</p><h2>A useful place to start.</h2>
+ <p class="st-sprints__intro">A sprint is one way to begin. I also work on defined projects, ongoing advisory engagements and embedded leadership assignments.</p>
  <div class="st-sprints__grid">
   <article id="strategy_sprint"><h3>Product &amp; Experience Innovation Sprint</h3>
    <p><b>For</b> companies evaluating a new product, technology, platform or experience.</p>
    <p><b>The problem</b> A promising idea with an unclear market, technology path or business case.</p>
    <ul class="st-list"><li>Opportunity assessment</li><li>Product or experience concept</li><li>Platform and technology recommendations</li><li>Commercial feasibility considerations</li><li>A recommended development roadmap</li></ul>
    <p><a class="btn btn--sig" href="{S_SPRINT}" data-event="strategy_sprint_click">Discuss a sprint</a></p></article>
-  <article id="human-ai-sprint"><span class="st-sprints__tag">Emerging service</span><h3>Human-AI Performance Design Sprint</h3>
+  <article id="human-ai-sprint"><h3>Human-AI Performance Design Sprint</h3>
    <p><b>For</b> organizations exploring AI adoption, workforce learning, customer education or skill development.</p>
    <p><b>The problem</b> The technology is available, but the target behavior, the experience and the evidence of value are not yet defined.</p>
    <ul class="st-list"><li>Target audience and the capability or behavior objective</li><li>One mentor or scenario-based experience, mapped</li><li>Concept and prototype scope</li><li>A practical measurement plan</li><li>A recommended implementation roadmap</li></ul>
    <p><a class="btn btn--sig" href="{S_HAI}" data-event="strategy_hai_sprint_click">Discuss a sprint</a></p></article>
  </div>
- <p class="st-fine">Scope and fees are agreed case by case.</p>
+ <p class="st-fine">Scope and fees are agreed case by case. Neither sprint is required to work with me.</p>
 </div></section>
 
 <section class="surf-dark c-sec st-band st-band--alt" id="applied-storytelling"><div class="wrap"><div class="v2-as">
@@ -118,12 +120,14 @@ studio = head("Studio | Brian Selzer, BlueSe7en", "Creative development and exec
 <section class="surf-dark c-sec st-band"><div class="wrap c-split">
  <div class="c-split__title"><span class="label">The Studio</span><h2>From idea to experience.</h2></div>
  <div><ul class="st-ways">
-  <li><b>Executive production.</b> Senior leadership from concept through delivery.</li>
-  <li><b>IP development.</b> Original properties and franchise expansion, with characters and narrative.</li>
-  <li><b>Interactive experiences.</b> Concept, design direction and production oversight.</li>
-  <li><b>Physical-digital experiences.</b> Entertainment that moves between screens, places and communities.</li>
+  <li><b>Executive production.</b> Team assembly, creative and technical leadership, development oversight and delivery.</li>
+  <li><b>IP development and worldbuilding.</b> Original properties and franchise expansion, with characters and narrative.</li>
+  <li><b>Games and interactive experiences.</b> Concept, design direction and production oversight.</li>
+  <li><b>XR, spatial and physical-digital experiences.</b> Entertainment that moves between screens, places and communities.</li>
   <li><b>Intelligent experiences.</b> Creative design and production of AI-driven characters, mentors and scenario-based experiences that serve a defined human objective.</li>
  </ul>
+ <p class="st-invite">Already have a brief, a team or a project in motion? I can step in as executive producer, lead a defined scope or assemble the collaborators the project needs.</p>
+ <p><a class="btn btn--sig" href="{T_MAIL}" data-event="studio_invite_inquiry">Discuss a creative project</a></p>
  <p class="st-note">Original IP is something I create. Licensed IP is something I produce or adapt for its rights holder, and I credit each that way. My own properties are in <a href="/lab/" data-event="studio_lab_link">the Lab</a>.</p></div>
 </div></section>
 
@@ -132,7 +136,7 @@ studio = head("Studio | Brian Selzer, BlueSe7en", "Creative development and exec
  <ul class="st-rel__grid"><li><a href="/work.html#marvel" data-event="studio_work_marvel"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-marvel.webp"/><img src="/img/work-marvel.jpg" width="808" height="576" alt="Marvel mobile games on a phone over comic pages" loading="lazy"/></picture></span><span class="st-rel__t">Marvel Mobile<small>Licensed IP</small></span></a></li><li><a href="/work.html#claires" data-event="studio_work_claires"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-claires.webp"/><img src="/img/work-claires.jpg" width="1029" height="611" alt="Claire's experience in Roblox" loading="lazy"/></picture></span><span class="st-rel__t">Claire&rsquo;s<small>Interactive brand experience</small></span></a></li><li><a href="/work.html#ogmento" data-event="studio_work_ogmento"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-nba.webp"/><img src="/img/work-nba.jpg" width="1024" height="500" alt="NBA King of the Court location-based AR game on a phone over a city street" loading="lazy"/></picture></span><span class="st-rel__t">Ogmento<small>Location-based AR</small></span></a></li></ul>
 </div></section>
 
-{offer("Start here", "IP &amp; Worldbuilding Sprint",
+{offer("One possible starting point", "IP &amp; Worldbuilding Sprint",
  "Companies and creators with an IP idea, or an existing property that needs a clear creative direction.",
  "Strong raw material without a shared vision, audience plan or path to production.",
  ["Creative direction", "Narrative and character frameworks", "Audience strategy", "Potential format extensions", "A development plan"],
