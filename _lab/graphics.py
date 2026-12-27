@@ -44,7 +44,26 @@ def opportunity():
     s += f'<path d="M260 52V166" stroke="{CY}" stroke-opacity=".6" stroke-dasharray="3 5"/>'
     return s + "</svg>"
 
+def opmodel():
+    w, h = 480, 340
+    s = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t"><title id="t">Operating model: executive production leadership by Brian Selzer sits at the centre, connected to creative development, technical development and production partners assembled for each project, working alongside the client team.</title>'
+    s += f'<rect width="{w}" height="{h}" fill="#0A1322"/>' + grid(w, h)
+    s += f'<rect x=".5" y=".5" width="{w-1}" height="{h-1}" fill="none" stroke="{CY}" stroke-opacity=".35"/>'
+    cx, cy = 240, 168
+    nodes = [(88, 70, "CREATIVE", "DEVELOPMENT"), (392, 70, "TECHNICAL", "DEVELOPMENT"), (88, 266, "PRODUCTION", "PARTNERS"), (392, 266, "CLIENT", "TEAM")]
+    for x, y, a_, b_ in nodes:
+        s += f'<path d="M{cx} {cy}L{x} {y}" stroke="{CY}" stroke-opacity=".6" stroke-width="1.4" stroke-dasharray="4 6"/>'
+    for x, y, a_, b_ in nodes:
+        solid = a_ == "CLIENT"
+        s += f'<rect x="{x-72}" y="{y-27}" width="144" height="54" fill="#0A1322" stroke="{BONE if solid else CY}" stroke-opacity=".85" stroke-width="1.4"/>'
+        s += label(x, y-3, a_, size=14) + label(x, y+16, b_, size=14)
+    s += orb(cx, cy, 66, CY, .9) + hexa(cx, cy, 52)
+    s += f'<text x="{cx}" y="{cy-4}" text-anchor="middle" font-family="{FONT}" font-size="10.5" font-weight="700" letter-spacing=".4" fill="{INK}">EXECUTIVE</text><text x="{cx}" y="{cy+11}" text-anchor="middle" font-family="{FONT}" font-size="10.5" font-weight="700" letter-spacing=".4" fill="{INK}">PRODUCTION</text>'
+    s += label(cx, 326, "ASSEMBLED FOR EACH PROJECT, SCALED TO THE SCOPE", size=10.5)
+    return s + "</svg>"
+
 if __name__ == "__main__":
     open(os.path.join(ROOT, "img/framework.svg"), "w").write(framework())
     open(os.path.join(ROOT, "img/opportunity.svg"), "w").write(opportunity())
+    open(os.path.join(ROOT, "img/opmodel.svg"), "w").write(opmodel())
     print("graphics written")

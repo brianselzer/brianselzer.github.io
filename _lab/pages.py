@@ -107,33 +107,43 @@ write("strategy/index.html", strategy)
 # ---------- STUDIO ----------
 T_MAIL = mailto("Creative project", ["Company:", "The project or property:", "Timeline:"])
 T_SPRINT = mailto("IP & Worldbuilding Sprint", ["Company or creator:", "The property or idea:", "Timeline:"])
-studio = head("Studio | Brian Selzer, BlueSe7en", "Creative development and executive production for entertainment IP, games and experiences, led by Brian Selzer.", "/studio/", "/img/og-studio.jpg") + nav("studio") + f'''
+studio = head("Studio | Brian Selzer, BlueSe7en", "BlueSe7en is an independent creative and production studio led by Brian Selzer: games, entertainment properties and interactive experiences for brands and emerging platforms.", "/studio/", "/img/og-studio.jpg") + nav("studio") + f'''
 <main id="main" class="pg-studio">
 <section class="c-hero--type st-hero st-hero--img" data-parallax>{PLANES}<div class="wrap st-hero__grid">
  <div><p class="label c-hero__eyebrow"><span>&#9679;</span> Studio</p>
  <h1>Bring new worlds <span class="acc">to life.</span></h1>
- <p class="c-hero__sub">Executive production and creative development for original worlds, licensed properties, intelligent characters and interactive experiences across physical and digital realities.</p>
+ <p class="c-hero__sub">BlueSe7en is an independent creative and production studio led by Brian Selzer. We develop games, original and licensed entertainment properties, and interactive experiences for brands and emerging platforms.</p>
  <div class="c-hero__ctas"><a class="btn btn--sig" href="{T_MAIL}" data-event="studio_hero_inquiry">Discuss a creative project</a><a class="btn btn--line" href="/work.html" data-event="studio_hero_work">See the work</a></div></div>
  <figure class="st-hero__art st-hero__photo"><picture><source type="image/webp" srcset="/img/work-louvre.webp"/><img src="/img/work-louvre.jpg" width="800" height="450" alt="Visa Live at Le Louvre, a mixed-reality concert streamed into Roblox" decoding="async"/></picture><figcaption>Visa Live at Le Louvre. Co-producer, EverGame Media.</figcaption></figure>
 </div></section>
 
-<section class="surf-dark c-sec st-band"><div class="wrap c-split">
- <div class="c-split__title"><span class="label">The Studio</span><h2>From idea to experience.</h2></div>
+<section class="surf-dark c-sec st-band st-model"><div class="wrap c-split">
+ <div class="c-split__title"><span class="label">The Studio</span><h2>From idea to experience.</h2>
+  <p class="st-model__intro">I lead the work personally and assemble the right creative and technical talent around each project. Our teams can scale internationally as the work evolves.</p>
+  <figure class="st-model__fig"><img src="/img/opmodel.svg" width="480" height="340" alt="Operating model: executive production leadership at the centre, connected to creative development, technical development, production partners and the client team." loading="lazy" decoding="async"/></figure></div>
  <div><ul class="st-ways">
-  <li><b>Executive production.</b> Team assembly, creative and technical leadership, development oversight and delivery.</li>
-  <li><b>IP development and worldbuilding.</b> Original properties and franchise expansion, with characters and narrative.</li>
-  <li><b>Games and interactive entertainment.</b> Creative development and executive production of games for brands, entertainment properties and emerging platforms, from browser and mobile experiences to virtual worlds and location-based play.</li>
-  <li><b>XR, spatial and physical-digital experiences.</b> Entertainment that moves between screens, places and communities.</li>
-  <li><b>Intelligent experiences.</b> Creative design and production of AI-driven characters, mentors and scenario-based experiences that serve a defined human objective.</li>
+  <li><b>Executive production.</b> Senior project leadership from concept through delivery, including team assembly, development oversight and production accountability.</li>
+  <li><b>IP development and worldbuilding.</b> Original properties, character development, franchise expansion and new interactive expressions of licensed IP.</li>
+  <li><b>Games and interactive entertainment.</b> Creative development and executive production of commercial games for brands and entertainment properties, from web and mobile games to virtual worlds and connected play.</li>
+  <li><b>XR, spatial and experiential production.</b> AR, VR, mixed reality, wearable interfaces, location-based experiences and real-world brand activations.</li>
+  <li><b>Intelligent experiences.</b> Creative development of AI-enabled personalities, interactive characters, mentors and experiences designed around human objectives.</li>
  </ul>
- <p class="st-invite">Already have a brief, a team or a project in motion? I can step in as executive producer, lead a defined scope or assemble the collaborators the project needs.</p>
+ <p class="st-invite">Whether you&rsquo;re starting with an idea or already have a project in development, BlueSe7en can take on a defined production scope or work alongside your existing team. I lead the engagement personally, bringing in trusted creative and technical partners as the project requires.</p>
  <p><a class="btn btn--sig" href="{T_MAIL}" data-event="studio_invite_inquiry">Discuss a creative project</a></p>
- <p class="st-note">Original IP is something I create. Licensed IP is something I produce or adapt for its rights holder, and I credit each that way. My own properties are in <a href="/lab/" data-event="studio_lab_link">the Lab</a>.</p></div>
+ <p class="st-note">We develop original properties and work with rights holders to bring established IP into new formats. BlueSe7en&rsquo;s independent creative explorations live in <a href="/lab/" data-event="studio_lab_link">the Lab</a>.</p></div>
+</div></section>
+
+<section class="surf-light c-sec st-people" id="human-led"><div class="wrap c-split">
+ <div class="c-split__title"><span class="label">How we work</span><h2>It begins with people.</h2><p class="st-people__line">Human-led production. AI where it adds value.</p></div>
+ <div class="st-people__body"><p>We begin by understanding the people we&rsquo;re creating for. Experienced creative and technical teams lead the work, using AI-assisted tools where they improve exploration, iteration or production. The experience ultimately has to work for real people.</p>
+ <p>We use emerging tools where they make the creative process better. Human judgment guides the work from the first idea through final delivery, and our production approach respects the client&rsquo;s creative standards, intellectual property and requirements around AI.</p>
+ <p class="st-people__principle">The principle is human intent, an intelligently enabled creative process, and a human experience as the outcome.</p></div>
 </div></section>
 
 <section class="surf-dark c-sec st-rel st-rel--early"><div class="wrap">
- <h2 class="st-h2">Related work.</h2>
- <ul class="st-rel__grid"><li><a href="/work.html#marvel" data-event="studio_work_marvel"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-marvel.webp"/><img src="/img/work-marvel.jpg" width="808" height="576" alt="Marvel mobile games on a phone over comic pages" loading="lazy"/></picture></span><span class="st-rel__t">Marvel Mobile<small>Licensed IP</small></span></a></li><li><a href="/work.html#claires" data-event="studio_work_claires"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-claires.webp"/><img src="/img/work-claires.jpg" width="1029" height="611" alt="Claire's experience in Roblox" loading="lazy"/></picture></span><span class="st-rel__t">Claire&rsquo;s<small>Interactive brand experience</small></span></a></li><li><a href="/work.html#ogmento" data-event="studio_work_ogmento"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-nba.webp"/><img src="/img/work-nba.jpg" width="1024" height="500" alt="NBA King of the Court location-based AR game on a phone over a city street" loading="lazy"/></picture></span><span class="st-rel__t">Ogmento<small>Location-based AR</small></span></a></li></ul>
+ <h2 class="st-h2">Experience behind the work.</h2>
+ <p class="st-rel__lead">Selected projects from my career, including work developed with established studios and production partners.</p>
+ <ul class="st-rel__grid"><li><a href="/work.html#marvel" data-event="studio_work_marvel"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-marvel.webp"/><img src="/img/work-marvel.jpg" width="808" height="576" alt="Marvel mobile games on a phone over comic pages" loading="lazy"/></picture></span><span class="st-rel__t">Marvel Mobile<small>Licensed IP</small></span><span class="st-rel__r">Senior Director, Marvel Mobile, at MFORMA / Hands-On Mobile, a Marvel licensee</span></a></li><li><a href="/work.html#claires" data-event="studio_work_claires"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-claires.webp"/><img src="/img/work-claires.jpg" width="1029" height="611" alt="Claire's experience in Roblox" loading="lazy"/></picture></span><span class="st-rel__t">Claire&rsquo;s<small>Interactive brand experience</small></span><span class="st-rel__r">Creative and production development, through EverGame Media</span></a></li><li><a href="/work.html#ogmento" data-event="studio_work_ogmento"><span class="st-rel__img"><picture><source type="image/webp" srcset="/img/work-nba.webp"/><img src="/img/work-nba.jpg" width="1024" height="500" alt="NBA King of the Court location-based AR game on a phone over a city street" loading="lazy"/></picture></span><span class="st-rel__t">Ogmento<small>Location-based AR</small></span><span class="st-rel__r">Co-founder and President</span></a></li></ul>
 </div></section>
 
 {offer("One possible starting point", "IP &amp; Worldbuilding Sprint",

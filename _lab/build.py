@@ -51,22 +51,34 @@ def build_hub():
     s = head("The Lab | BlueSe7en", "Research and original creative development from BlueSe7en: playable worlds and fandom, intelligent character systems, and spatial computing.", "/lab/")
     s += nav("lab") + '\n<main id="main">\n'
     s += f'''<section class="lab-hero"><div class="wrap"><p class="label lab-hero__k">{h["kicker"]}</p><h1>{h["h1"]}</h1><p class="lab-hero__sub">{h["sub"]}</p></div></section>
-<section class="lab-sec surf-dark" id="worlds"><div class="wrap"><div class="lab-head"><p class="v2-kick v2-kick--dark">Research area</p><h2>Playable Worlds &amp; Fandom</h2>
-<p class="lab-area__d">Exploring how games, original IP and emerging technologies are changing the way stories are created, worlds are experienced and audiences become participants.</p>
-<p class="lab-area__d lab-area__d--dim">This area includes research and experimentation in original IP, worldbuilding, transmedia, AI-assisted creative development, game design, participatory storytelling and the future of fandom. Astro Squid, Ultrobots and future original properties serve as examples of this exploration.</p></div>
-<div class="lab-grid lab-grid--stack">{card(w[0], "lab-card lab-card--lead")}{card(w[1], "lab-card lab-card--lead")}</div></div></section>
-<section class="lab-sec lab-sec--rd" id="research"><div class="wrap"><div class="lab-head"><p class="v2-kick v2-kick--dark">More research areas</p></div>
-<div class="lab-areas"><article><h2>Intelligent Character Systems</h2><p>Exploring AI personalities, memory and contextual intelligence, and how they show up in intelligent toys, embodied AI and the ways people interact with them.</p></article>
-<article><h2>Spatial Computing &amp; Connected Experiences</h2><p>Exploring location-based gaming, augmented and mixed reality, mobile and wearable interfaces and experiential activations that put play back into physical places.</p></article></div></div></section>
+<section class="lab-sec surf-dark lab-areas3"><div class="wrap"><div class="lab-head"><p class="v2-kick v2-kick--dark">Research areas</p></div>
+<div class="lab-areas3__grid">
+<article id="playable-worlds"><h2>Playable Worlds &amp; Fandom</h2>
+<p class="lab-a__d">Exploring original characters and story worlds, game design, emerging storytelling tools and the future of audience participation.</p>
+<p class="lab-a__s">Examples of this exploration</p>
+<ul class="lab-a__proj">
+<li><a href="/lab/astrosquid/" data-event="lab_card_astrosquid"><span class="lab-a__n">Astro Squid</span><span class="lab-a__st">In development</span><span class="lab-a__l">Discovery, adaptation and invention through an original adventure property, with potential in illustrated storytelling and educational gaming.</span></a></li>
+<li><a href="/lab/ultrobots/" data-event="lab_card_ultrobots"><span class="lab-a__n">Ultrobots</span><span class="lab-a__st">In development</span><span class="lab-a__l">Our evolving relationship with intelligent machines, human agency and the idea of Ultimate Love Technology.</span></a></li>
+</ul></article>
+<article id="character-systems"><h2>Intelligent Character Systems</h2>
+<p class="lab-a__d">Exploring AI personalities, memory and contextual intelligence, and how characters can become more meaningful companions, mentors and interactive interfaces.</p>
+<p class="lab-a__s">Potential applications</p>
+<ul class="lab-a__tags"><li>Intelligent toys</li><li>Embodied AI</li><li>Personal assistants</li><li>Human performance</li></ul>
+<p class="lab-a__go"><a href="mailto:{EMAIL}?subject=Intelligent%20Character%20Systems&amp;body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A" data-event="lab_area_characters">Discuss this area <i aria-hidden="true">&rarr;</i></a></p></article>
+<article id="spatial"><h2>Spatial Computing &amp; Connected Experiences</h2>
+<p class="lab-a__d">Exploring location-based gaming, XR and spatial computing, including mobile and wearable interfaces and interactive experiences that bring digital entertainment into physical places.</p>
+<p class="lab-a__s">Potential applications</p>
+<ul class="lab-a__tags"><li>Smart glasses</li><li>Spatial AI</li><li>Connected play</li><li>IRL activations</li><li>Experiential entertainment</li></ul>
+<p class="lab-a__go"><a href="mailto:{EMAIL}?subject=Spatial%20Computing%20and%20Connected%20Experiences&amp;body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A" data-event="lab_area_spatial">Discuss this area <i aria-hidden="true">&rarr;</i></a></p></article>
+</div></div></section>
 '''
     ents = approved()[:3]
     if ents:
         s += f'<section class="lab-sec surf-dark" id="notes"><div class="wrap"><div class="lab-head"><p class="v2-kick v2-kick--dark">Lab Notes</p><h2>Latest updates.</h2></div>{notes(ents)}</div></section>\n'
-    s += f'''<section class="lab-sec surf-light" id="collaborate"><div class="wrap lab-collab"><div><p class="v2-kick">Collaborate</p><h2>Licensing, publishing and partnerships.</h2></div>
-<div class="lab-collab__act"><p>If one of these worlds fits your list, your studio or your audience, I would like to hear from you. Updates go out through my Substack.</p>
-<p class="lab-cta"><a class="btn btn--ink" href="mailto:{EMAIL}?subject=Lab%20collaboration%20inquiry&amp;body=Name%20and%20organization%3A%0AWhich%20project%3A%0AWhat%20you%20have%20in%20mind%3A" data-event="lab_inquiry_general">Explore licensing or collaboration</a>
-<a class="btn btn--oink" href="/studio/" data-event="lab_to_studio">Commission creative work</a>
-<a class="btn btn--oink" href="{SUB}" target="_blank" rel="noopener" data-event="lab_follow_substack">Follow on Substack</a></p></div></div></section>
+    s += f'''<section class="lab-sec surf-light" id="collaborate"><div class="wrap lab-collab"><div><p class="v2-kick">Collaborate</p><h2>Interested in exploring something together?</h2></div>
+<div class="lab-collab__act"><p>Some of this work may evolve into original properties, while other ideas are opportunities for creative or technical collaboration. If something here connects with what you&rsquo;re building, I&rsquo;d like to hear from you.</p>
+<p class="lab-cta"><a class="btn btn--ink" href="mailto:{EMAIL}?subject=Lab%20collaboration&amp;body=Name%20and%20organization%3A%0AWhich%20area%20or%20project%3A%0AWhat%20you%20have%20in%20mind%3A" data-event="lab_inquiry_general">Discuss a collaboration</a>
+<a class="btn btn--oink" href="/studio/" data-event="lab_to_studio">Explore the Studio</a></p></div></div></section>
 </main>
 ''' + FOOT + TAIL
     write("lab/index.html", s)
