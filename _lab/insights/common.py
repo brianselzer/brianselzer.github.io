@@ -38,9 +38,10 @@ def valid_post(p):
 def display_set(cache, cfg):
     """Return (pinned_post_or_None, [latest posts]). Newest first, written posts only."""
     posts = sorted((p for p in cache.get("posts", []) if valid_post(p)), key=lambda p: p["date"], reverse=True)
-    pinned = next((p for p in posts if p["id"] == cfg.get("pinned")), None)
+    want = (cfg.get("pinned") or "").strip()      # empty means: the newest written post is featured
+    pinned = next((p for p in posts if p["id"] == want), None) if want else None
     rest = [p for p in posts if not pinned or p["id"] != pinned["id"]]
-    if pinned is None and rest:          # pin missing from cache: promote the newest post
+    if pinned is None and rest:          # no pin (or pin not in cache): feature the newest post
         pinned, rest = rest[0], rest[1:]
     return pinned, rest[: int(cfg.get("latest_count", 6))]
 
@@ -62,9 +63,11 @@ def source_dims(src):
     return (int(m.group(1)), int(m.group(2))) if m else (None, None)
 
 
-def clean_text(s, normalize_dashes=True):
-    s = html.unescape(re.sub(r"<[^>]+>", " ", s or ""))
-    s = re.sub(r"\s+", " ", s).strip()
+def clean_text(s, normalize_dashes=False):
+    """Published wording is kept exactly. Only entities are decoded and CDATA whitespace padding is trimmed.
+    normalize_dashes exists as an opt-in editorial switch and is off."""
+    # Substack leaves numeric HTML entities (&#8212; &#8217;) inside CDATA, which XML does not decode.
+    s = re.sub(r"\s+", " ", html.unescape(s or "")).strip()
     if normalize_dashes:
         s = re.sub(r"\s+[\u2014\u2013]\s+", ", ", s)
         s = s.replace("\u2014", ", ")

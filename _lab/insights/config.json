@@ -3,10 +3,17 @@
   "feed_url": "https://brianselzer.substack.com/feed",
   "archive_url": "https://brianselzer.substack.com/archive",
   "subscribe_url": "https://brianselzer.substack.com/subscribe",
-  "pinned": "why-products-that-work-still-fail",
+  "pinned": "",
   "latest_count": 6,
-  "image_widths": [480, 800, 1200],
-  "normalize_dashes": true,
+  "image_widths": [
+    480,
+    800,
+    1200
+  ],
+  "normalize_dashes": false,
   "min_posts_to_accept": 3,
-  "cache_max_posts": 40
+  "cache_max_posts": 40,
+  "artwork_disclosures": {
+    "the-interface-is-disappearing-why": "Conceptual image generated with AI."
+  }
 }

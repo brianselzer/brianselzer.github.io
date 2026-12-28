@@ -32,7 +32,13 @@ def picture(post, sizes, cfg, eager=False):
             srcset, src = "", esc(cv["src"])
     attrs = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
     s = f' srcset="{srcset}" sizes="{sizes}"' if srcset else ""
-    return (f'<img class="{cls}" src="{src}"{s} width="1200" height="675" alt="" {attrs} decoding="async"/>')
+    cw, ch = cv.get("w") or 1200, cv.get("h") or 675
+    return (f'<img class="{cls}" src="{src}"{s} width="{cw}" height="{ch}" alt="" {attrs} decoding="async"/>')
+
+
+def note(post, cfg, cls):
+    txt = (cfg.get("artwork_disclosures") or {}).get(post["id"])
+    return f'<p class="{cls}">{esc(txt)}</p>' if txt else ""
 
 
 def block(cfg, cache):
@@ -47,7 +53,7 @@ def block(cfg, cache):
         f'<div class="ins-pin__media">{picture(pinned, "(max-width:900px) 100vw, 640px", cfg, eager=False)}</div>'
         '<div class="ins-pin__body"><p class="ins-pin__kick">Featured</p>'
         f'<h3 class="ins-pin__t"><a class="ins-link" href="{esc(pinned["url"])}" target="_blank" rel="noopener" data-event="insights_post_featured">{esc(pinned["title"])}<span class="ins-vh"> (opens on Substack)</span></a></h3>'
-        f'{sub}<p class="ins-pin__meta"><time datetime="{iso}">{d}</time><span class="ins-pin__go" aria-hidden="true">Read on Substack &rarr;</span></p></div></article>'
+        f'{sub}{note(pinned, cfg, "ins-pin__note")}<p class="ins-pin__meta"><time datetime="{iso}">{d}</time><span class="ins-pin__go" aria-hidden="true">Read on Substack &rarr;</span></p></div></article>'
     )
     if latest:
         out.append('<h3 class="ins-w__more" id="ins-latest">Latest writing</h3>')
@@ -59,7 +65,7 @@ def block(cfg, cache):
                 '<li class="ins-new__card">'
                 f'<div class="ins-new__media">{picture(p, "(max-width:640px) 112px, (max-width:1000px) 50vw, 360px", cfg)}</div>'
                 f'<div class="ins-new__body"><p class="ins-new__date"><time datetime="{iso}">{d}</time></p>'
-                f'<h4 class="ins-new__t"><a class="ins-link" href="{esc(p["url"])}" target="_blank" rel="noopener" data-event="insights_post_latest_{i}">{esc(p["title"])}<span class="ins-vh"> (opens on Substack)</span></a></h4>{sub}</div></li>'
+                f'<h4 class="ins-new__t"><a class="ins-link" href="{esc(p["url"])}" target="_blank" rel="noopener" data-event="insights_post_latest_{i}">{esc(p["title"])}<span class="ins-vh"> (opens on Substack)</span></a></h4>{sub}{note(p, cfg, "ins-new__note")}</div></li>'
             )
         out.append("</ul>")
     out.append(

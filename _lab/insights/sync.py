@@ -51,6 +51,19 @@ def first_body_image(content_html):
     return m.group(1) if m else None
 
 
+AI_WORDS = re.compile(r"\b(AI|generated|midjourney|dall[- ]?e|stable diffusion|firefly|synthetic|rendered)\b", re.I)
+
+
+def ai_caption_hint(content_html):
+    """True if the first image's caption in the article looks like an AI or generation disclosure.
+    Only used to warn; disclosures shown on the site come from config.json (confirmed by Brian)."""
+    m = re.search(r"<figure.*?</figure>", content_html or "", re.S)
+    if not m:
+        return False
+    cap = re.search(r"<figcaption[^>]*>(.*?)</figcaption>", m.group(0), re.S)
+    return bool(cap and AI_WORDS.search(re.sub(r"<[^>]+>", " ", cap.group(1))))
+
+
 def parse_feed(xml_bytes, cfg):
     try:
         root = ET.fromstring(xml_bytes)
@@ -68,7 +81,7 @@ def parse_feed(xml_bytes, cfg):
         enc_type = ((enc.get("type") if enc is not None else "") or "").lower()
         if enc_type.startswith(("audio", "video")) or re.search(r"\.(mp3|m4a|mp4|mov)(\?|$)", enc_url):
             continue                                          # podcast or video episode, not a written article
-        title = C.clean_text(item.findtext("title"), cfg.get("normalize_dashes", True))
+        title = C.clean_text(item.findtext("title"), cfg.get("normalize_dashes", False))
         pub = item.findtext("pubDate")
         if not title or not pub:
             continue
@@ -76,9 +89,7 @@ def parse_feed(xml_bytes, cfg):
             date = parsedate_to_datetime(pub).astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
         except Exception:
             continue
-        subtitle = C.clean_text(item.findtext("description"), cfg.get("normalize_dashes", True))
-        if len(subtitle) > 220:
-            subtitle = subtitle[:220].rsplit(" ", 1)[0].rstrip(",;:") + "\u2026"
+        subtitle = C.clean_text(item.findtext("description"), cfg.get("normalize_dashes", False))
         slug = urlsplit(link).path.rstrip("/").rsplit("/", 1)[-1]
         cover_src, cover_origin = (enc_url, "rss-enclosure") if enc_url.startswith("https://") else (None, None)
         if not cover_src:
@@ -89,6 +100,7 @@ def parse_feed(xml_bytes, cfg):
             cover_src = cover_origin = None
         w, h = C.source_dims(cover_src) if cover_src else (None, None)
         out.append({
+            "_ai_caption": ai_caption_hint(item.findtext(CONTENT)),
             "id": slug, "title": title, "subtitle": subtitle, "url": link, "date": date,
             "cover": {"src": cover_src, "origin": cover_origin, "w": w, "h": h, "local": None} if cover_src else None,
         })
@@ -189,6 +201,7 @@ def main():
         parsed = parse_feed(xml, cfg)
         if len(parsed) < int(cfg.get("min_posts_to_accept", 3)):
             raise SyncError(f"feed returned only {len(parsed)} written posts; refusing to replace the cache")
+        hints = {p["id"] for p in parsed if p.pop("_ai_caption", False)}
         new = merge(old, parsed, cfg)
         pinned, latest = C.display_set(new, cfg)
         shown = ([pinned] if pinned else []) + latest
@@ -197,6 +210,9 @@ def main():
                 fetch_images(p, cfg["image_widths"])
         missing = [p["id"] for p in shown if not p.get("cover")]
         review = [p["id"] for p in shown if p.get("cover") and "review" in (p["cover"].get("origin") or "")]
+        unconfirmed = [p["id"] for p in shown if p["id"] in hints and p["id"] not in cfg.get("artwork_disclosures", {})]
+        if unconfirmed:
+            warn("cover caption mentions AI or generation; add a confirmed line to artwork_disclosures if it applies: " + ", ".join(unconfirmed))
         if missing:
             warn("no cover artwork found for: " + ", ".join(missing))
         if review:
