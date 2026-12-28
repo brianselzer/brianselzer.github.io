@@ -92,8 +92,9 @@ def speaking():
  <p class="c-hero__sub">Keynotes, panels and team workshops on games, AI and the places where digital and physical life meet.</p>
  <div class="c-hero__ctas"><a class="btn btn--sig" href="{invite}" data-event="speaking_hero_invite">Invite me to speak</a><a class="btn btn--line" href="#past" data-event="speaking_hero_past">Past events</a></div>
 </div></section>
-<section class="surf-light c-sec" id="topics"><div class="wrap c-split">
- <div class="c-split__title"><span class="label">Topics</span><h2>What I speak about.</h2></div>
+<section class="surf-light c-sec spk-topics" id="topics"><div class="wrap c-split">
+ <div class="c-split__title"><h2>Topics &amp; themes.</h2>
+  <figure class="spk-photo"><picture><source media="(max-width:1023px)" type="image/webp" srcset="/img/speaking-wide-800.webp 800w, /img/speaking-wide-1200.webp 1200w" sizes="100vw"/><source type="image/webp" srcset="/img/speaking-portrait-640.webp 640w, /img/speaking-portrait-820.webp 820w" sizes="(min-width:1024px) 400px"/><img src="/img/speaking-portrait-820.jpg" width="820" height="1025" alt="Brian Selzer speaking on stage, gesturing as he presents to an audience." loading="lazy" decoding="async"/></picture></figure></div>
  <ol class="c-rows">{"".join(f'<li><span class="c-rows__n">{i+1:02d}</span><div><h3>{t}</h3><p>{d}</p></div></li>' for i,(t,d) in enumerate(TOPICS))}</ol>
 </div></section>
 <!-- ASSET NEEDED: an authentic, cleared photograph of Brian speaking (not watermarked stock). When approved, add it to the hero or beside this list. Until then the layout stays text-only. -->
@@ -104,8 +105,9 @@ def speaking():
 <section class="surf-light c-sec" id="past"><div class="wrap">
  <p class="v2-kick">Past engagements</p><h2 class="st-h2">Events where I have spoken.</h2>
  <ul class="spk-major">{"".join(f"<li>{esc(n)}</li>" for n in MAJOR)}</ul>
- <p class="spk-intro">The full history, in alphabetical order.</p>
- <ul class="spk-past">{"".join(f"<li>{esc(n)}</li>" for n in sorted(PAST, key=str.lower))}</ul>
+ <details class="spk-hist" id="history"><summary><span>Full speaking history</span><span class="spk-hist__n">{len(PAST)} events</span></summary>
+ <ul class="spk-past">{"".join(f"<li>{esc(n)}</li>" for n in sorted(PAST, key=str.lower))}</ul></details>
+ <script>(function(){{var d=document.getElementById("history");if(d&&window.matchMedia("(min-width:768px)").matches){{d.open=true;d.querySelector("summary").setAttribute("tabindex","-1");}}}})();</script>
 </div></section>
 <section class="c-cta" id="invite"><div class="wrap c-cta__in">
  <div><h2>Organizing an event or a team workshop?</h2><p class="v2-cta__sub">Tell me about the audience and the date, and I will tell you what I would bring.</p></div>
