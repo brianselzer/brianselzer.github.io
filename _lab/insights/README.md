@@ -13,6 +13,8 @@ Source of truth is the Substack publication. The site only keeps metadata (title
 
 Run locally: `python3 _lab/insights/sync.py && python3 _lab/insights/render.py`
 Safe test against the live feed without writing anything: `python3 _lab/insights/sync.py --dry-run`
-Change the featured article: edit `"pinned"` in `config.json`, then run `render.py` (or push; the next sync renders it).
+Featured article: the newest written post by default (`"pinned": ""`). To pin another, put its slug in `"pinned"`; clear it to go back to newest. Then run `render.py` (or let the next sync do it). The featured post is never repeated in the list below it.
+
+Wording is kept exactly as published (only numeric character codes in the feed are decoded). Artwork disclosures are shown only for slugs listed in `"artwork_disclosures"`; the sync warns when a new cover caption mentions AI so you can confirm one.
 
 Rules enforced in code: links must be on brianselzer.substack.com and contain `/p/`; images must come from Substack's image hosts; podcast, video and note items are skipped; fewer than 3 posts in a response is treated as a failed fetch.
