@@ -785,3 +785,7 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .ins-spk__fig img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:3px}
 @media(max-width:1023px){.ins-spk__in{grid-template-columns:minmax(0,1fr)}.ins-spk__fig{order:-1}.ins-spk__fig img{aspect-ratio:3/2;object-position:58% 30%}}
 .ins-w{padding-top:clamp(8px,2vw,28px)}
+
+.v2-press__pubs{list-style:none;margin:0 0 22px;padding:0;display:flex;flex-wrap:wrap;gap:6px 28px}
+.v2-press__pubs li{font:600 clamp(17px,1.7vw,21px)/1.4 var(--f-body);color:var(--txt-dark);letter-spacing:-.005em}
+.v2-press__list b{font:600 16.5px/1.4 var(--f-body);color:var(--txt-dark)}

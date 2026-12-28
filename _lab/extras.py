@@ -33,13 +33,13 @@ MILES = [
  ("Branded entertainment", "EverGame Media", "Co-producer and creative partner on immersive brand experiences, including Visa Live at Le Louvre, Olympic World on Roblox and Claire&rsquo;s in Roblox."),
  ("Now", "BlueSe7en", "Strategy and production for games, spatial computing and human-AI experiences."),
 ]
+PUBS = ["The Wall Street Journal", "Forbes", "Wired", "USA Today", "Los Angeles Times", "TechCrunch"]
 PRESS = [
- ("https://www.ugotrade.com/2009/08/30/games-goggles-and-going-hollywood-how-ar-is-changing-the-entertainment-landscape-talking-with-brian-selzer-ogmento/", "Games, Goggles, and Going Hollywood: Talking with Brian Selzer, Ogmento", "UgoTrade, 2009 &middot; Interview", "press_ugotrade"),
- ("https://techcrunch.com/2010/05/26/ogmento-first-ar-gaming-startup-to-win-vc-funding/", "Ogmento First AR Gaming Startup To Win VC Funding", "TechCrunch, 2010 &middot; Company coverage", "press_techcrunch"),
- ("https://venturebeat.com/business/augmented-reality-gaming-specialist-ogmento-raises-3-5m", "Augmented reality gaming specialist Ogmento raises $3.5M", "VentureBeat, 2010 &middot; Company coverage", "press_venturebeat"),
- ("https://www.pocketgamer.biz/ogmento-ceo-brian-selzer-on-the-power-of-combining-ar-with-location-based-gaming/", "Interview on combining AR with location-based gaming", "PocketGamer.biz &middot; Interview", "press_pocketgamer_1"),
- ("https://www.pocketgamer.biz/ogmento-ceo-brian-selzer-on-why-the-next-leap-forward-in-location-based-play-will-come-from-hardware-not-software/", "Interview on why the next leap in location-based play will come from hardware", "PocketGamer.biz &middot; Interview", "press_pocketgamer_2"),
+ (None, "Mad Men of Mobile", "Book &middot; Chapter-length profile", ""),
  ("https://www.w3award.com/2025/04/winner-story-visa-live-at-le-louvre-by-evergame-media/", "Visa Live at Le Louvre by EverGame Media", "w3 Awards, 2024 Best in Show &middot; Company recognition", "press_w3"),
+ ("https://techcrunch.com/2010/05/26/ogmento-first-ar-gaming-startup-to-win-vc-funding/", "Ogmento First AR Gaming Startup To Win VC Funding", "TechCrunch, 2010 &middot; Company coverage", "press_techcrunch"),
+ ("https://www.ugotrade.com/2009/08/30/games-goggles-and-going-hollywood-how-ar-is-changing-the-entertainment-landscape-talking-with-brian-selzer-ogmento/", "Games, Goggles, and Going Hollywood: Talking with Brian Selzer, Ogmento", "UgoTrade, 2009 &middot; Interview", "press_ugotrade"),
+ ("https://www.pocketgamer.biz/ogmento-ceo-brian-selzer-on-the-power-of-combining-ar-with-location-based-gaming/", "Interview on combining AR with location-based gaming", "PocketGamer.biz &middot; Interview", "press_pocketgamer_1"),
 ]
 
 def about():
@@ -66,8 +66,9 @@ def about():
 </div>
 <div class="wrap v2-press" id="press">
  <h2 class="v2-miles__h">Press &amp; recognition</h2>
- <p class="v2-press__intro">A short selection. Interviews are with me; the rest covers my companies and projects.</p>
- <ul class="v2-press__list">{"".join(f'<li><a href="{u}" target="_blank" rel="noopener" data-event="{ev}">{t}</a><span>{m}</span></li>' for u,t,m,ev in PRESS)}</ul>
+ <p class="v2-press__intro">Featured and quoted in major publications, with a few pieces to read.</p>
+ <ul class="v2-press__pubs" aria-label="Publications that have featured or quoted me">{"".join(f'<li>{n}</li>' for n in PUBS)}</ul>
+ <ul class="v2-press__list">{"".join(f'<li>{("<a href=" + chr(34) + u + chr(34) + " target=" + chr(34) + "_blank" + chr(34) + " rel=" + chr(34) + "noopener" + chr(34) + " data-event=" + chr(34) + ev + chr(34) + ">" + t + "</a>") if u else "<b>" + t + "</b>"}<span>{m}</span></li>' for u,t,m,ev in PRESS)}</ul>
  <p class="v2-press__more">I have also spoken at events around the world. <a href="/insights/speaking/" data-event="about_speaking_click">See speaking history &rarr;</a></p>
 </div>
 </section>
@@ -110,7 +111,7 @@ def speaking():
  <script>(function(){{var d=document.getElementById("history");if(d&&window.matchMedia("(min-width:768px)").matches){{d.open=true;d.querySelector("summary").setAttribute("tabindex","-1");}}}})();</script>
 </div></section>
 <section class="c-cta" id="invite"><div class="wrap c-cta__in">
- <div><h2>Organizing an event or a team workshop?</h2><p class="v2-cta__sub">Tell me about the audience and the date, and I will tell you what I would bring.</p></div>
+ <div><h2>Organizing an event or a team workshop?</h2><p class="v2-cta__sub">Let&rsquo;s discuss your audience and the experience you want to create.</p></div>
  <div class="c-cta__act"><a class="btn btn--ink" href="{invite}" data-event="speaking_close_invite">Invite me to speak</a>
   <p class="c-cta__quiet"><a href="/contact.html" data-event="speaking_close_lets_talk">Let&rsquo;s Talk</a> &middot; <a href="/insights.html" data-event="speaking_close_insights">Back to Insights</a></p></div>
 </div></section>
