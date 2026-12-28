@@ -63,12 +63,12 @@ def build_hub():
 <article id="character-systems"><figure class="lab-a__fig"><img src="/img/lab/intelligent-character-rover-800.webp" srcset="/img/lab/intelligent-character-rover-800.webp 800w, /img/lab/intelligent-character-rover-1200.webp 1200w" sizes="(max-width:1023px) 92vw, 30vw" width="800" height="450" alt="An expressive digital character guides a person wearing smart glasses through a model rover assembly." loading="lazy" decoding="async"/><figcaption>Concept study &middot; Contextual AI guidance</figcaption></figure><h2>Intelligent Character Systems</h2>
 <p class="lab-a__d">Exploring AI personalities, memory and contextual intelligence, and how characters can become more meaningful companions, mentors and interactive interfaces.</p>
 <p class="lab-a__s">Potential applications</p>
-<ul class="lab-a__tags"><li>Intelligent toys</li><li>Embodied AI</li><li>Personal assistants</li><li>Human performance</li></ul>
+<ul class="lab-a__tags"><li>Intelligent game characters</li><li>Interactive mentors</li><li>Intelligent toys</li><li>Embodied AI</li><li>Personal assistants</li><li>Human performance</li></ul>
 <p class="lab-a__go"><a href="mailto:{EMAIL}?subject=Intelligent%20Character%20Systems&amp;body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A" data-event="lab_area_characters">Discuss this area <i aria-hidden="true">&rarr;</i></a></p></article>
 <article id="spatial"><figure class="lab-a__fig"><img src="/img/lab/spatial-connected-plaza-800.webp" srcset="/img/lab/spatial-connected-plaza-800.webp 800w, /img/lab/spatial-connected-plaza-1200.webp 1200w" sizes="(max-width:1023px) 92vw, 30vw" width="800" height="450" alt="Visitors play together in a public plaza with a digital portal and interactive floor graphics." loading="lazy" decoding="async"/><figcaption>Concept study &middot; Shared play in physical spaces</figcaption></figure><h2>Spatial Computing &amp; Connected Experiences</h2>
-<p class="lab-a__d">Exploring location-based gaming, XR and spatial computing, including mobile and wearable interfaces and interactive experiences that bring digital entertainment into physical places.</p>
+<p class="lab-a__d">Exploring location-based gaming, XR and spatial computing, including mobile and wearable interfaces and interactive experiences, including experiential marketing, that bring digital entertainment into physical places.</p>
 <p class="lab-a__s">Potential applications</p>
-<ul class="lab-a__tags"><li>Smart glasses</li><li>Spatial AI</li><li>Connected play</li><li>IRL activations</li><li>Experiential entertainment</li></ul>
+<ul class="lab-a__tags"><li>Smart glasses</li><li>Spatial AI</li><li>Connected play</li><li>Experiential marketing</li><li>IRL activations</li><li>Experiential entertainment</li></ul>
 <p class="lab-a__go"><a href="mailto:{EMAIL}?subject=Spatial%20Computing%20and%20Connected%20Experiences&amp;body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A" data-event="lab_area_spatial">Discuss this area <i aria-hidden="true">&rarr;</i></a></p></article>
 </div></div></section>
 '''

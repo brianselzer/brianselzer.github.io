@@ -8,7 +8,7 @@ def mailto(subject, body_lines):
     return f"mailto:{EMAIL}?subject={quote(subject)}&body={quote(chr(10).join(body_lines))}"
 
 LINKS = [("Strategy", "/strategy/", "strategy"), ("Studio", "/studio/", "studio"), ("Work", "/work.html", "work"),
-         ("The Lab", "/lab/", "lab"), ("Insights", "/insights.html", "insights"), ("About", "/index.html#about", "about")]
+         ("The Lab", "/lab/", "lab"), ("Insights", "/insights.html", "insights"), ("About", "/about/", "about")]
 
 def nav_links(cur=None):
     out = []
@@ -28,7 +28,7 @@ def nav(cur=None):
  <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu">&#9776;</button>
 </div></header>'''
 
-FOOT = '''<footer><div class="wrap"><span>&copy; 2027 Brian Selzer &middot; BlueSe7en &middot; Los Angeles</span><span><a href="/strategy/">Strategy</a><a href="/studio/">Studio</a><a href="/work.html">Work</a><a href="/lab/">The Lab</a><a href="/insights.html">Insights</a><a href="/index.html#about">About</a><a href="/playablesystems.html">Playable Systems</a><a href="/contact.html">Let&rsquo;s Talk</a></span></div></footer>'''
+FOOT = '''<footer><div class="wrap"><span>&copy; 2027 Brian Selzer &middot; BlueSe7en &middot; Los Angeles</span><span><a href="/strategy/">Strategy</a><a href="/studio/">Studio</a><a href="/work.html">Work</a><a href="/lab/">The Lab</a><a href="/insights.html">Insights</a><a href="/about/">About</a><a href="/playablesystems.html">Playable Systems</a><a href="/contact.html">Let&rsquo;s Talk</a></span></div></footer>'''
 
 def head(title, desc, path, og="/img/og-bluese7en.jpg", extra_css=("/lab.css",), noindex=False):
     url = f"{SITE}{path}"
