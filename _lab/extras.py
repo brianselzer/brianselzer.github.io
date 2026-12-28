@@ -35,7 +35,8 @@ MILES = [
 ]
 PUBS = ["The Wall Street Journal", "Forbes", "Wired", "USA Today", "Los Angeles Times", "TechCrunch"]
 PRESS = [
- (None, "Mad Men of Mobile", "Book &middot; Chapter-length profile", ""),
+ (None, "Mad Men of Mobile", "Danielle Newnham &middot; Book &middot; Chapter-length profile", ""),
+ (None, "Ctrl Alt Compete", "Documentary &middot; Featured appearance", ""),
  ("https://www.w3award.com/2025/04/winner-story-visa-live-at-le-louvre-by-evergame-media/", "Visa Live at Le Louvre by EverGame Media", "w3 Awards, 2024 Best in Show &middot; Company recognition", "press_w3"),
  ("https://techcrunch.com/2010/05/26/ogmento-first-ar-gaming-startup-to-win-vc-funding/", "Ogmento First AR Gaming Startup To Win VC Funding", "TechCrunch, 2010 &middot; Company coverage", "press_techcrunch"),
  ("https://www.ugotrade.com/2009/08/30/games-goggles-and-going-hollywood-how-ar-is-changing-the-entertainment-landscape-talking-with-brian-selzer-ogmento/", "Games, Goggles, and Going Hollywood: Talking with Brian Selzer, Ogmento", "UgoTrade, 2009 &middot; Interview", "press_ugotrade"),
