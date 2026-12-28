@@ -726,17 +726,8 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .v2-aboutpg .v2-miles__h{font-size:clamp(28px,3vw,40px);line-height:1.05;letter-spacing:var(--f-display-ls);font-family:var(--f-display);font-weight:var(--f-display-w);margin-bottom:18px}
 @media(max-width:1023px){.v2-aboutpg .c-about picture{position:static}}
 .v2-aboutpg .c-about picture{display:block;justify-self:start;max-width:460px;width:100%}
-/* Work credits artwork */
-.wk-cred__art{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,24px)}
-.wk-cred__art li{display:flex;flex-direction:column;min-width:0}
-.wk-cred__art picture,.wk-cred__art .wk-cred__type div{display:block;aspect-ratio:16/10;border-radius:3px;overflow:hidden;background:var(--ink)}
-.wk-cred__art img{width:100%;height:100%;object-fit:cover;display:block}
-.wk-cred__art b{margin-top:12px;font:600 16px/1.3 var(--f-body);color:var(--txt-dark)}
-.wk-cred__art span{font:500 12px/1.4 var(--f-label);letter-spacing:.08em;text-transform:uppercase;color:var(--txt-mid);margin-top:4px}
-.wk-cred__type div{display:flex;align-items:center;justify-content:center;text-align:center;font:600 clamp(18px,2vw,26px)/1.05 var(--f-display);letter-spacing:.14em;text-transform:uppercase;color:var(--bone);background:radial-gradient(80% 90% at 50% 30%,#2a2f3d,#0b0e16)}
-.wk-cred__legal{margin:6px 0 30px;font:400 12px/1.5 var(--f-label);color:var(--txt-mid);max-width:60em}
-@media(max-width:900px){.wk-cred__art{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.wk-cred__art li:nth-child(3) img{object-fit:contain;padding:7%;box-sizing:border-box}
+.wk-cred__more{margin:18px 0 0;font-size:17px;color:var(--txt-mid)}
+.wk-cred__more b{color:var(--txt-dark);font-weight:600}
 /* Insights featured cards. Cover art slot: add <img class="ins-f__img"> as first child of the card link once Substack covers are exported. */
 .ins-f{list-style:none;margin:0 0 clamp(36px,4vw,56px);padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,26px)}
 .ins-f__card a{position:relative;display:flex;flex-direction:column;height:100%;min-height:340px;padding:clamp(20px,2vw,30px);border-radius:4px;color:var(--bone);text-decoration:none;overflow:hidden;background:linear-gradient(160deg,#101a2a 0%,#080B12 70%)}
@@ -767,3 +758,5 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .psd-ill__flow p{margin:0;font-size:16.5px;line-height:1.55;color:var(--txt-mid)}
 .psd-ill__note{margin:clamp(24px,3vw,36px) 0 0;max-width:46em;font-size:17px;line-height:1.55;color:var(--txt-dark)}
 @media(max-width:800px){.psd-ill__flow{grid-template-columns:minmax(0,1fr)}.psd-ill__flow li+li::before{display:none}}
+.spk-major{list-style:none;margin:6px 0 clamp(26px,3vw,40px);padding:0;display:flex;flex-wrap:wrap;gap:10px clamp(20px,3vw,44px)}
+.spk-major li{font:600 clamp(24px,3.2vw,44px)/1.1 var(--f-display);letter-spacing:var(--f-display-ls);color:var(--txt-dark)}

@@ -11,10 +11,11 @@ TOPICS = [
  ("Beyond the Screen", "Spatial computing and the convergence of physical and digital experiences."),
  ("Designing for Participation", "Building experiences that earn attention, engagement and loyalty."),
 ]
-RECENT = [
- ("Navigating the Fusion of Physical and Digital Marketing", "Panel", "AWE USA 2024", "June 19, 2024", "https://www.awexr.com/usa-2024/agenda/824-panel-navigating-the-fusion-of-physical-and-digita"),
+RECENT = [  # reverse chronological
  ("Resonant Systems: Designing Human-Centered Spatial Intelligence", "Panel", "AWE USA 2025", "June 12, 2025", "https://www.awexr.com/usa-2025/agenda/1303-panel-resonant-systems-designing-human-centered-sp"),
+ ("Navigating the Fusion of Physical and Digital Marketing", "Panel", "AWE USA 2024", "June 19, 2024", "https://www.awexr.com/usa-2024/agenda/824-panel-navigating-the-fusion-of-physical-and-digita"),
 ]
+MAJOR = ["CES", "SXSW", "San Diego Comic-Con", "Augmented World Expo", "GamesBeat", "Gartner Symposium ITxpo"]
 PAST = ["3D Gaming Summit", "Augmented World Expo", "C3 Vision Lab (State of the Arts Event)", "CES", "Connected Health Conference", "CTIA (Enterprise Applications)",
  "Digital Hollywood", "Digital Out of Home Entertainment Event", "Emerging Communications Conference (eComm)", "GamesBeat", "GameNext LA", "Gartner Symposium ITxpo",
  "Hatch", "International Digital Senses Conference & Expo", "Mindshare", "NeuroGaming Conference", "Sandbox Summit", "San Diego Comic-Con", "Social Media Week LA",
@@ -102,7 +103,8 @@ def speaking():
 </div></section>
 <section class="surf-light c-sec" id="past"><div class="wrap">
  <p class="v2-kick">Past engagements</p><h2 class="st-h2">Events where I have spoken.</h2>
- <p class="spk-intro">Over the years, in alphabetical order.</p>
+ <ul class="spk-major">{"".join(f"<li>{esc(n)}</li>" for n in MAJOR)}</ul>
+ <p class="spk-intro">The full history, in alphabetical order.</p>
  <ul class="spk-past">{"".join(f"<li>{esc(n)}</li>" for n in sorted(PAST, key=str.lower))}</ul>
 </div></section>
 <section class="c-cta" id="invite"><div class="wrap c-cta__in">
