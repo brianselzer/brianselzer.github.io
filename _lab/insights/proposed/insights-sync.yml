@@ -1,0 +1,49 @@
+# PROPOSED, NOT ACTIVE. This file is deliberately kept out of .github/workflows so nothing runs until Brian approves.
+# To activate after approval: copy to .github/workflows/insights-sync.yml on main.
+name: Refresh Insights from Substack
+
+on:
+  schedule:
+    - cron: "17 * * * *"        # hourly; GitHub may delay scheduled runs by a few minutes
+  workflow_dispatch:            # "Run workflow" button for an immediate refresh after publishing
+
+permissions:
+  contents: write               # commit the refreshed cache, covers and page
+  pages: write                  # ask Pages to rebuild after the bot push (see last step)
+
+concurrency:
+  group: insights-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Pull latest metadata and covers (falls back to the last good cache on any failure)
+        run: python3 _lab/insights/sync.py
+      - name: Rebuild the Insights block
+        run: python3 _lab/insights/render.py
+      - name: Commit only if something changed
+        id: commit
+        run: |
+          git config user.name "insights-sync"
+          git config user.email "insights-sync@users.noreply.github.com"
+          git add _lab/insights/cache.json img/insights insights.html
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "Insights: refresh from Substack"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Make sure GitHub Pages publishes the bot commit
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"

@@ -1,0 +1,12 @@
+{
+  "publication": "https://brianselzer.substack.com",
+  "feed_url": "https://brianselzer.substack.com/feed",
+  "archive_url": "https://brianselzer.substack.com/archive",
+  "subscribe_url": "https://brianselzer.substack.com/subscribe",
+  "pinned": "why-products-that-work-still-fail",
+  "latest_count": 6,
+  "image_widths": [480, 800, 1200],
+  "normalize_dashes": true,
+  "min_posts_to_accept": 3,
+  "cache_max_posts": 40
+}
