@@ -1,5 +1,16 @@
 # Lab editing guide
 
+## Generators (run from the repo root)
+`python3 _lab/graphics.py && python3 _lab/build.py && python3 _lab/pages.py && python3 _lab/extras.py`
+
+- `graphics.py` writes the three SVG diagrams in `img/` (the operating model includes the Brian Selzer label).
+- `build.py` writes `lab/` from `data.json`.
+- `pages.py` writes Strategy, Studio and the advisory stub.
+- `extras.py` writes `insights/speaking/`. Edit its TOPICS, RECENT and PAST lists to change that page.
+- Hand-edited pages: `index.html`, `contact.html`, `work.html`, `insights.html`, `playablesystems.html`.
+- The three Lab research-area images live in `img/lab/` as 800 and 1200 px WebP pairs and are placed in `build.py` (`build_hub`).
+- Footer year is set in `shared.py` and in each hand-edited page.
+
 All Lab content lives in `_lab/data.json`. Pages are generated, so never edit `lab/` by hand.
 
 1. Edit `_lab/data.json`.
@@ -22,4 +33,4 @@ Use the `.lab-product` pattern in `lab.css` (title, IP, image, description, pric
 In development, Visual exploration, Prototype, Playable prototype, Released.
 
 ## Keep out of the public repo
-Full story bibles, unrevealed mythology, private commercial terms, unapproved artwork and anything about the private Marshall assistant.
+Full story bibles, unrevealed mythology, private commercial terms, unapproved artwork and anything about private systems or tools that are not public products.

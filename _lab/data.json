@@ -15,28 +15,24 @@
    "group": "world",
    "status": "In development",
    "tagline": "The future has a heart.",
-   "premise": "An original entertainment universe about intelligent machines and what they can teach us about being human.",
-   "intro": "Ultrobots imagines a future where technology has surpassed us and chooses to help us remember what makes us human. It is being developed as an original property, with story, character and visual work under way.",
+   "premise": "An original entertainment universe about intelligent machines, human agency and what technology guided by human values can show us about empathy.",
+   "intro": "Ultrobots imagines a future where technology has surpassed us and chooses to help us remember what makes us human. It asks what we want from intelligent machines, how people keep their agency alongside them, and what changes when technology is guided by empathy. It is being developed as an original property, with story, character and visual work under way.",
    "cardline": "Our evolving relationship with intelligent machines, human agency and the idea of Ultimate Love Technology.",
    "theme": {
-    "from": "#2B1810",
-    "to": "#0B0D14",
+    "from": "#0F2A35",
+    "to": "#080B12",
     "accent": "#FFB347"
    },
    "image": {
     "src": "/img/lab/ultrobots-hero.webp",
     "w": 1600,
     "h": 685,
-    "alt": "Ultrobots logo: a small teal robot head above the wordmark.",
+    "alt": "Ultrobots logo: a small teal robot head above the wordmark, on a dark background.",
     "fit": "contain"
    },
    "gallery": [],
-   "meta": "Ultrobots is an original entertainment property in development by Brian Selzer. The future has a heart.",
+   "meta": "Ultrobots is an original entertainment property in development by Brian Selzer, about intelligent machines, human agency and empathy. The future has a heart.",
    "rows": [
-    [
-     "Status",
-     "In development"
-    ],
     [
      "Focus",
      "Story, characters and visual development"
@@ -67,8 +63,8 @@
    "group": "world",
    "status": "In development",
    "tagline": "",
-   "premise": "A squid who dreams of becoming an astronaut, and an adventure that links the ocean to outer space.",
-   "intro": "Astro Squid is an original property for curious readers of all ages. It begins as an illustrated book and is being designed as a world that could grow into other formats. The character and visual direction are still being refined.",
+   "premise": "An original adventure about curiosity, courage and invention, linking the exploration of the deep ocean with the exploration of outer space.",
+   "intro": "Astro Squid is an original adventure property built around curiosity, discovery, courage and invention. Its hero explores unfamiliar worlds and finds that the deep ocean and outer space have more in common than they seem. It begins with illustrated storytelling and is being designed as a world that could grow into educational games and wider transmedia.",
    "cardline": "Discovery, adaptation and invention through an original adventure property, with potential in illustrated storytelling and educational gaming.",
    "theme": {
     "from": "#0F2347",
@@ -79,26 +75,26 @@
     "src": "/img/lab/astrosquid-hero.webp",
     "w": 1600,
     "h": 900,
-    "alt": "Astro Squid, an orange squid in a retro astronaut suit, standing on a rock beside a seashell-shaped spacecraft in a coral valley."
+    "alt": "Astro Squid in a retro astronaut suit stands on a rock beside a seashell-shaped spacecraft in a coral valley."
    },
    "gallery": [
     {
      "src": "/img/lab/astrosquid-g1.webp",
      "w": 1600,
      "h": 900,
-     "alt": "Astro Squid character model sheet showing the front, three-quarter, side and back views.",
-     "caption": "Character model sheet, version 2. Creative direction is still being refined."
+     "alt": "Astro Squid character model sheet showing front, three-quarter, side and back views.",
+     "caption": "Character model sheet, working draft."
     }
    ],
-   "meta": "Astro Squid is an original illustrated-book property in development by Brian Selzer, linking the ocean and outer space.",
+   "meta": "Astro Squid is an original adventure property in development by Brian Selzer, about curiosity, discovery and the link between ocean and space exploration.",
    "rows": [
     [
-     "Status",
-     "In development"
+     "Focus",
+     "Characters, story world and visual development"
     ],
     [
      "Format",
-     "Illustrated book first"
+     "Illustrated storytelling first, with educational games and transmedia to explore"
     ],
     [
      "Open to",

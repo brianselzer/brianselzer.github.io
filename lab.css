@@ -133,7 +133,7 @@
 .lab-teaser__tiles span.lab-t small{display:block;font:500 12px var(--f-label);letter-spacing:.06em;text-transform:uppercase;color:var(--txt-mid);margin-top:2px}
 @media(max-width:1023px){.lab-teaser__tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:520px){.lab-teaser__tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.lab-plate--contain{background:#fff}.lab-plate--contain img{object-fit:contain!important;padding:8%}
+.lab-plate--contain{background:radial-gradient(90% 120% at 50% 40%,color-mix(in srgb,var(--signal) 14%,transparent),transparent 70%),linear-gradient(160deg,var(--lab-from),var(--lab-to))}.lab-plate--contain img{object-fit:contain!important;padding:7%}
 
 /* V2.1: Inside the Lab on the dark canvas */
 .lab-teaser{background:var(--ink-2);border-top:1px solid var(--ink-line)}
@@ -190,3 +190,8 @@
 @media(max-width:1023px){.lab-areas3__grid{grid-template-columns:minmax(0,1fr)}}
 .lab-body{padding-bottom:clamp(24px,3vw,40px)}
 .lab-sec--cta{padding:clamp(24px,3vw,48px) 0 clamp(48px,5vw,72px)}
+
+/* Final pass: one 16:9 image slot above each research area */
+.lab-a__fig{margin:0 0 22px}
+.lab-a__fig img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--ink)}
+.lab-a__fig figcaption{margin-top:10px;font:500 12px/1.4 var(--f-label);letter-spacing:.08em;text-transform:uppercase;color:var(--txt-light)}

@@ -53,19 +53,19 @@ def build_hub():
     s += f'''<section class="lab-hero"><div class="wrap"><p class="label lab-hero__k">{h["kicker"]}</p><h1>{h["h1"]}</h1><p class="lab-hero__sub">{h["sub"]}</p></div></section>
 <section class="lab-sec surf-dark lab-areas3"><div class="wrap"><div class="lab-head"><p class="v2-kick v2-kick--dark">Research areas</p></div>
 <div class="lab-areas3__grid">
-<article id="playable-worlds"><h2>Playable Worlds &amp; Fandom</h2>
+<article id="playable-worlds"><figure class="lab-a__fig"><img src="/img/lab/astro-squid-discovery-800.webp" srcset="/img/lab/astro-squid-discovery-800.webp 800w, /img/lab/astro-squid-discovery-1200.webp 1200w" sizes="(max-width:1023px) 92vw, 30vw" width="800" height="450" alt="Astro Squid kneels on an alien planet and discovers a small creature beneath a rock." loading="lazy" decoding="async"/><figcaption>Astro Squid &middot; Original IP in development</figcaption></figure><h2>Playable Worlds &amp; Fandom</h2>
 <p class="lab-a__d">Exploring original characters and story worlds, game design, emerging storytelling tools and the future of audience participation.</p>
 <p class="lab-a__s">Examples of this exploration</p>
 <ul class="lab-a__proj">
-<li><a href="/lab/astrosquid/" data-event="lab_card_astrosquid"><span class="lab-a__n">Astro Squid</span><span class="lab-a__st">In development</span><span class="lab-a__l">Discovery, adaptation and invention through an original adventure property, with potential in illustrated storytelling and educational gaming.</span></a></li>
+<li><a href="/lab/astrosquid/" data-event="lab_card_astrosquid"><span class="lab-a__n">Astro Squid</span><span class="lab-a__l">Discovery, adaptation and invention through an original adventure property, with potential in illustrated storytelling and educational gaming.</span></a></li>
 <li><a href="/lab/ultrobots/" data-event="lab_card_ultrobots"><span class="lab-a__n">Ultrobots</span><span class="lab-a__st">In development</span><span class="lab-a__l">Our evolving relationship with intelligent machines, human agency and the idea of Ultimate Love Technology.</span></a></li>
 </ul></article>
-<article id="character-systems"><h2>Intelligent Character Systems</h2>
+<article id="character-systems"><figure class="lab-a__fig"><img src="/img/lab/intelligent-character-rover-800.webp" srcset="/img/lab/intelligent-character-rover-800.webp 800w, /img/lab/intelligent-character-rover-1200.webp 1200w" sizes="(max-width:1023px) 92vw, 30vw" width="800" height="450" alt="An expressive digital character guides a person wearing smart glasses through a model rover assembly." loading="lazy" decoding="async"/><figcaption>Concept study &middot; Contextual AI guidance</figcaption></figure><h2>Intelligent Character Systems</h2>
 <p class="lab-a__d">Exploring AI personalities, memory and contextual intelligence, and how characters can become more meaningful companions, mentors and interactive interfaces.</p>
 <p class="lab-a__s">Potential applications</p>
 <ul class="lab-a__tags"><li>Intelligent toys</li><li>Embodied AI</li><li>Personal assistants</li><li>Human performance</li></ul>
 <p class="lab-a__go"><a href="mailto:{EMAIL}?subject=Intelligent%20Character%20Systems&amp;body=Name%20and%20organization%3A%0AWhat%20you%20have%20in%20mind%3A" data-event="lab_area_characters">Discuss this area <i aria-hidden="true">&rarr;</i></a></p></article>
-<article id="spatial"><h2>Spatial Computing &amp; Connected Experiences</h2>
+<article id="spatial"><figure class="lab-a__fig"><img src="/img/lab/spatial-connected-plaza-800.webp" srcset="/img/lab/spatial-connected-plaza-800.webp 800w, /img/lab/spatial-connected-plaza-1200.webp 1200w" sizes="(max-width:1023px) 92vw, 30vw" width="800" height="450" alt="Visitors play together in a public plaza with a digital portal and interactive floor graphics." loading="lazy" decoding="async"/><figcaption>Concept study &middot; Shared play in physical spaces</figcaption></figure><h2>Spatial Computing &amp; Connected Experiences</h2>
 <p class="lab-a__d">Exploring location-based gaming, XR and spatial computing, including mobile and wearable interfaces and interactive experiences that bring digital entertainment into physical places.</p>
 <p class="lab-a__s">Potential applications</p>
 <ul class="lab-a__tags"><li>Smart glasses</li><li>Spatial AI</li><li>Connected play</li><li>IRL activations</li><li>Experiential entertainment</li></ul>

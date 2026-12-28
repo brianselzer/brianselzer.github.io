@@ -59,6 +59,7 @@ def opmodel():
         s += label(x, y-3, a_, size=14) + label(x, y+16, b_, size=14)
     s += orb(cx, cy, 66, CY, .9) + hexa(cx, cy, 52)
     s += f'<text x="{cx}" y="{cy-4}" text-anchor="middle" font-family="{FONT}" font-size="10.5" font-weight="700" letter-spacing=".4" fill="{INK}">EXECUTIVE</text><text x="{cx}" y="{cy+11}" text-anchor="middle" font-family="{FONT}" font-size="10.5" font-weight="700" letter-spacing=".4" fill="{INK}">PRODUCTION</text>'
+    s += f'<rect x="{cx-58}" y="{cy+72}" width="116" height="24" rx="12" fill="#0A1322" stroke="{BONE}" stroke-opacity=".9" stroke-width="1.2"/><text x="{cx}" y="{cy+88}" text-anchor="middle" font-family="{FONT}" font-size="12.5" font-weight="700" letter-spacing="1" fill="{BONE}">BRIAN SELZER</text>'
     s += label(cx, 326, "ASSEMBLED FOR EACH PROJECT, SCALED TO THE SCOPE", size=10.5)
     return s + "</svg>"
 
