@@ -857,8 +857,7 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
    --orb is the diameter of the dotted ring; .826 and .862 are that ring's share of each canvas */
 :root{--orb:min(400px,76vw)}
 @media(min-width:1024px){:root{--orb:min(440px,36vw)}
- .v2-hero .c-hero__grid,.hp-persp__top--sculpt{grid-template-columns:minmax(0,1fr) var(--orb);gap:var(--s4)}
- .v2-hero .v2-hero__text h1{font-size:clamp(46px,4.6vw,60px)}}
+ .v2-hero .c-hero__grid,.hp-persp__top--sculpt{grid-template-columns:minmax(0,1fr) var(--orb);gap:var(--s4)}}
 .v2-hero__stage .v2-sphere{flex:none;width:calc(var(--orb) / .826);max-width:none;margin:0 calc((var(--orb) - var(--orb) / .826) / 2)}
 .sculpt{width:calc(var(--orb) / .862);margin:0 0 0 calc((var(--orb) - var(--orb) / .862) / 2)}
 @media(max-width:1023px){.sculpt{margin-left:calc(50% - var(--orb) / .862 / 2)}
@@ -866,3 +865,5 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .v2-hero__stage{position:relative;background:none}
 .v2-hero__stage::before{content:"";position:absolute;left:50%;top:50%;width:calc(var(--orb) * 1.04);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none;background-image:linear-gradient(rgba(0,201,222,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(0,201,222,.07) 1px,transparent 1px);background-size:26px 26px;-webkit-mask-image:radial-gradient(circle,#000 45%,transparent 70%);mask-image:radial-gradient(circle,#000 45%,transparent 70%)}
 .v2-hero__stage .v2-sphere{z-index:1}
+/* the two graphic sections use the same headline size as "What we build" (.hp-build h2) */
+.v2-hero .v2-hero__text h1,.hp-persp .hp-persp__top h2{font-size:clamp(32px,3.6vw,48px);line-height:1}
