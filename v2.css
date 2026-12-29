@@ -832,3 +832,17 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
  .ins-w__all{gap:0 24px}.ins-w__all a{display:inline-block;padding:10px 0}
 }
 @media(prefers-reduced-motion:no-preference){.ins-new__t{transition:color .15s}}
+/* reality sculpture */
+.hp-persp__top--sculpt{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.sculpt{position:relative;margin:0;width:100%;max-width:min(660px,max(420px,calc((100vh - 80px) / 1.04)));justify-self:center;aspect-ratio:1/1.04}
+.sculpt>img,.sculpt canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sculpt canvas{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.sculpt canvas.drag{cursor:grabbing}.sculpt canvas:focus-visible{outline:1px solid var(--ink-line)}
+.sculpt .sc-word{position:absolute;z-index:1;transform:translate(-50%,-50%);background:none;border:0;border-radius:6px;padding:6px 8px;cursor:pointer;white-space:nowrap;font:500 clamp(10px,1.2vw,12px)/1.3 var(--f-label);letter-spacing:.18em;text-transform:uppercase;text-shadow:0 0 6px var(--ink),0 0 12px var(--ink);transition:font-size .3s,letter-spacing .3s,text-shadow .3s}
+.sculpt .sc-word.on{font-size:clamp(13.5px,1.7vw,18px);letter-spacing:.21em;z-index:2;text-shadow:0 0 4px currentColor,0 0 12px currentColor,0 0 24px currentColor,0 0 10px var(--ink)}
+.sculpt .sc-word:focus-visible{outline:1px solid currentColor}
+.sculpt .sc-w0{color:var(--signal)}.sculpt .sc-w1{color:var(--txt-dim)}.sculpt .sc-w2{color:var(--bone)}
+.sculpt .sc-snd{position:absolute;right:0;bottom:0;z-index:1;background:none;border:1px solid var(--ink-line);border-radius:12px;color:var(--txt-dim);padding:8px 12px;cursor:pointer;font:500 11px/1.3 var(--f-label);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.sculpt .sc-snd[aria-pressed=true]{color:var(--bone);border-color:var(--signal)}
+.sculpt .sc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:900px){.hp-persp__top--sculpt{grid-template-columns:1fr}.sculpt{max-width:560px;margin-bottom:44px}.sculpt .sc-snd{left:50%;right:auto;transform:translateX(-50%);bottom:-40px}}
