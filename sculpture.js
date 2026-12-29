@@ -4,7 +4,7 @@ const cv=document.createElement('canvas'),g=cv.getContext&&cv.getContext('2d');
 if(!g||!window.Path2D||!window.PointerEvent||!window.ResizeObserver)return;
 cv.tabIndex=0;cv.setAttribute('aria-label','Rotatable sculpture of three intersecting circles around the BlueSe7en globe. Arrow keys rotate, zero resets.');
 root.innerHTML='';root.classList.add('is-live');root.appendChild(cv);
-root.insertAdjacentHTML('beforeend','<button type="button" class="sc-word sc-w0">Digital</button><button type="button" class="sc-word sc-w1">Physical</button><button type="button" class="sc-word sc-w2">Human</button><button type="button" class="sc-snd" aria-pressed="false">Turn sound on</button><p class="sc-sr" aria-live="polite"></p>');
+root.insertAdjacentHTML('beforeend','<button type="button" class="sc-word sc-w0">Digital</button><button type="button" class="sc-word sc-w1">Physical</button><button type="button" class="sc-word sc-w2">Human</button><button type="button" class="sc-snd" role="switch" aria-checked="false" aria-label="Sound" title="Sound"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5h3L10.5 4v12L6 12.5H3z"/><path class="on" d="M13 7.5a3.5 3.5 0 0 1 0 5M15.2 5.3a6.6 6.6 0 0 1 0 9.4"/><path class="off" d="M13.5 8l4 4M17.5 8l-4 4"/></svg><i aria-hidden="true"></i></button><p class="sc-sr" aria-live="polite"></p>');
 const TAU=Math.PI*2,still=matchMedia('(prefers-reduced-motion:reduce)').matches,mark=new Path2D('M56.8,104.2C47.1,94.5 43.0,89.7 43.0,88.1C43.0,86.9 48.0,76.0 54.0,63.9C60.0,51.9 65.0,41.6 65.0,41.0C65.0,40.4 58.8,40.0 48.3,40.0L31.7,40.0L17.8,26.3C2.8,11.4 1.4,8.8 6.5,5.4C8.6,4.0 12.2,3.9 33.7,4.2L58.5,4.5L63.9,7.5C71.8,11.8 75.9,17.6 78.6,27.8C78.8,28.5 79.5,29.2 80.2,29.4C80.9,29.6 83.4,30.3 85.8,31.0C97.6,34.6 106.2,50.2 102.9,62.2C101.6,67.0 78.7,113.5 76.3,116.2C73.2,119.7 70.9,118.3 56.8,104.2ZM93.0,56.7C93.0,51.4 89.3,45.3 84.3,42.3C81.2,40.5 79.3,40.0 78.4,40.6C77.0,41.6 55.0,84.7 55.0,86.6C55.0,87.2 58.7,91.2 63.2,95.5L71.3,103.4L82.2,81.6C88.9,68.0 93.0,58.7 93.0,56.7ZM68.0,28.3C68.0,25.6 62.5,18.9 58.6,17.1L54.3,14.9L38.4,15.2L22.6,15.5L28.9,22.2L35.3,29.0L51.6,29.0C60.6,29.0 68.0,28.7 68.0,28.3Z');
 const COL=['#00C9DE','#93A2AD','#F2F0E9'],NAME=['Digital','Physical','Human'],INK='#080B12';
 /* planes: digital = side wall, physical = floor, human = front wall */
@@ -75,7 +75,7 @@ async function startAudio(){ac=new(window.AudioContext||window.webkitAudioContex
 let bufs=[],srcs=[];
 function play(i){if(!bufs[i])return;if(srcs[i])srcs[i].stop();const src=srcs[i]=ac.createBufferSource();src.buffer=bufs[i];src.loop=true;src.loopStart=.25;src.loopEnd=10.25;src.connect(gains[i]);
  src.start(0,.25+(i===2?(performance.now()/1000)%1.25:0))}
-sbtn.onclick=()=>{sound=!sound;sbtn.textContent=sound?'Sound on':'Turn sound on';sbtn.setAttribute('aria-pressed',sound);
+sbtn.onclick=()=>{sound=!sound;sbtn.setAttribute('aria-checked',sound);
  if(sound&&!ac)startAudio();else if(ac&&sound)ac.resume();if(ac&&!sound)gains.forEach(n=>n.gain.setTargetAtTime(0,ac.currentTime,.1));else if(still)paint()};
 function mix(dt){const on=active();for(let i=0;i<3;i++){
   /* in within half a second, out a little quicker, without waiting for the drawing */
@@ -132,7 +132,8 @@ function draw(t){g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
  basis=PL.map(p=>({a:rot(p.a),b:rot(p.b)}));
  const R0=Math.min(W*.4,H*.37);g.strokeStyle='#93A2AD';g.lineWidth=.6;g.globalAlpha=.05;
  for(let n=-4;n<=4;n++){const d=n*R0/4;line(cx+d,cy-R0*1.15,cx+d,cy+R0*1.15);line(cx-R0*1.15,cy+d,cx+R0*1.15,cy+d)}
- g.globalAlpha=.22;g.setLineDash([3,7]);g.beginPath();g.arc(cx,cy,S,0,TAU);g.stroke();g.lineCap='round';g.setLineDash([.1,8]);g.lineWidth=1.3;g.beginPath();g.arc(cx,cy,S*1.12,0,TAU);g.stroke();g.setLineDash([]);
+ g.globalAlpha=.22;g.setLineDash([3,7]);g.beginPath();g.arc(cx,cy,S,0,TAU);g.stroke();g.setLineDash([]);g.globalAlpha=1;g.fillStyle='rgba(90,225,240,.85)';
+ const turn=still?0:t*.05,dr=2.5*Math.max(2.712*S,460)/1000;for(let n=0;n<92;n++){const an=n/92*TAU+turn;g.beginPath();g.arc(cx+S*1.12*Math.cos(an),cy+S*1.12*Math.sin(an),dr,0,TAU);g.fill()}
  const list=[];basis.forEach((B,i)=>{for(const sa of[-1,1])for(const sb of[-1,1])list.push({i,sa,sb,z:sa*B.a[2]+sb*B.b[2]})});
  list.sort((a,b)=>a.z-b.z).forEach(o=>quad(o.i,o.sa,o.sb,t));
  g.fillStyle='#F2F0E9';for(const ax of[[1,0,0],[0,1,0],[0,0,1]])for(const s of[-1,1]){const p=P(ax.map(v=>v*s));g.globalAlpha=.5+.45*p[2];dot(p[0],p[1],2.6+p[2])}
