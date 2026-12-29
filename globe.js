@@ -69,6 +69,7 @@
   V.forEach(function(q){var p=turn(q),front=p[2]>=0;
    g.fillStyle=front?'#eefcff':'rgba(150,230,245,.45)';g.beginPath();g.arc(p[0],p[1],(front?5.5:3.5)*k,0,TAU);g.fill();});
  }
+ window.BlueSphere={draw:sphereDraw};   /* sculpture.js draws the same globe at its centre */
 
  var calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches,
      IDLE=calm?0:TAU/70,DRIFT=[IDLE*.22,IDLE,0],

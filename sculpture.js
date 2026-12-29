@@ -2,7 +2,7 @@
 (()=>{const root=document.querySelector('[data-sculpture]');if(!root)return;
 const cv=document.createElement('canvas'),g=cv.getContext&&cv.getContext('2d');
 if(!g||!window.Path2D||!window.PointerEvent||!window.ResizeObserver)return;
-cv.tabIndex=0;cv.setAttribute('aria-label','Rotatable sculpture of three intersecting circles around the BlueSe7en globe. Arrow keys rotate, zero resets.');
+cv.tabIndex=0;cv.setAttribute('aria-label','Rotatable sculpture of three intersecting circles around a globe. Arrow keys rotate, zero resets.');
 root.innerHTML='';root.classList.add('is-live');root.appendChild(cv);
 root.insertAdjacentHTML('beforeend','<button type="button" class="sc-word sc-w0">Digital</button><button type="button" class="sc-word sc-w1">Physical</button><button type="button" class="sc-word sc-w2">Human</button><button type="button" class="sc-snd" role="switch" aria-checked="false" aria-label="Sound" title="Sound"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5h3L10.5 4v12L6 12.5H3z"/><path class="on" d="M13 7.5a3.5 3.5 0 0 1 0 5M15.2 5.3a6.6 6.6 0 0 1 0 9.4"/><path class="off" d="M13.5 8l4 4M17.5 8l-4 4"/></svg><i aria-hidden="true"></i></button><p class="sc-sr" aria-live="polite"></p>');
 const TAU=Math.PI*2,still=matchMedia('(prefers-reduced-motion:reduce)').matches,mark=new Path2D('M56.8,104.2C47.1,94.5 43.0,89.7 43.0,88.1C43.0,86.9 48.0,76.0 54.0,63.9C60.0,51.9 65.0,41.6 65.0,41.0C65.0,40.4 58.8,40.0 48.3,40.0L31.7,40.0L17.8,26.3C2.8,11.4 1.4,8.8 6.5,5.4C8.6,4.0 12.2,3.9 33.7,4.2L58.5,4.5L63.9,7.5C71.8,11.8 75.9,17.6 78.6,27.8C78.8,28.5 79.5,29.2 80.2,29.4C80.9,29.6 83.4,30.3 85.8,31.0C97.6,34.6 106.2,50.2 102.9,62.2C101.6,67.0 78.7,113.5 76.3,116.2C73.2,119.7 70.9,118.3 56.8,104.2ZM93.0,56.7C93.0,51.4 89.3,45.3 84.3,42.3C81.2,40.5 79.3,40.0 78.4,40.6C77.0,41.6 55.0,84.7 55.0,86.6C55.0,87.2 58.7,91.2 63.2,95.5L71.3,103.4L82.2,81.6C88.9,68.0 93.0,58.7 93.0,56.7ZM68.0,28.3C68.0,25.6 62.5,18.9 58.6,17.1L54.3,14.9L38.4,15.2L22.6,15.5L28.9,22.2L35.3,29.0L51.6,29.0C60.6,29.0 68.0,28.7 68.0,28.3Z');
@@ -95,28 +95,11 @@ function quad(i,sa,sb,t){const D=fade(i);const B=basis[i],col=COL[i],a0=Math.ata
  g.globalAlpha=(.3)*D;g.lineWidth=1.4;g.lineCap='round';g.setLineDash([.1,9]);g.beginPath();for(let n=0;n<=30;n++){const an=lo+n/30*Math.PI/2,p=pt(an);const x=cx+(p[0]-cx)*.94,y=cy+(p[1]-cy)*.94;n?g.lineTo(x,y):g.moveTo(x,y)}g.stroke();g.setLineDash([]);
  const o=(still?.9:t*.16)*(i===1?-1:1)+i*2.1;let d=((o-lo)%TAU+TAU)%TAU;if(d<Math.PI/2){const p=pt(o);g.globalAlpha=(1)*D;g.fillStyle=col;dot(p[0],p[1],4)}}
 /* the logo is sampled into outlines once, then wrapped onto the sphere */
-const STAMP=(()=>{const d='M56.8,104.2C47.1,94.5 43.0,89.7 43.0,88.1C43.0,86.9 48.0,76.0 54.0,63.9C60.0,51.9 65.0,41.6 65.0,41.0C65.0,40.4 58.8,40.0 48.3,40.0L31.7,40.0L17.8,26.3C2.8,11.4 1.4,8.8 6.5,5.4C8.6,4.0 12.2,3.9 33.7,4.2L58.5,4.5L63.9,7.5C71.8,11.8 75.9,17.6 78.6,27.8C78.8,28.5 79.5,29.2 80.2,29.4C80.9,29.6 83.4,30.3 85.8,31.0C97.6,34.6 106.2,50.2 102.9,62.2C101.6,67.0 78.7,113.5 76.3,116.2C73.2,119.7 70.9,118.3 56.8,104.2ZM93.0,56.7C93.0,51.4 89.3,45.3 84.3,42.3C81.2,40.5 79.3,40.0 78.4,40.6C77.0,41.6 55.0,84.7 55.0,86.6C55.0,87.2 58.7,91.2 63.2,95.5L71.3,103.4L82.2,81.6C88.9,68.0 93.0,58.7 93.0,56.7ZM68.0,28.3C68.0,25.6 62.5,18.9 58.6,17.1L54.3,14.9L38.4,15.2L22.6,15.5L28.9,22.2L35.3,29.0L51.6,29.0C60.6,29.0 68.0,28.7 68.0,28.3Z',subs=d.match(/[Mm][^Mm]*/g),NS='http://www.w3.org/2000/svg';
- return subs.map(sub=>{const el=document.createElementNS(NS,'path');el.setAttribute('d',sub);const L=el.getTotalLength(),n=Math.max(60,Math.ceil(L*2)),out=[];
-  for(let i=0;i<n;i++){const p=el.getPointAtLength(L*i/n);out.push([(p.x-53.800000000000004)/115.8,(61.800000000000004-p.y)/115.8])}return out})})();
-function globe(t){const G=.27*S,w=t*.34,spin=still?0:w-.38*Math.sin(2*w),cs=Math.cos(spin),sn=Math.sin(spin);
- /* poles sit on the upright line where the digital and human planes meet; it only spins about that line */
- const at=v=>rot([v[0]*cs+v[2]*sn,v[1],-v[0]*sn+v[2]*cs]);
- const xy=r=>[cx+G*r[0],cy-G*r[1]];
- g.globalAlpha=1;g.fillStyle=INK;g.beginPath();g.arc(cx,cy,G,0,TAU);g.fill();
- g.strokeStyle=COL[0];g.lineWidth=.8;
- const sp=(la,lo)=>at([Math.cos(la)*Math.sin(lo),Math.sin(la),Math.cos(la)*Math.cos(lo)]);
- const curve=f=>{let p=f(0);for(let n=1;n<=48;n++){const c=f(n/48);g.globalAlpha=p[2]+c[2]>0?.45:.1;line(...xy(p),...xy(c));p=c}};
- for(let m=0;m<6;m++)curve(u=>sp((u-.5)*TAU,m*Math.PI/6));for(const la of[-60,-30,0,30,60])curve(u=>sp(la*Math.PI/180,u*TAU));
- /* two stamps on opposite sides, so one is usually in view */
- const lat=.3,size=1.1;
- for(const lon of[-Math.PI/4,Math.PI*3/4]){
-  const n=[Math.cos(lat)*Math.sin(lon),Math.sin(lat),Math.cos(lat)*Math.cos(lon)],rt=[Math.cos(lon),0,-Math.sin(lon)],up=[-Math.sin(lat)*Math.sin(lon),Math.cos(lat),-Math.sin(lat)*Math.cos(lon)];
-  const facing=at(n)[2];if(facing<-.2)continue;
-  g.beginPath();
-  for(const poly of STAMP){poly.forEach(([a,b],i)=>{const v=[0,1,2].map(j=>n[j]+size*(a*rt[j]+b*up[j])),l=Math.hypot(...v),r=at(v.map(c=>c/l));
-    let x=r[0],y=r[1];if(r[2]<0){const h=Math.hypot(x,y)||1;x/=h;y/=h}const X=cx+G*x,Y=cy-G*y;i?g.lineTo(X,Y):g.moveTo(X,Y)});g.closePath()}
-  g.globalAlpha=Math.max(0,Math.min(1,(facing+.2)*1.8));g.lineJoin='round';g.strokeStyle=INK;g.lineWidth=G*.07;g.stroke();g.fillStyle=COL[0];g.fill('evenodd')}
- g.strokeStyle=COL[0];g.globalAlpha=1;g.lineWidth=1.4;g.beginPath();g.arc(cx,cy,G,0,TAU);g.stroke()}
+function globe(t){const G=.3*S,w=t*.2,sn=Math.sin(still?0:w),cs=Math.cos(still?0:w);
+ const c=[[cs,0,-sn],[0,1,0],[sn,0,cs]].map(rot),m=[c[0][0],c[1][0],c[2][0],c[0][1],c[1][1],c[2][1],c[0][2],c[1][2],c[2][2]];
+ g.globalAlpha=.86;g.fillStyle=INK;g.beginPath();g.arc(cx,cy,G,0,TAU);g.fill();g.globalAlpha=1;
+ if(!window.BlueSphere)return;
+ const z=G/364;g.save();g.translate(cx-499*z,cy-500*z);g.scale(z,z);window.BlueSphere.draw(g,m,.42/z);g.restore()}
 const WORD=[...root.querySelectorAll('.sc-word')],ANCHOR=[160,135,20].map(d=>d*Math.PI/180),focus=()=>Math.max(...k);
 const fade=i=>1-.72*Math.max(0,focus()-k[i]);
 function words(){const at=basis.map((B,i)=>{const c=Math.cos(ANCHOR[i]),n=Math.sin(ANCHOR[i]),x=B.a[0]*c+B.b[0]*n,y=B.a[1]*c+B.b[1]*n,z=B.a[2]*c+B.b[2]*n,l=Math.hypot(x,y)||1;
@@ -132,8 +115,7 @@ function draw(t){g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
  basis=PL.map(p=>({a:rot(p.a),b:rot(p.b)}));
  const R0=Math.min(W*.4,H*.37);g.strokeStyle='#93A2AD';g.lineWidth=.6;g.globalAlpha=.05;
  for(let n=-4;n<=4;n++){const d=n*R0/4;line(cx+d,cy-R0*1.15,cx+d,cy+R0*1.15);line(cx-R0*1.15,cy+d,cx+R0*1.15,cy+d)}
- g.globalAlpha=.22;g.setLineDash([3,7]);g.beginPath();g.arc(cx,cy,S,0,TAU);g.stroke();g.setLineDash([]);g.globalAlpha=1;g.fillStyle='rgba(90,225,240,.85)';
- const turn=still?0:t*.05,dr=2.5*Math.max(2.712*S,460)/1000;for(let n=0;n<92;n++){const an=n/92*TAU+turn;g.beginPath();g.arc(cx+S*1.12*Math.cos(an),cy+S*1.12*Math.sin(an),dr,0,TAU);g.fill()}
+ 
  const list=[];basis.forEach((B,i)=>{for(const sa of[-1,1])for(const sb of[-1,1])list.push({i,sa,sb,z:sa*B.a[2]+sb*B.b[2]})});
  list.sort((a,b)=>a.z-b.z).forEach(o=>quad(o.i,o.sa,o.sb,t));
  g.fillStyle='#F2F0E9';for(const ax of[[1,0,0],[0,1,0],[0,0,1]])for(const s of[-1,1]){const p=P(ax.map(v=>v*s));g.globalAlpha=.5+.45*p[2];dot(p[0],p[1],2.6+p[2])}
