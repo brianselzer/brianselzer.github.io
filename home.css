@@ -452,3 +452,7 @@ html.review .c-cases--pair[data-held]{display:grid}
 .c-cases--pair .c-case--compact .c-case__meta{flex:1;display:flex;flex-direction:column}
 .c-cases--pair .c-case--compact .c-case__meta .c-story{margin-top:auto}
 @media(max-width:767px){.c-cases--pair{align-items:start}}
+/* Softer button corners, site-wide */
+.btn,.nav__cta,.c-hero__sub-form div{border-radius:12px}
+.c-hero__sub-form input{border-radius:11px 0 0 11px}
+.c-hero__sub-form button{border-radius:0 11px 11px 0}
