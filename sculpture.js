@@ -86,20 +86,20 @@ document.addEventListener('visibilitychange',()=>{if(!ac)return;document.hidden?
 function quad(i,sa,sb,t){const D=fade(i);const B=basis[i],col=COL[i],a0=Math.atan2(0,sa),mid=Math.atan2(sb,sa),lo=mid-Math.PI/4,
  pt=an=>[cx+S*(B.a[0]*Math.cos(an)+B.b[0]*Math.sin(an)),cy-S*(B.a[1]*Math.cos(an)+B.b[1]*Math.sin(an))];
  const sector=()=>{g.beginPath();g.moveTo(cx,cy);for(let n=0;n<=24;n++)g.lineTo(...pt(lo+n/24*Math.PI/2));g.closePath()};
- sector();g.globalAlpha=(.055+.05*k[i])*D;g.fillStyle=col;g.fill();
+ sector();g.globalAlpha=(.07+.045*k[i])*D;g.fillStyle=col;g.fill();
  if(k[i]>.01){g.save();sector();g.clip();g.transform(S*B.a[0]/200,-S*B.a[1]/200,S*B.b[0]/200,-S*B.b[1]/200,cx,cy);FX[i](t,k[i],grow[i]);g.restore()}
- g.strokeStyle=col;g.globalAlpha=(.16)*D;g.lineWidth=.8;line(cx,cy,...pt(lo));line(cx,cy,...pt(lo+Math.PI/2));
+ g.strokeStyle=col;g.globalAlpha=(.22)*D;g.lineWidth=.8;line(cx,cy,...pt(lo));line(cx,cy,...pt(lo+Math.PI/2));
  /* rim: nearer segments are heavier */
  g.lineCap='butt';for(let n=0;n<24;n++){const an=lo+n/24*Math.PI/2,z=B.a[2]*Math.cos(an)+B.b[2]*Math.sin(an),A=pt(an),C=pt(an+Math.PI/48);
-  g.globalAlpha=(.55+.4*z)*D;g.lineWidth=(1.8+.9*z)*(1+.5*k[i]);g.strokeStyle=col;line(A[0],A[1],C[0],C[1])}
+  g.globalAlpha=(.82+.18*z)*D;g.lineWidth=(2.3+.9*z)*(1+.5*k[i]);g.strokeStyle=col;line(A[0],A[1],C[0],C[1])}
  g.globalAlpha=(.3)*D;g.lineWidth=1.4;g.lineCap='round';g.setLineDash([.1,9]);g.beginPath();for(let n=0;n<=30;n++){const an=lo+n/30*Math.PI/2,p=pt(an);const x=cx+(p[0]-cx)*.94,y=cy+(p[1]-cy)*.94;n?g.lineTo(x,y):g.moveTo(x,y)}g.stroke();g.setLineDash([]);
  const o=(still?.9:t*.16)*(i===1?-1:1)+i*2.1;let d=((o-lo)%TAU+TAU)%TAU;if(d<Math.PI/2){const p=pt(o);g.globalAlpha=(1)*D;g.fillStyle=col;dot(p[0],p[1],4)}}
-/* the logo is sampled into outlines once, then wrapped onto the sphere */
+/* the hero globe at the centre */
 function globe(t){const G=.3*S,w=t*.2,sn=Math.sin(still?0:w),cs=Math.cos(still?0:w);
  const c=[[cs,0,-sn],[0,1,0],[sn,0,cs]].map(rot),m=[c[0][0],c[1][0],c[2][0],c[0][1],c[1][1],c[2][1],c[0][2],c[1][2],c[2][2]];
- g.globalAlpha=.86;g.fillStyle=INK;g.beginPath();g.arc(cx,cy,G,0,TAU);g.fill();g.globalAlpha=1;
+ g.globalAlpha=.86;g.fillStyle=INK;g.beginPath();g.arc(cx,cy,G,0,TAU);g.fill();g.globalAlpha=.68;
  if(!window.BlueSphere)return;
- const z=G/364;g.save();g.translate(cx-499*z,cy-500*z);g.scale(z,z);window.BlueSphere.draw(g,m,.42/z);g.restore()}
+ const z=G/364;g.save();g.translate(cx-499*z,cy-500*z);g.scale(z,z);window.BlueSphere.draw(g,m,.36/z);g.restore();g.globalAlpha=1}
 const WORD=[...root.querySelectorAll('.sc-word')],ANCHOR=[160,135,20].map(d=>d*Math.PI/180),focus=()=>Math.max(...k);
 const fade=i=>1-.72*Math.max(0,focus()-k[i]);
 function words(){const at=basis.map((B,i)=>{const c=Math.cos(ANCHOR[i]),n=Math.sin(ANCHOR[i]),x=B.a[0]*c+B.b[0]*n,y=B.a[1]*c+B.b[1]*n,z=B.a[2]*c+B.b[2]*n,l=Math.hypot(x,y)||1;
