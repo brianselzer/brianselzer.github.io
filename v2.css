@@ -925,3 +925,13 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .hp-build__grid li,.hp-build__grid a{height:100%}
 .hp-build__grid .hp-build__go{margin-top:auto;padding-top:6px}
 .st-hero__art canvas{display:block;width:100%;height:auto;aspect-ratio:520/400}
+
+/* Strategy "Where I help" and Studio "From idea to experience": rows flip to warm white on rollover, like the live capability cards. */
+.st-band .st-ways li{margin:0 -16px;padding-left:16px;padding-right:16px;max-width:calc(38em + 32px);transition:background-color .2s ease,color .2s ease,box-shadow .2s ease}
+@media(hover:hover){
+.st-band .st-ways li:hover{background:var(--bone);color:var(--txt-mid);box-shadow:inset 0 3px 0 var(--signal)}
+.st-band .st-ways li:hover b{color:var(--ink)}
+.st-band .st-ways li:hover a{color:var(--signal-ink)}
+}
+.st-band .st-ways li b{transition:color .2s ease}
+@media(prefers-reduced-motion:reduce){.st-band .st-ways li,.st-band .st-ways li b{transition:none}}
