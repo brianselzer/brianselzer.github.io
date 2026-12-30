@@ -881,3 +881,15 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .hp-persp .door .hp-what__name{font-size:32px}
 .hp-persp .door .hp-what__desc{margin-top:12px}
 .hp-persp .door .hp-what__go{justify-self:start;margin-top:14px}}
+
+.sculpt .sc-play{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:1;display:flex;align-items:center;justify-content:center;gap:8px;min-width:44px;height:40px;padding:0 14px;background:none;border:1px solid rgba(0,201,222,.45);border-radius:20px;color:var(--signal);font:inherit;font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer;animation:sc-breathe 3s ease-in-out infinite}
+.sc-play svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.sc-play span{overflow:hidden;max-width:80px;transition:max-width .5s,opacity .3s,margin .5s}
+.sc-play .on,.sc-play[aria-pressed=true] .off{display:none}.sc-play[aria-pressed=true] .on{display:inline}
+.sc-play.used{animation:none;gap:0;padding:0;width:40px;border-color:transparent;opacity:.75}
+.sc-play.used span{max-width:0;opacity:0}
+.sc-play.used[aria-pressed=false]{color:var(--txt-dim)}
+.sculpt .sc-play:hover,.sculpt .sc-play:focus-visible{opacity:1;border-color:var(--signal);animation:none}
+@keyframes sc-breathe{0%,100%{box-shadow:0 0 0 0 rgba(0,201,222,0);opacity:.75}50%{box-shadow:0 0 18px -2px rgba(0,201,222,.55);opacity:1}}
+@media(prefers-reduced-motion:reduce){.sc-play{animation:none}.sc-play span{transition:none}}
+@media(max-width:700px){.sculpt .sc-play{bottom:2px}}
