@@ -924,3 +924,4 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .hp-work .v2-wk__foot{margin-top:36px}
 .hp-build__grid li,.hp-build__grid a{height:100%}
 .hp-build__grid .hp-build__go{margin-top:auto;padding-top:6px}
+.st-hero__art canvas{display:block;width:100%;height:auto;aspect-ratio:520/400}
