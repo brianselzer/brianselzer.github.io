@@ -36,5 +36,5 @@ items.forEach(it=>ro.observe(it.cv));
 if(still)return;
 let seen=false;const vis=new Set();
 const io=new IntersectionObserver(es=>{es.forEach(e=>vis[e.isIntersecting?'add':'delete'](e.target));seen=vis.size>0});arts.forEach(a=>io.observe(a));
-(function step(ms){if(seen){last=ms/1000;items.forEach(it=>paint(it,last))}requestAnimationFrame(step)})(0);
+(function step(ms){if(seen){last=ms/800;items.forEach(it=>paint(it,last))}requestAnimationFrame(step)})(0);
 })();
