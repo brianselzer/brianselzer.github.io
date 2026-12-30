@@ -881,8 +881,8 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .hp-persp .door .hp-what__name{font-size:32px}
 .hp-persp .door .hp-what__desc{margin-top:12px}
 .hp-persp .door .hp-what__go{justify-self:start;margin-top:14px}}
-.sculpt .sc-snd{position:absolute;right:calc((var(--orb) / .862 - var(--orb)) / 2);bottom:4px;z-index:1;display:flex;align-items:center;gap:8px;background:none;border:0;border-radius:12px;padding:10px 6px;cursor:pointer;color:var(--txt-dim);opacity:.75;transition:opacity .2s,color .2s}
-.sculpt .sc-snd{font-family:inherit}.sc-snd span{font-size:13px;font-weight:500;line-height:1}
+.sculpt .sc-snd{position:absolute;right:calc((var(--orb) / .862 - var(--orb)) / 2);bottom:11%;z-index:1;display:flex;align-items:center;gap:8px;background:none;border:0;border-radius:12px;padding:10px 6px;cursor:pointer;color:var(--txt-dim);opacity:.75;transition:opacity .2s,color .2s}
+.sculpt .sc-snd{font-family:inherit}
 .sculpt .sc-snd:hover,.sculpt .sc-snd:focus-visible,.sculpt .sc-snd[aria-checked=true]{opacity:1}
 .sculpt .sc-snd:focus-visible{outline:1px solid var(--signal)}
 .sc-snd i{position:relative;width:28px;height:16px;border-radius:9px;border:1px solid var(--ink-line);background:var(--ink-2);transition:background .25s,border-color .25s}
@@ -891,3 +891,5 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .sc-snd[aria-checked=true] i{border-color:var(--signal);background:rgba(0,201,222,.16)}
 .sc-snd[aria-checked=true] i::after{transform:translateX(12px);background:var(--signal)}
 @media(prefers-reduced-motion:reduce){.sc-snd i,.sc-snd i::after{transition:none}}
+.sc-snd svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.sc-snd .on,.sc-snd[aria-checked=true] .off{display:none}.sc-snd[aria-checked=true] .on{display:inline}
