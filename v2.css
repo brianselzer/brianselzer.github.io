@@ -867,3 +867,14 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 .v2-hero__stage .v2-sphere{z-index:1}
 /* the two graphic sections use the same headline size as "What we build" (.hp-build h2) */
 .v2-hero .v2-hero__text h1,.hp-persp .hp-persp__top h2{font-size:clamp(32px,3.6vw,48px);line-height:1}
+
+.fork{display:block;width:100%;height:70px;margin-top:8px}.fork path{fill:none;stroke:#00C9DE;stroke-width:1.5;vector-effect:non-scaling-stroke}.fork path.b{stroke:#F2F0E9}
+.hp-persp .hp-what__grid{gap:clamp(20px,2.4vw,32px)}
+.hp-persp .hp-what__item.door{--a:#00C9DE;padding:0 28px 28px;gap:14px;border:1px solid rgba(0,201,222,.38);border-radius:20px;background:linear-gradient(180deg,#0D131C,#090D14);overflow:hidden}
+.hp-persp .hp-what__item.door--studio{--a:#F2F0E9;border-color:rgba(242,240,233,.3)}
+.door__art{display:block;margin:0 -28px 6px;border-bottom:1px solid var(--ink-line)}.door__art svg{display:block;width:100%;height:190px}
+.door .hp-what__go{align-self:flex-start;margin-top:auto;padding:12px 20px;border:1px solid var(--a);border-radius:12px;color:var(--a)}
+.hp-persp .hp-what__item.door:hover,.hp-persp .hp-what__item.door:focus-visible{border-color:var(--a);box-shadow:0 0 28px -8px var(--a)}
+.door:hover .hp-what__name,.door:focus-visible .hp-what__name{color:var(--a)}
+.door:hover .hp-what__go{background:var(--a);color:#080B12}
+@media(max-width:700px){.fork{display:none}.hp-persp .hp-what__item.door{display:flex;align-items:stretch;padding:0 20px 22px;margin-bottom:4px}.door__art{margin:0 -20px}.door__art svg{height:130px}.door .hp-what__go{align-self:flex-start;order:4;margin:0;padding:11px 18px}}
