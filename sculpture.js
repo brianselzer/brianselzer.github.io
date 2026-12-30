@@ -4,7 +4,7 @@ const cv=document.createElement('canvas'),g=cv.getContext&&cv.getContext('2d');
 if(!g||!window.Path2D||!window.PointerEvent||!window.ResizeObserver)return;
 cv.tabIndex=0;cv.setAttribute('aria-label','Rotatable sculpture of three intersecting circles around a globe. Arrow keys rotate, zero resets.');
 root.innerHTML='';root.classList.add('is-live');root.appendChild(cv);
-root.insertAdjacentHTML('beforeend','<button type="button" class="sc-word sc-w0">Digital</button><button type="button" class="sc-word sc-w1">Physical</button><button type="button" class="sc-word sc-w2">Human</button><button type="button" class="sc-play" aria-pressed="false" aria-label="Play me: turn sound on"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5h3L10.5 4v12L6 12.5H3z"/><path class="on" d="M13 7.5a3.5 3.5 0 0 1 0 5M15.2 5.3a6.6 6.6 0 0 1 0 9.4"/><path class="off" d="M13.5 8l4 4M17.5 8l-4 4"/></svg><span>Play me</span></button><p class="sc-sr" aria-live="polite"></p>');
+root.insertAdjacentHTML('beforeend','<button type="button" class="sc-word sc-w0">Digital</button><button type="button" class="sc-word sc-w1">Physical</button><button type="button" class="sc-word sc-w2">Human</button><button type="button" class="sc-snd" role="switch" aria-checked="false" aria-label="Play sound" title="Sound"><span aria-hidden="true">Play</span><i aria-hidden="true"></i></button><p class="sc-sr" aria-live="polite"></p>');
 const TAU=Math.PI*2,still=matchMedia('(prefers-reduced-motion:reduce)').matches,mark=new Path2D('M56.8,104.2C47.1,94.5 43.0,89.7 43.0,88.1C43.0,86.9 48.0,76.0 54.0,63.9C60.0,51.9 65.0,41.6 65.0,41.0C65.0,40.4 58.8,40.0 48.3,40.0L31.7,40.0L17.8,26.3C2.8,11.4 1.4,8.8 6.5,5.4C8.6,4.0 12.2,3.9 33.7,4.2L58.5,4.5L63.9,7.5C71.8,11.8 75.9,17.6 78.6,27.8C78.8,28.5 79.5,29.2 80.2,29.4C80.9,29.6 83.4,30.3 85.8,31.0C97.6,34.6 106.2,50.2 102.9,62.2C101.6,67.0 78.7,113.5 76.3,116.2C73.2,119.7 70.9,118.3 56.8,104.2ZM93.0,56.7C93.0,51.4 89.3,45.3 84.3,42.3C81.2,40.5 79.3,40.0 78.4,40.6C77.0,41.6 55.0,84.7 55.0,86.6C55.0,87.2 58.7,91.2 63.2,95.5L71.3,103.4L82.2,81.6C88.9,68.0 93.0,58.7 93.0,56.7ZM68.0,28.3C68.0,25.6 62.5,18.9 58.6,17.1L54.3,14.9L38.4,15.2L22.6,15.5L28.9,22.2L35.3,29.0L51.6,29.0C60.6,29.0 68.0,28.7 68.0,28.3Z');
 const COL=['#00C9DE','#93A2AD','#F2F0E9'],NAME=['Digital','Physical','Human'],INK='#080B12';
 /* planes: digital = side wall, physical = floor, human = front wall */
@@ -65,7 +65,7 @@ function human(t,a,p){const T=1.25,ph=still?.6:(t%T)/T,b=thump(ph),d=ease(p*1.5)
   limb([[s*17,40],[s*17,96]],23);limb([[s*17,96],[s*16,142]],14);limb([[s*16,146],[s*30,148]],9)}
  g.restore()}
 const FX=[digital,physical,human];
-/* ---------- sound: off until Play me, then only while the pointer is on the sculpture ---------- */
+/* ---------- sound: off until switched on, then only while the pointer is on the sculpture ---------- */
 const SND=['digital-reality','physical-reality','human-experience'].map(n=>'/audio/'+n+'.mp3'),env=[0,0,0];let ac=null,gains=[],loading=null,touch=false,sound=false,demo=-1,timers=[];
 /* browsers keep audio locked until a first click, tap or key press */
 function unlock(){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;
@@ -76,8 +76,8 @@ document.addEventListener('pointerdown',e=>{touch=e.pointerType!=='mouse';if(tou
 /* the wake-up: each circle lights and sounds in turn */
 function stopDemo(){timers.forEach(clearTimeout);timers=[];if(demo>=0){demo=-1;if(still)paint()}}
 function wakeUp(){stopDemo();[0,1,2,-1].forEach((i,n)=>timers.push(setTimeout(()=>{demo=i;if(still)paint()},n*1100)))}
-const pb=root.querySelector('.sc-play');let woken=false;
-pb.addEventListener('click',()=>{sound=!sound;pb.setAttribute('aria-pressed',sound);pb.setAttribute('aria-label',sound?'Sound on: turn sound off':'Sound off: turn sound on');pb.classList.add('used');
+const pb=root.querySelector('.sc-snd');let woken=false;
+pb.addEventListener('click',()=>{sound=!sound;pb.setAttribute('aria-checked',sound);
  if(!sound){stopDemo();if(ac)gains.forEach(n=>n.gain.setTargetAtTime(0,ac.currentTime,.1));return}
  unlock();if(!ac)return;load().then(()=>{if(sound&&!woken){woken=true;wakeUp()}})});
 /* a finger can't hover, so a tap holds the sound until the next tap */
