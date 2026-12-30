@@ -1,4 +1,4 @@
-/* Home doorways. Strategy: scan the field, then commit to one. Studio: a block opens around the 7, then closes. */
+/* Home icons. Strategy: scan, merge into the 7, pick. Studio: a block opens around the 7. Lab: a turning helix. */
 (()=>{
 const arts=[...document.querySelectorAll('.door__art')];
 if(arts.length!==2||!window.Path2D||!window.ResizeObserver||!window.IntersectionObserver)return;
@@ -29,7 +29,13 @@ function cube(c,m,al){const a=15,X=c.x*m,Y=c.y*m,Z=c.z*m;g.strokeStyle=c.z>0?C:I
  face([[X-a,Y+a,Z+a],[X+a,Y+a,Z+a],[X+a,Y+a,Z-a],[X-a,Y+a,Z-a]],'#0B1118',al)}
 function studio(t){const o=still?1:ease(.65-.9*Math.cos(TAU*(t%6)/6)),m=17+13*o;
  cubes.forEach(c=>{if(c.d<3)cube(c,m,1)});seven(o);if(o<1)cube(cubes[7],m,1-o)}
-const items=arts.map((art,i)=>{const cv=document.createElement('canvas');art.replaceChildren(cv);return{cv,ctx:cv.getContext('2d'),draw:i?studio:strategy,w:0}});
+/* The Lab: a slowly turning double helix, one strand digital (cyan), one human (bone) */
+function helix(t){const ph=still?.6:t*.8+.6;
+ for(let i=0;i<9;i++){const a=ph+i*.62,y=22+i*19.5,x=62*Math.sin(a),z=Math.cos(a);
+  line([100+x,y],[100-x,y],I,.45,1.5);
+  [[100+x,z,C],[100-x,-z,I]].sort((p,q)=>p[1]-q[1]).forEach(([px,d,col])=>circle([px,y],7.5+3*d,col,null,.72+.28*d))}}
+const lab=document.querySelector('.lab-mini__art');if(lab)arts.push(lab);
+const items=arts.map((art,i)=>{const cv=document.createElement('canvas');art.replaceChildren(cv);return{cv,ctx:cv.getContext('2d'),draw:[strategy,studio,helix][i],w:0}});
 let last=0;
 function paint(it,t){if(!it.w)return;g=it.ctx;const k=it.cv.width/182;g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,it.cv.width,it.cv.height);g.setTransform(k,0,0,k,-9*k,-9*k);it.draw(t)}
 const ro=new ResizeObserver(es=>es.forEach(e=>{const it=items.find(x=>x.cv===e.target),d=Math.min(devicePixelRatio||1,2);it.w=e.contentRect.width;it.cv.width=it.cv.height=Math.round(it.w*d);paint(it,last)}));
