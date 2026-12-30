@@ -14,8 +14,8 @@ function seven(al=1,z=1){g.save();g.translate(100,100);g.scale(z,z);g.translate(
 function strategy(t){const u=still?.9:(t%7.5)/7.5,back=ease((u-.93)/.07),gather=ease((u-.42)/.16)*(1-back),scan=1-gather,form=ease((u-.54)/.11)*(1-back),pick=ease((u-.66)/.12)*(1-back),tip=P(-Math.PI/6,82);
  circle([100,100],82,null,I,.35,.35,1);
  for(const n of[0,4,6,8,10])line([100,100],P(-Math.PI/2+n*TAU/12,82),I,.22*(1-scan),1);
- const hubs=[0,1,2].map(k=>-Math.PI/2+.35+TAU*(k/3+u)),hp=hubs.map(a=>P(a,58*scan)),lit=[];
- for(let n=0;n<12;n++){const a=-Math.PI/2+n*TAU/12,p=P(a,82);let m=0;hubs.forEach((h,k)=>{const v=Math.max(0,1-Math.abs(Math.atan2(Math.sin(a-h),Math.cos(a-h)))/1.15)*scan;m=Math.max(m,v);if(v>0)line(hp[k],p,I,v*.9,1.4)});lit.push([p,m])}
+ const hubs=[0,1,2].map(k=>-Math.PI/2+.35+TAU*(k/3+u)),hp=hubs.map(a=>P(a,44*scan)),lit=[];
+ for(let n=0;n<12;n++){const a=-Math.PI/2+n*TAU/12,p=P(a,82);let m=0;hubs.forEach((h,k)=>{const v=Math.max(0,1-Math.abs(Math.atan2(Math.sin(a-h),Math.cos(a-h)))/1.15)*scan;m=Math.max(m,v);if(v>0)line(hp[k],p,I,Math.min(1,v*1.7),1.8)});lit.push([p,m])}
  if(pick>0)line([100,100],[100+(tip[0]-100)*pick,100+(tip[1]-100)*pick],C,1,2.5);
  lit.forEach(([p,m],n)=>{circle(p,7,K,I);if(m>0)circle(p,1+3*m,I,null,m);if(n===2){const w=ease((pick-.8)/.2);if(w>0)circle(p,7,C,C,w)}});
  const ping=ease((u-.76)/.15);if(ping>0&&ping<1)circle(tip,7+13*ping,null,C,1,1-ping);
