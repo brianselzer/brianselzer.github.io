@@ -893,3 +893,9 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 @media(prefers-reduced-motion:reduce){.sc-snd i,.sc-snd i::after{transition:none}}
 .sc-snd svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .sc-snd .on,.sc-snd[aria-checked=true] .off{display:none}.sc-snd[aria-checked=true] .on{display:inline}
+.v2-hero__practice{display:block;color:var(--signal);font-weight:600;margin-bottom:4px}
+.hp-work .v2-wk h3{font-size:clamp(24px,2.2vw,30px);margin:0 0 6px;text-wrap:balance}
+.hp-work .v2-wk .v2-wk__tag{color:var(--signal-ink);font-weight:600;font-size:17px;line-height:1.35;margin:0 0 10px;text-wrap:balance}
+.hp-work .btn--line:hover,.hp-work .btn--line:focus-visible{background:var(--signal);border-color:var(--signal);color:var(--ink)}
+.hp-work .btn--line:active{transform:translateY(1px)}
+.hp-work .v2-wk .v2-wk__award{margin-top:8px;font-size:14px}
