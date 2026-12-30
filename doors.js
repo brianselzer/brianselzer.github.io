@@ -9,17 +9,18 @@ let g;
 const line=(a,b,col,al,w)=>{g.globalAlpha=al;g.strokeStyle=col;g.lineWidth=w;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke()};
 const circle=(p,r,fill,stroke,al=1,sa=al,w=1.5)=>{g.beginPath();g.arc(p[0],p[1],r,0,TAU);if(fill){g.globalAlpha=al;g.fillStyle=fill;g.fill()}if(stroke){g.globalAlpha=sa;g.strokeStyle=stroke;g.lineWidth=w;g.stroke()}};
 const P=(a,r)=>[100+Math.cos(a)*r,100+Math.sin(a)*r];
-function seven(al=1){circle([100,100],36,K,I,al,.25*al,1);const s=48/115;g.save();g.globalAlpha=al;g.translate(100-52*s,100-61*s);g.scale(s,s);g.fillStyle=C;g.fill(SEVEN,'evenodd');g.restore()}
-function strategy(t){const u=still?.9:(t%7)/7,back=ease((u-.95)/.05),gather=ease((u-.45)/.15),scan=(1-gather)*(1-back)+back,pick=ease((u-.58)/.14)*(1-back),tip=P(-Math.PI/6,82);
+function seven(al=1,z=1){g.save();g.translate(100,100);g.scale(z,z);g.translate(-100,-100);circle([100,100],36,K,I,al,.25*al,1);const s=48/115;g.save();g.globalAlpha=al;g.translate(100-52*s,100-61*s);g.scale(s,s);g.fillStyle=C;g.fill(SEVEN,'evenodd');g.restore();g.restore()}
+/* three points scan the ring, merge at the center into the 7, then the 7 picks one node */
+function strategy(t){const u=still?.9:(t%7.5)/7.5,back=ease((u-.93)/.07),gather=ease((u-.42)/.16)*(1-back),scan=1-gather,form=ease((u-.54)/.11)*(1-back),pick=ease((u-.66)/.12)*(1-back),tip=P(-Math.PI/6,82);
  circle([100,100],82,null,I,.35,.35,1);
  for(const n of[0,4,6,8,10])line([100,100],P(-Math.PI/2+n*TAU/12,82),I,.22*(1-scan),1);
- const hubs=[0,1,2].map(k=>-Math.PI/2+.35+TAU*(k/3+u)),hp=hubs.map(a=>P(a,58-28*gather)),lit=[];
+ const hubs=[0,1,2].map(k=>-Math.PI/2+.35+TAU*(k/3+u)),hp=hubs.map(a=>P(a,58*scan)),lit=[];
  for(let n=0;n<12;n++){const a=-Math.PI/2+n*TAU/12,p=P(a,82);let m=0;hubs.forEach((h,k)=>{const v=Math.max(0,1-Math.abs(Math.atan2(Math.sin(a-h),Math.cos(a-h)))/1.15)*scan;m=Math.max(m,v);if(v>0)line(hp[k],p,I,v*.9,1.4)});lit.push([p,m])}
  if(pick>0)line([100,100],[100+(tip[0]-100)*pick,100+(tip[1]-100)*pick],C,1,2.5);
  lit.forEach(([p,m],n)=>{circle(p,7,K,I);if(m>0)circle(p,1+3*m,I,null,m);if(n===2){const w=ease((pick-.8)/.2);if(w>0)circle(p,7,C,C,w)}});
- const ping=ease((u-.7)/.16);if(ping>0&&ping<1)circle(tip,7+13*ping,null,C,1,1-ping);
- seven();
- hp.forEach(p=>{if(scan>0)circle(p,4.5,C,null,scan)})}
+ const ping=ease((u-.76)/.15);if(ping>0&&ping<1)circle(tip,7+13*ping,null,C,1,1-ping);
+ hp.forEach(p=>{if(form<1)circle(p,4.5+2*gather,C,null,1-form)});
+ if(form>0)seven(form,.4+.6*form)}
 const cubes=[];for(const x of[-1,1])for(const y of[-1,1])for(const z of[-1,1])cubes.push({x,y,z,d:x+y+z});cubes.sort((p,q)=>p.d-q.d);
 function face(pts,fill,al){g.beginPath();pts.forEach((p,i)=>g[i?'lineTo':'moveTo'](100+(p[0]-p[1])*.866,100+(p[0]+p[1])*.5-p[2]));g.closePath();g.globalAlpha=al;g.fillStyle=fill;g.fill();g.globalAlpha=al*.75;g.stroke()}
 function cube(c,m,al){const a=15,X=c.x*m,Y=c.y*m,Z=c.z*m;g.strokeStyle=c.z>0?C:I;g.lineWidth=1.4;g.lineJoin='round';
