@@ -1088,3 +1088,31 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 
 /* closing contact: less padding on small screens */
 @media(max-width:767px){.c-cta{padding:48px 0}.c-cta h2{font-size:clamp(32px,9vw,44px)}}
+
+/* ===== Pass 2 (launch/refinement-v2): mobile opening. Smaller globe, tighter rhythm, gateway titles inside the first viewport. ===== */
+.v2-hero .c-hero__ctas .btn{justify-content:center}
+@media(max-width:767px){
+ .v2-hero{--orb:160px;padding-top:84px;padding-bottom:0}
+ .v2-hero .c-hero__grid{gap:6px}
+ .v2-hero .c-hero__sub{margin-top:12px}
+ .v2-hero .v2-hero__text .v2-hero__role{margin-top:14px!important}
+ .v2-hero .v2-hero__text .c-hero__ctas{margin-top:16px;display:flex;grid-template-columns:none}
+ .v2-hero .c-hero__ctas .btn{min-height:48px;padding:12px 28px}
+ .v2-hero__stage{height:calc(var(--orb) + 6px);margin-top:0;align-items:flex-start}
+ .v2-hero .v2-hero__stage .v2-sphere{margin-top:calc((var(--orb) - var(--orb) / .826) / 2 + 3px)}
+ .hp2-tree{height:22px}
+ .hp2-tree::before{height:10px}
+ .hp2-tree::after{top:10px}
+ .hp2-tree i::before{top:10px}
+ .hp2-paths{padding-bottom:24px}
+ .hp2-path{gap:8px;padding:12px 12px 14px}
+ .hp2-path .door__art{width:52px;height:52px}
+ .hp2-path::after{top:10px;right:12px;font-size:18px}
+ .hp2-path__line{margin-top:6px}
+ .hp2-path__desc{margin-top:6px}
+}
+@media(max-width:359px){
+ .hp2-tree{height:20px}.hp2-tree::before{height:20px}.hp2-tree::after{top:20px}
+}
+/* Pass 2: Strategy and Studio carry identical accent treatment so neither reads as the lead offering */
+.hp2-path--studio{--a:var(--signal);border-color:rgba(0,201,222,.4)}
