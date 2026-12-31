@@ -1116,3 +1116,30 @@ p.c-credit,p.v2-credit{font-size:12.5px;line-height:1.5}
 }
 /* Pass 2: Strategy and Studio carry identical accent treatment so neither reads as the lead offering */
 .hp2-path--studio{--a:var(--signal);border-color:rgba(0,201,222,.4)}
+
+/* ===== Pass 3 (launch/refinement-v2): Strategy page only. Scoped to .pg-strategy so Studio and other pages are untouched. ===== */
+.pg-strategy .st-approach .c-split__title h2{margin-bottom:0}
+.pg-strategy .st-approach__sub{margin:20px 0 0;max-width:24em;font-size:17px;line-height:1.5;color:var(--txt-light)}
+.pg-strategy .st-approach__link{margin:14px 0 0}
+.pg-strategy .st-approach__link a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:600 17px/1.3 var(--f-body);color:var(--signal);border-bottom:1px solid currentColor;padding-block:6px 4px;text-decoration:none}
+.pg-strategy .st-approach__link a:hover,.pg-strategy .st-approach__link a:focus-visible{color:var(--bone)}
+.pg-strategy .st-approach__link i{font-style:normal}
+.pg-strategy .st-ways--needs li{padding-top:20px;padding-bottom:20px}
+@media(max-width:1023px){
+ .pg-strategy .st-approach__sub{max-width:34em}
+ .pg-strategy .st-ways--needs li{font-size:17px;line-height:1.55}
+}
+/* professional evidence: its own tonal band, compact text-led cards */
+.pg-strategy .st-cred{background:var(--ink-2);border-top:1px solid var(--ink-line);padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(40px,5vw,64px)}
+.pg-strategy .st-cred .st-h2{margin:0 0 clamp(20px,2.4vw,28px)}
+.pg-strategy .st-cred__grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
+.pg-strategy .st-cred__grid li{display:flex}
+.pg-strategy .st-cred__grid a{position:relative;display:flex;flex-direction:column;gap:8px;width:100%;min-height:44px;padding:20px 52px 20px 22px;border:1px solid var(--ink-line);border-top:2px solid var(--signal);background:rgba(242,240,233,.03);color:var(--bone);text-decoration:none;transition:background-color .2s,border-color .2s}
+.pg-strategy .st-cred__t{font:600 21px/1.2 var(--f-body);letter-spacing:-.02em}
+.pg-strategy .st-cred__d{font-size:16px;line-height:1.5;color:var(--txt-light)}
+.pg-strategy .st-cred__go{position:absolute;right:20px;top:20px;font-size:20px;line-height:1;color:var(--signal)}
+.pg-strategy .st-cred__grid a:hover,.pg-strategy .st-cred__grid a:focus-visible{background:rgba(242,240,233,.07);border-color:var(--signal)}
+.pg-strategy .st-cred__grid a:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
+@media(max-width:900px){.pg-strategy .st-cred__grid{grid-template-columns:1fr}.pg-strategy .st-cred__grid a{padding:18px 48px 18px 18px}}
+@media(prefers-reduced-motion:reduce){.pg-strategy .st-cred__grid a{transition:none}}
+.pg-strategy .st-approach .c-split__title h2{font-size:clamp(32px,3.4vw,48px);line-height:1.02}
